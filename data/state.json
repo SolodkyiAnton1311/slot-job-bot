@@ -6094,7 +6094,11 @@
     "moldovaemployer::plsqldeveloper": "2026-12-21T09:31:59.905Z",
     "maltaemployer::taxcorporateprofessional": "2026-12-21T09:31:59.905Z",
     "maltaemployer::salesexecutiveb2b": "2026-12-21T09:31:59.905Z",
-    "grscyprusmalta::assistantstoremanager": "2026-12-21T09:31:59.905Z"
+    "grscyprusmalta::assistantstoremanager": "2026-12-21T09:31:59.905Z",
+    "djinnicompany::countrymanagerigamingsouthafrica": "2026-12-21T10:02:11.806Z",
+    "remitlypolandspzoo::directorofengineeringbuilderplatform": "2026-12-21T10:02:11.806Z",
+    "squareoneresources::testautomationengineersnowflakepython": "2026-12-21T10:02:11.806Z",
+    "moldovaemployer::programator1c": "2026-12-21T10:02:11.807Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12191,16 +12195,20 @@
     "https://www.rabota.md/ru/locuri-de-munca/pl-sql-developer/147340": "2026-12-21T09:31:59.905Z",
     "https://jobsinmalta.com/job/accounting/tax-corporate-professional-103624": "2026-12-21T09:31:59.905Z",
     "https://jobsinmalta.com/job/sales-business-development/sales-executive-b2b-102742": "2026-12-21T09:31:59.905Z",
-    "https://jobs.grsrecruitment.com/job/assistant-store-manager-12013.aspx": "2026-12-21T09:31:59.905Z"
+    "https://jobs.grsrecruitment.com/job/assistant-store-manager-12013.aspx": "2026-12-21T09:31:59.905Z",
+    "https://djinni.co/jobs/863175-country-manager-igaming-south-africa/": "2026-12-21T10:02:11.806Z",
+    "https://nofluffjobs.com/job/director-of-engineering-builder-platform-remitly-poland-krakow": "2026-12-21T10:02:11.806Z",
+    "https://nofluffjobs.com/job/test-automation-engineer-snowflake-python-square-one-resources-remote": "2026-12-21T10:02:11.806Z",
+    "https://www.rabota.md/ru/locuri-de-munca/programator-1c/145377": "2026-12-21T10:02:11.807Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 40,
-  "lastRunAt": "2026-12-21T09:31:59.905Z",
+  "lastRunAt": "2026-12-21T10:02:11.808Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 51,
+      "fetched": 41,
       "matched": 0
     },
     "skillshot": {
@@ -12224,7 +12232,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 74,
+      "fetched": 180,
       "matched": 0
     },
     "cv_ee": {
@@ -12252,7 +12260,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 112,
       "matched": 0
     },
     "bulldogjob_pl": {
