@@ -6159,7 +6159,20 @@
     "siipolska::securitythreatmodelingengineerfmx": "2026-12-21T13:31:31.619Z",
     "sisutecho::crmlifecyclespecialist": "2026-12-21T13:31:31.619Z",
     "moldovaemployer::manageroperatorlucrucuclienii": "2026-12-21T13:31:31.620Z",
-    "maltaemployer::generalmanagerrealestatedevelopmentassetmanagement": "2026-12-21T13:31:31.620Z"
+    "maltaemployer::generalmanagerrealestatedevelopmentassetmanagement": "2026-12-21T13:31:31.620Z",
+    "ingamejobemployer::gameproducerleadgamedesigner": "2026-12-21T14:01:51.356Z",
+    "naturallinks::seospecialistigamingreviewampaffiliatesites": "2026-12-21T14:01:51.357Z",
+    "astekpolska::businessdataanalystkmkm": "2026-12-21T14:01:51.357Z",
+    "kpmg::consultantseniorconsultantinternationalcompensation": "2026-12-21T14:01:51.357Z",
+    "astekpolska::specjalistaspecjalistkadsinfrastrukturyisystemwdrukowaniakm": "2026-12-21T14:01:51.357Z",
+    "moldovaemployer::dataprotectionofficerdpo": "2026-12-21T14:01:51.358Z",
+    "moldovaemployer::truckdispatcherreeferdryvan": "2026-12-21T14:01:51.358Z",
+    "moldovaemployer::opendeckdispatcherheavyhaul": "2026-12-21T14:01:51.358Z",
+    "moldovaemployer::eldlogbookspecialist": "2026-12-21T14:01:51.358Z",
+    "moldovaemployer::customersupportspecialist": "2026-12-21T14:01:51.358Z",
+    "moldovaemployer::truckdispatchersundaythursday": "2026-12-21T14:01:51.358Z",
+    "moldovaemployer::customersupportspecialistnightshift": "2026-12-21T14:01:51.358Z",
+    "moldovaemployer::наладчиктехнологическогооборудования": "2026-12-21T14:01:51.358Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12321,16 +12334,29 @@
     "https://nofluffjobs.com/job/security-threat-modeling-engineer-f-m-x-sii-polska-gdansk": "2026-12-21T13:31:31.619Z",
     "https://www.cv.ee/en/vacancy/1693526": "2026-12-21T13:31:31.619Z",
     "https://www.rabota.md/ru/locuri-de-munca/manager-operator-lucru-cu-clientii/102480": "2026-12-21T13:31:31.620Z",
-    "https://jobsinmalta.com/job/sales-business-development/general-manager-real-estate-development-asset-management-103627": "2026-12-21T13:31:31.620Z"
+    "https://jobsinmalta.com/job/sales-business-development/general-manager-real-estate-development-asset-management-103627": "2026-12-21T13:31:31.620Z",
+    "https://ingamejob.com/en/job/executive-game-producer-4": "2026-12-21T14:01:51.356Z",
+    "https://jobs.dou.ua/companies/natural-links/vacancies/383382/": "2026-12-21T14:01:51.357Z",
+    "https://nofluffjobs.com/job/business-data-analyst-k-m-k-m-astek-polska-warszawa": "2026-12-21T14:01:51.357Z",
+    "https://nofluffjobs.com/job/consultant-senior-consultant-international-compensation-kpmg-warszawa": "2026-12-21T14:01:51.357Z",
+    "https://nofluffjobs.com/job/specjalista-specjalistka-ds-infrastruktury-i-systemow-drukowania-k-m-astek-polska-warszawa": "2026-12-21T14:01:51.357Z",
+    "https://www.rabota.md/ru/locuri-de-munca/data-protection-officer-dpo/146703": "2026-12-21T14:01:51.358Z",
+    "https://www.rabota.md/ru/locuri-de-munca/truck-dispatcher-reefer-dry-van/146326": "2026-12-21T14:01:51.358Z",
+    "https://www.rabota.md/ru/locuri-de-munca/open-deck-dispatcher-heavy-haul/142289": "2026-12-21T14:01:51.358Z",
+    "https://www.rabota.md/ru/locuri-de-munca/eld-logbook-specialist/128997": "2026-12-21T14:01:51.358Z",
+    "https://www.rabota.md/ru/locuri-de-munca/customer-support-specialist/134617": "2026-12-21T14:01:51.358Z",
+    "https://www.rabota.md/ru/locuri-de-munca/truck-dispatcher-sundaythursday/127614": "2026-12-21T14:01:51.358Z",
+    "https://www.rabota.md/ru/locuri-de-munca/customer-support-specialist-night-shift/128142": "2026-12-21T14:01:51.358Z",
+    "https://www.rabota.md/ru/locuri-de-munca/naladchik-tehnologicheskogo-oborudovaniya/75166": "2026-12-21T14:01:51.358Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 40,
-  "lastRunAt": "2026-12-21T13:31:31.620Z",
+  "lastRunAt": "2026-12-21T14:01:51.358Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 55,
+      "fetched": 56,
       "matched": 0
     },
     "skillshot": {
@@ -12338,7 +12364,7 @@
       "matched": 0
     },
     "ingamejob": {
-      "fetched": 35,
+      "fetched": 36,
       "matched": 0
     },
     "djinni": {
@@ -12354,7 +12380,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 81,
+      "fetched": 118,
       "matched": 0
     },
     "cv_ee": {
