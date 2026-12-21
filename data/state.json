@@ -6134,7 +6134,16 @@
     "moldovaemployer::упаковщиккофе": "2026-12-21T12:02:04.273Z",
     "moldovaemployer::операторколлцентранагорячиезвонки": "2026-12-21T12:02:04.273Z",
     "moldovaemployer::операторcallcenterудаленнонадому": "2026-12-21T12:02:04.273Z",
-    "moldovaemployer::менеджерпопродажамрумынскийязыкудаленно": "2026-12-21T12:02:04.273Z"
+    "moldovaemployer::менеджерпопродажамрумынскийязыкудаленно": "2026-12-21T12:02:04.273Z",
+    "ifinsurancebaltic::intelligentautomationdeveloper": "2026-12-21T12:31:31.061Z",
+    "betby::fullstackdeveloper": "2026-12-21T12:31:31.061Z",
+    "djinnicompany::html5gamedeveloper": "2026-12-21T12:31:31.062Z",
+    "speednetspzoo::androiddeveloper": "2026-12-21T12:31:31.062Z",
+    "edisondapsa::forwarddeployedengineeraiautomation": "2026-12-21T12:31:31.062Z",
+    "ritscenter::middledataengineer": "2026-12-21T12:31:31.062Z",
+    "moldovaemployer::receptionistahotelgraficinturedezisinoapte": "2026-12-21T12:31:31.062Z",
+    "maltaemployer::headofelderlycare": "2026-12-21T12:31:31.062Z",
+    "maltaemployer::kitchenassistant": "2026-12-21T12:31:31.062Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12271,16 +12280,25 @@
     "https://www.rabota.md/ru/locuri-de-munca/upakovschik-kofe/147033": "2026-12-21T12:02:04.273Z",
     "https://www.rabota.md/ru/locuri-de-munca/operator-koll-centra-na-goryachie-zvonki/144897": "2026-12-21T12:02:04.273Z",
     "https://www.rabota.md/ru/locuri-de-munca/operator-call-center-udalenno-na-domu/144866": "2026-12-21T12:02:04.273Z",
-    "https://www.rabota.md/ru/locuri-de-munca/menedzher-po-prodazham-rumynskiy-yazyk-udalenno/140879": "2026-12-21T12:02:04.273Z"
+    "https://www.rabota.md/ru/locuri-de-munca/menedzher-po-prodazham-rumynskiy-yazyk-udalenno/140879": "2026-12-21T12:02:04.273Z",
+    "https://lv.linkedin.com/jobs/view/intelligent-automation-developer-at-if-insurance-baltic-4502868138": "2026-12-21T12:31:31.061Z",
+    "https://lv.linkedin.com/jobs/view/fullstack-developer-at-betby-4504588375": "2026-12-21T12:31:31.061Z",
+    "https://djinni.co/jobs/863241-html5-game-developer/": "2026-12-21T12:31:31.062Z",
+    "https://nofluffjobs.com/job/android-developer-speednet-remote-1": "2026-12-21T12:31:31.062Z",
+    "https://nofluffjobs.com/job/forward-deployed-engineer-ai-automation-edisonda-p-s-a-krakow": "2026-12-21T12:31:31.062Z",
+    "https://nofluffjobs.com/job/middle-data-engineer-rits-center-warszawa": "2026-12-21T12:31:31.062Z",
+    "https://www.rabota.md/ru/locuri-de-munca/receptionista-hotel-grafic-in-ture-de-zi-si-noapte/110622": "2026-12-21T12:31:31.062Z",
+    "https://jobsinmalta.com/job/health-fitness/head-of-elderly-care-103626": "2026-12-21T12:31:31.062Z",
+    "https://jobsinmalta.com/job/hospitality-leisure/kitchen-assistant-79533": "2026-12-21T12:31:31.062Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 40,
-  "lastRunAt": "2026-12-21T12:02:04.274Z",
+  "lastRunAt": "2026-12-21T12:31:31.063Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 50,
+      "fetched": 58,
       "matched": 0
     },
     "skillshot": {
@@ -12292,7 +12310,7 @@
       "matched": 0
     },
     "djinni": {
-      "fetched": 149,
+      "fetched": 150,
       "matched": 0
     },
     "dou_ua": {
@@ -12304,7 +12322,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 222,
+      "fetched": 164,
       "matched": 0
     },
     "cv_ee": {
@@ -12332,7 +12350,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 113,
+      "fetched": 116,
       "matched": 0
     },
     "bulldogjob_pl": {
