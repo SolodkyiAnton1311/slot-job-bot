@@ -6143,7 +6143,13 @@
     "ritscenter::middledataengineer": "2026-12-21T12:31:31.062Z",
     "moldovaemployer::receptionistahotelgraficinturedezisinoapte": "2026-12-21T12:31:31.062Z",
     "maltaemployer::headofelderlycare": "2026-12-21T12:31:31.062Z",
-    "maltaemployer::kitchenassistant": "2026-12-21T12:31:31.062Z"
+    "maltaemployer::kitchenassistant": "2026-12-21T12:31:31.062Z",
+    "siipolska::fpgadeveloper": "2026-12-21T13:01:55.082Z",
+    "siipolska::itservicedeskspecialistwithgermanfrenchspanish": "2026-12-21T13:01:55.082Z",
+    "siipolska::senioraiengineer": "2026-12-21T13:01:55.082Z",
+    "siipolska::netdesktopdeveloperwpfwcffmx": "2026-12-21T13:01:55.082Z",
+    "diagnostykasa::starszyinynierdanychlubstarszainynierkadanych": "2026-12-21T13:01:55.083Z",
+    "moldovaemployer::managerdepozitjyskответственныйзаскладjysk": "2026-12-21T13:01:55.083Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12289,16 +12295,22 @@
     "https://nofluffjobs.com/job/middle-data-engineer-rits-center-warszawa": "2026-12-21T12:31:31.062Z",
     "https://www.rabota.md/ru/locuri-de-munca/receptionista-hotel-grafic-in-ture-de-zi-si-noapte/110622": "2026-12-21T12:31:31.062Z",
     "https://jobsinmalta.com/job/health-fitness/head-of-elderly-care-103626": "2026-12-21T12:31:31.062Z",
-    "https://jobsinmalta.com/job/hospitality-leisure/kitchen-assistant-79533": "2026-12-21T12:31:31.062Z"
+    "https://jobsinmalta.com/job/hospitality-leisure/kitchen-assistant-79533": "2026-12-21T12:31:31.062Z",
+    "https://nofluffjobs.com/job/fpga-developer-sii-polska-niepolomice": "2026-12-21T13:01:55.082Z",
+    "https://nofluffjobs.com/job/it-service-desk-specialist-with-german-french-spanish-sii-polska-remote": "2026-12-21T13:01:55.082Z",
+    "https://nofluffjobs.com/job/senior-ai-engineer-sii-polska-krakow": "2026-12-21T13:01:55.082Z",
+    "https://nofluffjobs.com/job/net-desktop-developer-wpf-wcf-f-m-x-sii-polska-katowice": "2026-12-21T13:01:55.082Z",
+    "https://nofluffjobs.com/job/starszy-inzynier-danych-lub-starsza-inzynierka-danych-diagnostyka-krakow": "2026-12-21T13:01:55.083Z",
+    "https://www.rabota.md/ru/locuri-de-munca/manager-depozit-jysk-otvetstvennyy-za-sklad-jysk/50754": "2026-12-21T13:01:55.083Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 40,
-  "lastRunAt": "2026-12-21T12:31:31.063Z",
+  "lastRunAt": "2026-12-21T13:01:55.084Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 58,
+      "fetched": 48,
       "matched": 0
     },
     "skillshot": {
@@ -12322,7 +12334,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 164,
+      "fetched": 176,
       "matched": 0
     },
     "cv_ee": {
