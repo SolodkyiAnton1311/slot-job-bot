@@ -6246,7 +6246,9 @@
     "moldovaemployer::consultantcasierbalti": "2026-12-21T20:31:54.605Z",
     "moldovaemployer::графическийдизайнерупаковка": "2026-12-21T20:31:54.605Z",
     "maltaemployer::seniortechnicianforemanelectricalrenewablesystems": "2026-12-21T20:31:54.605Z",
-    "maltaemployer::cateringsalesrepresentative": "2026-12-21T20:31:54.605Z"
+    "maltaemployer::cateringsalesrepresentative": "2026-12-21T20:31:54.605Z",
+    "maltaemployer::motorclaimscostcontrolassociate": "2026-12-21T21:31:50.471Z",
+    "grscyprusmalta::chieffinancialofficercfo": "2026-12-21T21:31:50.471Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12495,16 +12497,18 @@
     "https://www.rabota.md/ru/locuri-de-munca/consultant-casier-balti/52901": "2026-12-21T20:31:54.605Z",
     "https://www.rabota.md/ru/locuri-de-munca/graficheskiy-dizayner-upakovka/147361": "2026-12-21T20:31:54.605Z",
     "https://jobsinmalta.com/job/skilled-work/senior-technician-foreman-electrical-renewable-systems-94958": "2026-12-21T20:31:54.605Z",
-    "https://jobsinmalta.com/job/sales-business-development/catering-sales-representative-80573": "2026-12-21T20:31:54.605Z"
+    "https://jobsinmalta.com/job/sales-business-development/catering-sales-representative-80573": "2026-12-21T20:31:54.605Z",
+    "https://jobsinmalta.com/job/insurance/motor-claims-cost-control-associate-91073": "2026-12-21T21:31:50.471Z",
+    "https://jobs.grsrecruitment.com/job/chief-financial-officer-(cfo)-11926.aspx": "2026-12-21T21:31:50.471Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 40,
-  "lastRunAt": "2026-12-21T21:01:56.084Z",
+  "lastRunAt": "2026-12-21T21:31:50.471Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 50,
+      "fetched": 60,
       "matched": 0
     },
     "skillshot": {
@@ -12556,7 +12560,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 108,
+      "fetched": 111,
       "matched": 0
     },
     "bulldogjob_pl": {
@@ -12568,7 +12572,7 @@
       "matched": 0
     },
     "grs_cy_mt": {
-      "fetched": 233,
+      "fetched": 239,
       "matched": 0
     },
     "cvbankas_lt": {
