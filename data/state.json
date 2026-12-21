@@ -6240,7 +6240,13 @@
     "moldovaemployer::managermagazinorcahulменеджермагазинагкагул": "2026-12-21T19:31:33.114Z",
     "moldovaemployer::casierinsaladecomerorbriceni": "2026-12-21T19:31:33.114Z",
     "veritahr::scrummaster": "2026-12-21T20:02:06.898Z",
-    "moldovaemployer::coordonatordeechip": "2026-12-21T20:02:06.898Z"
+    "moldovaemployer::coordonatordeechip": "2026-12-21T20:02:06.898Z",
+    "moldovaemployer::salesrepresentative": "2026-12-21T20:31:54.605Z",
+    "moldovaemployer::ticketsalesagentfrom1000": "2026-12-21T20:31:54.605Z",
+    "moldovaemployer::consultantcasierbalti": "2026-12-21T20:31:54.605Z",
+    "moldovaemployer::графическийдизайнерупаковка": "2026-12-21T20:31:54.605Z",
+    "maltaemployer::seniortechnicianforemanelectricalrenewablesystems": "2026-12-21T20:31:54.605Z",
+    "maltaemployer::cateringsalesrepresentative": "2026-12-21T20:31:54.605Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12483,16 +12489,22 @@
     "https://www.rabota.md/ru/locuri-de-munca/manager-magazin-or-cahul-menedzher-magazina-g-kagul/142222": "2026-12-21T19:31:33.114Z",
     "https://www.rabota.md/ru/locuri-de-munca/casieri-in-sala-de-comert-or-briceni/143571": "2026-12-21T19:31:33.114Z",
     "https://nofluffjobs.com/job/scrum-master-verita-hr-krakow-1": "2026-12-21T20:02:06.898Z",
-    "https://www.rabota.md/ru/locuri-de-munca/coordonator-de-echipa/139901": "2026-12-21T20:02:06.898Z"
+    "https://www.rabota.md/ru/locuri-de-munca/coordonator-de-echipa/139901": "2026-12-21T20:02:06.898Z",
+    "https://www.rabota.md/ru/locuri-de-munca/sales-representative/147360": "2026-12-21T20:31:54.605Z",
+    "https://www.rabota.md/ru/locuri-de-munca/ticket-sales-agent-from-1000/106578": "2026-12-21T20:31:54.605Z",
+    "https://www.rabota.md/ru/locuri-de-munca/consultant-casier-balti/52901": "2026-12-21T20:31:54.605Z",
+    "https://www.rabota.md/ru/locuri-de-munca/graficheskiy-dizayner-upakovka/147361": "2026-12-21T20:31:54.605Z",
+    "https://jobsinmalta.com/job/skilled-work/senior-technician-foreman-electrical-renewable-systems-94958": "2026-12-21T20:31:54.605Z",
+    "https://jobsinmalta.com/job/sales-business-development/catering-sales-representative-80573": "2026-12-21T20:31:54.605Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 40,
-  "lastRunAt": "2026-12-21T20:02:06.899Z",
+  "lastRunAt": "2026-12-21T20:31:54.606Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 50,
+      "fetched": 59,
       "matched": 0
     },
     "skillshot": {
@@ -12544,7 +12556,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 112,
+      "fetched": 106,
       "matched": 0
     },
     "bulldogjob_pl": {
