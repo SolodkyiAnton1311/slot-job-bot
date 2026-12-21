@@ -1,0 +1,26 @@
+{
+  "name": "slot-job-bot",
+  "version": "1.0.0",
+  "description": "Telegram job alert bot for real-money slot / iGaming developers (Unity & HTML5/TypeScript)",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/index.js",
+    "dev": "tsx src/index.ts",
+    "once": "tsx src/index.ts --once",
+    "dry-run": "tsx src/index.ts --once --dry-run",
+    "test-letter": "tsx src/index.ts --once --dry-run --letter",
+    "test-scrapers": "tsx src/index.ts --test-scrapers",
+    "test": "tsx --test tests/matcher.test.ts tests/store.test.ts"
+  },
+  "dependencies": {
+    "cheerio": "1.0.0-rc.12",
+    "dotenv": "^16.4.5",
+    "grammy": "^1.27.0"
+  },
+  "devDependencies": {
+    "@types/node": "^18.19.0",
+    "tsx": "^4.16.2",
+    "typescript": "^5.5.4"
+  }
+}
