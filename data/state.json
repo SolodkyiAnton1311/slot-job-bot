@@ -6224,7 +6224,9 @@
     "moldovaemployer::buctarbuctrierece": "2026-12-21T18:31:36.296Z",
     "moldovaemployer::buctaruniversal": "2026-12-21T18:31:36.296Z",
     "moldovaemployer::повархолодногоцеха": "2026-12-21T18:31:36.296Z",
-    "moldovaemployer::поваруниверсал": "2026-12-21T18:31:36.296Z"
+    "moldovaemployer::поваруниверсал": "2026-12-21T18:31:36.296Z",
+    "moldovaemployer::проектировщикмебеливcad": "2026-12-21T18:59:21.491Z",
+    "moldovaemployer::техниквсервисныйцентр": "2026-12-21T18:59:21.491Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12451,16 +12453,18 @@
     "https://www.rabota.md/ru/locuri-de-munca/bucatar-bucatarie-rece/59193": "2026-12-21T18:31:36.296Z",
     "https://www.rabota.md/ru/locuri-de-munca/bucatar-universal/39393": "2026-12-21T18:31:36.296Z",
     "https://www.rabota.md/ru/locuri-de-munca/povar-holodnogo-ceha/39229": "2026-12-21T18:31:36.296Z",
-    "https://www.rabota.md/ru/locuri-de-munca/povar-universal/69655": "2026-12-21T18:31:36.296Z"
+    "https://www.rabota.md/ru/locuri-de-munca/povar-universal/69655": "2026-12-21T18:31:36.296Z",
+    "https://www.rabota.md/ru/locuri-de-munca/proektirovschik-mebeli-v-cad/143054": "2026-12-21T18:59:21.491Z",
+    "https://www.rabota.md/ru/locuri-de-munca/tehnik-v-servisnyy-centr/123315": "2026-12-21T18:59:21.491Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 40,
-  "lastRunAt": "2026-12-21T18:31:36.297Z",
+  "lastRunAt": "2026-12-21T18:59:21.491Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 44,
+      "fetched": 57,
       "matched": 0
     },
     "skillshot": {
@@ -12484,7 +12488,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 238,
+      "fetched": 251,
       "matched": 0
     },
     "cv_ee": {
@@ -12512,7 +12516,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 100,
       "matched": 0
     },
     "bulldogjob_pl": {
