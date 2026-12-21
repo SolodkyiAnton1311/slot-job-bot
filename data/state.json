@@ -6238,7 +6238,9 @@
     "moldovaemployer::motostivuitordepozitsecbotanica": "2026-12-21T19:31:33.114Z",
     "moldovaemployer::recepionerdemrfuri": "2026-12-21T19:31:33.114Z",
     "moldovaemployer::managermagazinorcahulменеджермагазинагкагул": "2026-12-21T19:31:33.114Z",
-    "moldovaemployer::casierinsaladecomerorbriceni": "2026-12-21T19:31:33.114Z"
+    "moldovaemployer::casierinsaladecomerorbriceni": "2026-12-21T19:31:33.114Z",
+    "veritahr::scrummaster": "2026-12-21T20:02:06.898Z",
+    "moldovaemployer::coordonatordeechip": "2026-12-21T20:02:06.898Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12479,16 +12481,18 @@
     "https://www.rabota.md/ru/locuri-de-munca/motostivuitor-depozit-sec-botanica/141074": "2026-12-21T19:31:33.114Z",
     "https://www.rabota.md/ru/locuri-de-munca/receptioner-de-marfuri/145488": "2026-12-21T19:31:33.114Z",
     "https://www.rabota.md/ru/locuri-de-munca/manager-magazin-or-cahul-menedzher-magazina-g-kagul/142222": "2026-12-21T19:31:33.114Z",
-    "https://www.rabota.md/ru/locuri-de-munca/casieri-in-sala-de-comert-or-briceni/143571": "2026-12-21T19:31:33.114Z"
+    "https://www.rabota.md/ru/locuri-de-munca/casieri-in-sala-de-comert-or-briceni/143571": "2026-12-21T19:31:33.114Z",
+    "https://nofluffjobs.com/job/scrum-master-verita-hr-krakow-1": "2026-12-21T20:02:06.898Z",
+    "https://www.rabota.md/ru/locuri-de-munca/coordonator-de-echipa/139901": "2026-12-21T20:02:06.898Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 40,
-  "lastRunAt": "2026-12-21T19:31:33.114Z",
+  "lastRunAt": "2026-12-21T20:02:06.899Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 45,
+      "fetched": 50,
       "matched": 0
     },
     "skillshot": {
@@ -12540,7 +12544,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 115,
+      "fetched": 112,
       "matched": 0
     },
     "bulldogjob_pl": {
@@ -12556,7 +12560,7 @@
       "matched": 0
     },
     "cvbankas_lt": {
-      "fetched": 0,
+      "fetched": 15,
       "matched": 0
     },
     "cvkeskus_ee": {
