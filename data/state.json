@@ -6149,7 +6149,17 @@
     "siipolska::senioraiengineer": "2026-12-21T13:01:55.082Z",
     "siipolska::netdesktopdeveloperwpfwcffmx": "2026-12-21T13:01:55.082Z",
     "diagnostykasa::starszyinynierdanychlubstarszainynierkadanych": "2026-12-21T13:01:55.083Z",
-    "moldovaemployer::managerdepozitjyskответственныйзаскладjysk": "2026-12-21T13:01:55.083Z"
+    "moldovaemployer::managerdepozitjyskответственныйзаскладjysk": "2026-12-21T13:01:55.083Z",
+    "archesolutions::seniorazurecloudengineermf": "2026-12-21T13:31:31.619Z",
+    "astekpolska::azuredataengineerpythonpysparkkm": "2026-12-21T13:31:31.619Z",
+    "astekpolska::seniordataanalystdatasourcingspecialistamlkm": "2026-12-21T13:31:31.619Z",
+    "astekpolska::senioritanalystkm": "2026-12-21T13:31:31.619Z",
+    "astekpolska::seniordevopsengineerkuberneteskmkm": "2026-12-21T13:31:31.619Z",
+    "scalo::aiplatformengineer": "2026-12-21T13:31:31.619Z",
+    "siipolska::securitythreatmodelingengineerfmx": "2026-12-21T13:31:31.619Z",
+    "sisutecho::crmlifecyclespecialist": "2026-12-21T13:31:31.619Z",
+    "moldovaemployer::manageroperatorlucrucuclienii": "2026-12-21T13:31:31.620Z",
+    "maltaemployer::generalmanagerrealestatedevelopmentassetmanagement": "2026-12-21T13:31:31.620Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12301,16 +12311,26 @@
     "https://nofluffjobs.com/job/senior-ai-engineer-sii-polska-krakow": "2026-12-21T13:01:55.082Z",
     "https://nofluffjobs.com/job/net-desktop-developer-wpf-wcf-f-m-x-sii-polska-katowice": "2026-12-21T13:01:55.082Z",
     "https://nofluffjobs.com/job/starszy-inzynier-danych-lub-starsza-inzynierka-danych-diagnostyka-krakow": "2026-12-21T13:01:55.083Z",
-    "https://www.rabota.md/ru/locuri-de-munca/manager-depozit-jysk-otvetstvennyy-za-sklad-jysk/50754": "2026-12-21T13:01:55.083Z"
+    "https://www.rabota.md/ru/locuri-de-munca/manager-depozit-jysk-otvetstvennyy-za-sklad-jysk/50754": "2026-12-21T13:01:55.083Z",
+    "https://nofluffjobs.com/job/senior-azure-cloud-engineer-m-f-arche-solutions-warszawa": "2026-12-21T13:31:31.619Z",
+    "https://nofluffjobs.com/job/azure-data-engineer-python-pyspark-k-m-astek-polska-warszawa": "2026-12-21T13:31:31.619Z",
+    "https://nofluffjobs.com/job/senior-data-analyst-data-sourcing-specialist-aml-k-m-astek-polska-warszawa": "2026-12-21T13:31:31.619Z",
+    "https://nofluffjobs.com/job/senior-it-analyst-k-m-astek-polska-warszawa": "2026-12-21T13:31:31.619Z",
+    "https://nofluffjobs.com/job/senior-devops-engineer-kubernetes-k-m-k-m-astek-polska-gdansk": "2026-12-21T13:31:31.619Z",
+    "https://nofluffjobs.com/job/ai-platform-engineer-scalo-warszawa-2": "2026-12-21T13:31:31.619Z",
+    "https://nofluffjobs.com/job/security-threat-modeling-engineer-f-m-x-sii-polska-gdansk": "2026-12-21T13:31:31.619Z",
+    "https://www.cv.ee/en/vacancy/1693526": "2026-12-21T13:31:31.619Z",
+    "https://www.rabota.md/ru/locuri-de-munca/manager-operator-lucru-cu-clientii/102480": "2026-12-21T13:31:31.620Z",
+    "https://jobsinmalta.com/job/sales-business-development/general-manager-real-estate-development-asset-management-103627": "2026-12-21T13:31:31.620Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 40,
-  "lastRunAt": "2026-12-21T13:01:55.084Z",
+  "lastRunAt": "2026-12-21T13:31:31.620Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 48,
+      "fetched": 55,
       "matched": 0
     },
     "skillshot": {
@@ -12334,11 +12354,11 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 176,
+      "fetched": 81,
       "matched": 0
     },
     "cv_ee": {
-      "fetched": 12,
+      "fetched": 13,
       "matched": 0
     },
     "cv_lv": {
