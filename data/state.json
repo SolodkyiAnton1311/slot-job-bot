@@ -6098,7 +6098,19 @@
     "djinnicompany::countrymanagerigamingsouthafrica": "2026-12-21T10:02:11.806Z",
     "remitlypolandspzoo::directorofengineeringbuilderplatform": "2026-12-21T10:02:11.806Z",
     "squareoneresources::testautomationengineersnowflakepython": "2026-12-21T10:02:11.806Z",
-    "moldovaemployer::programator1c": "2026-12-21T10:02:11.807Z"
+    "moldovaemployer::programator1c": "2026-12-21T10:02:11.807Z",
+    "ingamejobemployer::generalisttechnicalartist": "2026-12-21T10:32:04.994Z",
+    "ingamejobemployer::creativeproducerplayableads": "2026-12-21T10:32:04.994Z",
+    "djinnicompany::paymentsoperationsmanagerigaming": "2026-12-21T10:32:04.995Z",
+    "b2bnetwork::dataengineerkmx": "2026-12-21T10:32:04.995Z",
+    "b2bnetwork::pmospecialistindatareportingtechnologyservicedomainkmx": "2026-12-21T10:32:04.995Z",
+    "b2bnetwork::javadeveloperkmx": "2026-12-21T10:32:04.995Z",
+    "ringieraxelspringer::samodzielnaksigowasamodzielnyksigowyzdowiadczeniemwcit": "2026-12-21T10:32:04.995Z",
+    "devnethighperformancesolutionsspzoo::itsupportengineerl1l2": "2026-12-21T10:32:04.995Z",
+    "moldovaemployer::managervnzrinshowroomdeinteriorpremium": "2026-12-21T10:32:04.996Z",
+    "moldovaemployer::managersmm": "2026-12-21T10:32:04.996Z",
+    "moldovaemployer::менеджерпопродажамвпремиальныйинтерьерныйшоурум": "2026-12-21T10:32:04.996Z",
+    "moldovaemployer::oferexpeditorcatcorsngera": "2026-12-21T10:32:04.996Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12199,16 +12211,28 @@
     "https://djinni.co/jobs/863175-country-manager-igaming-south-africa/": "2026-12-21T10:02:11.806Z",
     "https://nofluffjobs.com/job/director-of-engineering-builder-platform-remitly-poland-krakow": "2026-12-21T10:02:11.806Z",
     "https://nofluffjobs.com/job/test-automation-engineer-snowflake-python-square-one-resources-remote": "2026-12-21T10:02:11.806Z",
-    "https://www.rabota.md/ru/locuri-de-munca/programator-1c/145377": "2026-12-21T10:02:11.807Z"
+    "https://www.rabota.md/ru/locuri-de-munca/programator-1c/145377": "2026-12-21T10:02:11.807Z",
+    "https://ingamejob.com/en/job/generalist-technical-artist": "2026-12-21T10:32:04.994Z",
+    "https://ingamejob.com/en/job/creative-producer-playable-ads-1": "2026-12-21T10:32:04.994Z",
+    "https://djinni.co/jobs/863185-payments-operations-manager-igaming/": "2026-12-21T10:32:04.995Z",
+    "https://nofluffjobs.com/job/data-engineer-k-m-x-b2bnetwork-warszawa": "2026-12-21T10:32:04.995Z",
+    "https://nofluffjobs.com/job/pmo-specialist-in-data-reporting-technology-service-domain-k-m-x-b2bnetwork-gdansk": "2026-12-21T10:32:04.995Z",
+    "https://nofluffjobs.com/job/java-developer-k-m-x-b2bnetwork-warszawa": "2026-12-21T10:32:04.995Z",
+    "https://nofluffjobs.com/job/samodzielna-ksiegowa-samodzielny-ksiegowy-z-doswiadczeniem-w-cit-ringier-axel-springer-warszawa": "2026-12-21T10:32:04.995Z",
+    "https://nofluffjobs.com/job/it-support-engineer-l1-l2-devnet-high-performance-solutions-wroclaw": "2026-12-21T10:32:04.995Z",
+    "https://www.rabota.md/ru/locuri-de-munca/manager-vanzari-in-showroom-de-interior-premium/128482": "2026-12-21T10:32:04.996Z",
+    "https://www.rabota.md/ru/locuri-de-munca/manager-smm/146454": "2026-12-21T10:32:04.996Z",
+    "https://www.rabota.md/ru/locuri-de-munca/menedzher-po-prodazham-v-premialnyy-interernyy-shourum/128481": "2026-12-21T10:32:04.996Z",
+    "https://www.rabota.md/ru/locuri-de-munca/sofer-expeditor-cat-c-or-sangera/46473": "2026-12-21T10:32:04.996Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 40,
-  "lastRunAt": "2026-12-21T10:02:11.808Z",
+  "lastRunAt": "2026-12-21T10:32:04.996Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 41,
+      "fetched": 46,
       "matched": 0
     },
     "skillshot": {
@@ -12232,7 +12256,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 180,
+      "fetched": 117,
       "matched": 0
     },
     "cv_ee": {
@@ -12260,7 +12284,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 112,
+      "fetched": 110,
       "matched": 0
     },
     "bulldogjob_pl": {
