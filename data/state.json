@@ -6250,7 +6250,8 @@
     "maltaemployer::motorclaimscostcontrolassociate": "2026-12-21T21:31:50.471Z",
     "grscyprusmalta::chieffinancialofficercfo": "2026-12-21T21:31:50.471Z",
     "maltaemployer::accountsexecutivefmcg": "2026-12-21T22:31:45.960Z",
-    "maltaemployer::propertyconsultantturkishspeaking": "2026-12-21T22:31:45.960Z"
+    "maltaemployer::propertyconsultantturkishspeaking": "2026-12-21T22:31:45.960Z",
+    "antal::networksecurityengineer": "2026-12-21T23:01:57.761Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12503,16 +12504,17 @@
     "https://jobsinmalta.com/job/insurance/motor-claims-cost-control-associate-91073": "2026-12-21T21:31:50.471Z",
     "https://jobs.grsrecruitment.com/job/chief-financial-officer-(cfo)-11926.aspx": "2026-12-21T21:31:50.471Z",
     "https://jobsinmalta.com/job/accounting/accounts-executive-fmcg-101674": "2026-12-21T22:31:45.960Z",
-    "https://jobsinmalta.com/job/estate-agent/property-consultant-turkish-speaking-87550": "2026-12-21T22:31:45.960Z"
+    "https://jobsinmalta.com/job/estate-agent/property-consultant-turkish-speaking-87550": "2026-12-21T22:31:45.960Z",
+    "https://nofluffjobs.com/job/network-security-engineer-antal-krakow": "2026-12-21T23:01:57.761Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 40,
-  "lastRunAt": "2026-12-21T22:31:45.961Z",
+  "lastRunAt": "2026-12-21T23:01:57.762Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 60,
+      "fetched": 55,
       "matched": 0
     },
     "skillshot": {
@@ -12536,7 +12538,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 266,
+      "fetched": 262,
       "matched": 0
     },
     "cv_ee": {
