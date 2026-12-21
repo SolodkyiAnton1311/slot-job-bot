@@ -6178,7 +6178,11 @@
     "siipolska::seniorwebbusinessanalystbankingsectorfmx": "2026-12-21T14:32:02.259Z",
     "siipolska::seniorbusinessanalystenova365erpfmx": "2026-12-21T14:32:02.259Z",
     "moldovaemployer::afterhoursdispatchercarhauling": "2026-12-21T14:32:02.261Z",
-    "maltaemployer::civilcommerciallawyerlitigation": "2026-12-21T14:32:02.261Z"
+    "maltaemployer::civilcommerciallawyerlitigation": "2026-12-21T14:32:02.261Z",
+    "moondigospzoo::dataengineerazuredatabricks": "2026-12-21T15:02:12.593Z",
+    "grantthorntonglobaldeliverycenterpoland::securityengineernetskopedlp": "2026-12-21T15:02:12.593Z",
+    "ritscenter::analitykdsbezpieczestwasystemwinformatycznych": "2026-12-21T15:02:12.594Z",
+    "moldovaemployer::buctarsushibotanica": "2026-12-21T15:02:12.595Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12359,16 +12363,20 @@
     "https://nofluffjobs.com/job/senior-web-business-analyst-banking-sector-f-m-x-sii-polska-warszawa": "2026-12-21T14:32:02.259Z",
     "https://nofluffjobs.com/job/senior-business-analyst-enova365-erp-f-m-x-sii-polska-krakow": "2026-12-21T14:32:02.259Z",
     "https://www.rabota.md/ru/locuri-de-munca/after-hours-dispatcher-car-hauling/132790": "2026-12-21T14:32:02.261Z",
-    "https://jobsinmalta.com/job/legal/civil-commercial-lawyer-litigation-93724": "2026-12-21T14:32:02.261Z"
+    "https://jobsinmalta.com/job/legal/civil-commercial-lawyer-litigation-93724": "2026-12-21T14:32:02.261Z",
+    "https://nofluffjobs.com/job/data-engineer-azure-databricks-moondigo-warszawa": "2026-12-21T15:02:12.593Z",
+    "https://nofluffjobs.com/job/security-engineer-netskope-dlp-grant-thornton-global-delivery-center-poland-poznan": "2026-12-21T15:02:12.593Z",
+    "https://nofluffjobs.com/job/analityk-ds-bezpieczenstwa-systemow-informatycznych-rits-center-lodz": "2026-12-21T15:02:12.594Z",
+    "https://www.rabota.md/ru/locuri-de-munca/bucatar-sushi-botanica/63614": "2026-12-21T15:02:12.595Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 40,
-  "lastRunAt": "2026-12-21T14:32:02.261Z",
+  "lastRunAt": "2026-12-21T15:02:12.596Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 46,
+      "fetched": 36,
       "matched": 0
     },
     "skillshot": {
@@ -12392,7 +12400,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 138,
+      "fetched": 92,
       "matched": 0
     },
     "cv_ee": {
@@ -12420,7 +12428,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 101,
       "matched": 0
     },
     "bulldogjob_pl": {
