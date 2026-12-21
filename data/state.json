@@ -6205,7 +6205,9 @@
     "moldovaemployer::magazinerdepozitardematerialeelectrice": "2026-12-21T16:01:54.172Z",
     "moldovaemployer::inginersecuritateisntatenmuncssm": "2026-12-21T16:01:54.172Z",
     "moldovaemployer::electricianmontatordemedietensiune10kv": "2026-12-21T16:01:54.172Z",
-    "moldovaemployer::electricianmontatordejoastensiune04kv": "2026-12-21T16:01:54.172Z"
+    "moldovaemployer::electricianmontatordejoastensiune04kv": "2026-12-21T16:01:54.172Z",
+    "moldovaemployer::administratorderestaurant": "2026-12-21T16:31:50.696Z",
+    "maltaemployer::euaaadministrativeofficerinterimsupporthru": "2026-12-21T16:31:50.696Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12413,16 +12415,18 @@
     "https://www.rabota.md/ru/locuri-de-munca/magaziner-depozitar-de-materiale-electrice/147334": "2026-12-21T16:01:54.172Z",
     "https://www.rabota.md/ru/locuri-de-munca/inginer-securitate-si-sanatate-in-munca-ssm/147326": "2026-12-21T16:01:54.172Z",
     "https://www.rabota.md/ru/locuri-de-munca/electrician-montator-de-medie-tensiune-10-kv/147332": "2026-12-21T16:01:54.172Z",
-    "https://www.rabota.md/ru/locuri-de-munca/electrician-montator-de-joasa-tensiune-0-4-kv/147330": "2026-12-21T16:01:54.172Z"
+    "https://www.rabota.md/ru/locuri-de-munca/electrician-montator-de-joasa-tensiune-0-4-kv/147330": "2026-12-21T16:01:54.172Z",
+    "https://www.rabota.md/ru/locuri-de-munca/administrator-de-restaurant/85073": "2026-12-21T16:31:50.696Z",
+    "https://jobsinmalta.com/job/administrative/euaa-administrative-officer-interim-support-hru-103628": "2026-12-21T16:31:50.696Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 40,
-  "lastRunAt": "2026-12-21T16:01:54.172Z",
+  "lastRunAt": "2026-12-21T16:31:50.696Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 60,
+      "fetched": 58,
       "matched": 0
     },
     "skillshot": {
@@ -12446,7 +12450,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 250,
+      "fetched": 267,
       "matched": 0
     },
     "cv_ee": {
@@ -12474,7 +12478,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 115,
+      "fetched": 113,
       "matched": 0
     },
     "bulldogjob_pl": {
