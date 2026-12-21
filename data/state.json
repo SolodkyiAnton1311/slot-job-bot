@@ -6194,7 +6194,18 @@
     "moldovaemployer::inginergospodrie": "2026-12-21T15:31:56.731Z",
     "moldovaemployer::operatorbazdedate": "2026-12-21T15:31:56.731Z",
     "moldovaemployer::oferexpeditor": "2026-12-21T15:31:56.731Z",
-    "maltaemployer::hardrockcafefrontofhouse": "2026-12-21T15:31:56.731Z"
+    "maltaemployer::hardrockcafefrontofhouse": "2026-12-21T15:31:56.731Z",
+    "veritahr::devopsautomationengineer": "2026-12-21T16:01:54.171Z",
+    "upvanta::programistahurtownidanych": "2026-12-21T16:01:54.171Z",
+    "moldovaemployer::грузчик11000леевкишинев": "2026-12-21T16:01:54.172Z",
+    "moldovaemployer::кассирот14000лейдрокия": "2026-12-21T16:01:54.172Z",
+    "moldovaemployer::поварсушистот16000лейоргеевдрокия": "2026-12-21T16:01:54.172Z",
+    "moldovaemployer::directordeproducietablourielectricededistribuie": "2026-12-21T16:01:54.172Z",
+    "moldovaemployer::inginerelectriciancoordonator": "2026-12-21T16:01:54.172Z",
+    "moldovaemployer::magazinerdepozitardematerialeelectrice": "2026-12-21T16:01:54.172Z",
+    "moldovaemployer::inginersecuritateisntatenmuncssm": "2026-12-21T16:01:54.172Z",
+    "moldovaemployer::electricianmontatordemedietensiune10kv": "2026-12-21T16:01:54.172Z",
+    "moldovaemployer::electricianmontatordejoastensiune04kv": "2026-12-21T16:01:54.172Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12391,16 +12402,27 @@
     "https://www.rabota.md/ru/locuri-de-munca/inginer-gospodarie/147215": "2026-12-21T15:31:56.731Z",
     "https://www.rabota.md/ru/locuri-de-munca/operator-baza-de-date/147190": "2026-12-21T15:31:56.731Z",
     "https://www.rabota.md/ru/locuri-de-munca/sofer-expeditor/16246": "2026-12-21T15:31:56.731Z",
-    "https://jobsinmalta.com/job/hospitality-leisure/hard-rock-cafe-front-of-house-103630": "2026-12-21T15:31:56.731Z"
+    "https://jobsinmalta.com/job/hospitality-leisure/hard-rock-cafe-front-of-house-103630": "2026-12-21T15:31:56.731Z",
+    "https://nofluffjobs.com/job/devops-automation-engineer-verita-hr-krakow-1": "2026-12-21T16:01:54.171Z",
+    "https://nofluffjobs.com/job/programista-hurtowni-danych-upvanta-remote": "2026-12-21T16:01:54.171Z",
+    "https://www.rabota.md/ru/locuri-de-munca/gruzchik-11-000-leev-kishinev/108800": "2026-12-21T16:01:54.172Z",
+    "https://www.rabota.md/ru/locuri-de-munca/kassir-ot-14-000-ley-drokiya/139697": "2026-12-21T16:01:54.172Z",
+    "https://www.rabota.md/ru/locuri-de-munca/povar-sushist-ot-16-000-ley-orgeev-drokiya/140931": "2026-12-21T16:01:54.172Z",
+    "https://www.rabota.md/ru/locuri-de-munca/director-de-productie-tablouri-electrice-de-distributie/147329": "2026-12-21T16:01:54.172Z",
+    "https://www.rabota.md/ru/locuri-de-munca/inginer-electrician-coordonator/147325": "2026-12-21T16:01:54.172Z",
+    "https://www.rabota.md/ru/locuri-de-munca/magaziner-depozitar-de-materiale-electrice/147334": "2026-12-21T16:01:54.172Z",
+    "https://www.rabota.md/ru/locuri-de-munca/inginer-securitate-si-sanatate-in-munca-ssm/147326": "2026-12-21T16:01:54.172Z",
+    "https://www.rabota.md/ru/locuri-de-munca/electrician-montator-de-medie-tensiune-10-kv/147332": "2026-12-21T16:01:54.172Z",
+    "https://www.rabota.md/ru/locuri-de-munca/electrician-montator-de-joasa-tensiune-0-4-kv/147330": "2026-12-21T16:01:54.172Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 40,
-  "lastRunAt": "2026-12-21T15:31:56.732Z",
+  "lastRunAt": "2026-12-21T16:01:54.172Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 59,
+      "fetched": 60,
       "matched": 0
     },
     "skillshot": {
@@ -12424,7 +12446,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 174,
+      "fetched": 250,
       "matched": 0
     },
     "cv_ee": {
