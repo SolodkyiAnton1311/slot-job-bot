@@ -6231,7 +6231,14 @@
     "igt::technicalartistii": "2026-12-21T19:01:51.300Z",
     "moldovaemployer::руководительсервисногоотдела": "2026-12-21T19:01:51.302Z",
     "moldovaemployer::managervnzrisistemedenclzireiclimatizare": "2026-12-21T19:01:51.302Z",
-    "moldovaemployer::менеджерпопродажамсистемотопленияикондиционирования": "2026-12-21T19:01:51.302Z"
+    "moldovaemployer::менеджерпопродажамсистемотопленияикондиционирования": "2026-12-21T19:01:51.302Z",
+    "djinnicompany::senioremailmarketingmanagerforoutboundcoldoutreachigaming": "2026-12-21T19:31:33.113Z",
+    "moldovaemployer::administratormagazinnoustrialoveni98a": "2026-12-21T19:31:33.114Z",
+    "moldovaemployer::casieristrialoveni98a": "2026-12-21T19:31:33.114Z",
+    "moldovaemployer::motostivuitordepozitsecbotanica": "2026-12-21T19:31:33.114Z",
+    "moldovaemployer::recepionerdemrfuri": "2026-12-21T19:31:33.114Z",
+    "moldovaemployer::managermagazinorcahulменеджермагазинагкагул": "2026-12-21T19:31:33.114Z",
+    "moldovaemployer::casierinsaladecomerorbriceni": "2026-12-21T19:31:33.114Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12465,16 +12472,23 @@
     "https://rs.linkedin.com/jobs/view/technical-artist-ii-at-igt-4503102898": "2026-12-21T19:01:51.300Z",
     "https://www.rabota.md/ru/locuri-de-munca/rukovoditel-servisnogo-otdela/112640": "2026-12-21T19:01:51.302Z",
     "https://www.rabota.md/ru/locuri-de-munca/manager-vanzari-sisteme-de-incalzire-si-climatizare/135474": "2026-12-21T19:01:51.302Z",
-    "https://www.rabota.md/ru/locuri-de-munca/menedzher-po-prodazham-sistem-otopleniya-i-kondicionirovaniya/129308": "2026-12-21T19:01:51.302Z"
+    "https://www.rabota.md/ru/locuri-de-munca/menedzher-po-prodazham-sistem-otopleniya-i-kondicionirovaniya/129308": "2026-12-21T19:01:51.302Z",
+    "https://djinni.co/jobs/845236-senior-email-marketing-manager-for-outbound-c/": "2026-12-21T19:31:33.113Z",
+    "https://www.rabota.md/ru/locuri-de-munca/administrator-magazin-nou-str-ialoveni-98-a/136601": "2026-12-21T19:31:33.114Z",
+    "https://www.rabota.md/ru/locuri-de-munca/casieri-str-ialoveni-98-a/136540": "2026-12-21T19:31:33.114Z",
+    "https://www.rabota.md/ru/locuri-de-munca/motostivuitor-depozit-sec-botanica/141074": "2026-12-21T19:31:33.114Z",
+    "https://www.rabota.md/ru/locuri-de-munca/receptioner-de-marfuri/145488": "2026-12-21T19:31:33.114Z",
+    "https://www.rabota.md/ru/locuri-de-munca/manager-magazin-or-cahul-menedzher-magazina-g-kagul/142222": "2026-12-21T19:31:33.114Z",
+    "https://www.rabota.md/ru/locuri-de-munca/casieri-in-sala-de-comert-or-briceni/143571": "2026-12-21T19:31:33.114Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 40,
-  "lastRunAt": "2026-12-21T19:01:51.303Z",
+  "lastRunAt": "2026-12-21T19:31:33.114Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 60,
+      "fetched": 45,
       "matched": 0
     },
     "skillshot": {
@@ -12498,7 +12512,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 251,
+      "fetched": 266,
       "matched": 0
     },
     "cv_ee": {
@@ -12526,7 +12540,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 106,
+      "fetched": 115,
       "matched": 0
     },
     "bulldogjob_pl": {
@@ -12542,7 +12556,7 @@
       "matched": 0
     },
     "cvbankas_lt": {
-      "fetched": 15,
+      "fetched": 0,
       "matched": 0
     },
     "cvkeskus_ee": {
