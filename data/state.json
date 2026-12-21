@@ -6082,7 +6082,19 @@
     "moldovaemployer::agentdevnzrinisporeni": "2026-12-21T08:55:55.816Z",
     "moldovaemployer::juniorcdeveloperwithonboardingingermanyfollowedbyemploymentinchisinau": "2026-12-21T08:55:55.816Z",
     "lithuaniaemployer::aidimvedjasabenaktinipamainpatirtisnebtina": "2026-12-21T08:55:55.816Z",
-    "estoniaemployer::technicalseospecialist": "2026-12-21T08:55:55.816Z"
+    "estoniaemployer::technicalseospecialist": "2026-12-21T08:55:55.816Z",
+    "swisscomdevopscenterriga::iosdevelopertvpersonalcloud": "2026-12-21T09:31:59.902Z",
+    "tescotechnology::seniordataengineerstorescustomerorder": "2026-12-21T09:31:59.903Z",
+    "finturespzoo::sqldeveloperkm": "2026-12-21T09:31:59.903Z",
+    "devire::modszyaspecjalistakadsumw": "2026-12-21T09:31:59.903Z",
+    "moldovaemployer::itcontrolslead": "2026-12-21T09:31:59.904Z",
+    "moldovaemployer::asistentmanagerproiect": "2026-12-21T09:31:59.905Z",
+    "moldovaemployer::qualityspecialist": "2026-12-21T09:31:59.905Z",
+    "moldovaemployer::sofertaxiboltyandexlets": "2026-12-21T09:31:59.905Z",
+    "moldovaemployer::plsqldeveloper": "2026-12-21T09:31:59.905Z",
+    "maltaemployer::taxcorporateprofessional": "2026-12-21T09:31:59.905Z",
+    "maltaemployer::salesexecutiveb2b": "2026-12-21T09:31:59.905Z",
+    "grscyprusmalta::assistantstoremanager": "2026-12-21T09:31:59.905Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12167,16 +12179,28 @@
     "https://www.rabota.md/ru/locuri-de-munca/agent-a-de-vanzari-nisporeni/147317": "2026-12-21T08:55:55.816Z",
     "https://www.rabota.md/ru/locuri-de-munca/junior-c-developer-with-onboarding-in-germany-followed-by-employment-in-chisinau/141448": "2026-12-21T08:55:55.816Z",
     "https://www.cvbankas.lt/zaidimu-vedejas-a-be-naktiniu-pamainu-patirtis-nebutina-vilniuje/1-14202700": "2026-12-21T08:55:55.816Z",
-    "https://www.cvkeskus.ee/technical-seo-specialist-tallinnas-bmtech-baltics-ou-1071221": "2026-12-21T08:55:55.816Z"
+    "https://www.cvkeskus.ee/technical-seo-specialist-tallinnas-bmtech-baltics-ou-1071221": "2026-12-21T08:55:55.816Z",
+    "https://lv.linkedin.com/jobs/view/ios-developer-tv-personal-cloud-at-swisscom-devops-center-riga-4502869087": "2026-12-21T09:31:59.902Z",
+    "https://nofluffjobs.com/job/senior-data-engineer-stores-customer-order-tesco-technology-krakow": "2026-12-21T09:31:59.903Z",
+    "https://nofluffjobs.com/job/sql-developer-k-m-finture-warszawa": "2026-12-21T09:31:59.903Z",
+    "https://nofluffjobs.com/job/mlodszy-a-specjalista-ka-ds-umow-devire-warszawa-2": "2026-12-21T09:31:59.903Z",
+    "https://www.rabota.md/ru/locuri-de-munca/it-controls-lead/147342": "2026-12-21T09:31:59.904Z",
+    "https://www.rabota.md/ru/locuri-de-munca/asistent-manager-proiect/84407": "2026-12-21T09:31:59.905Z",
+    "https://www.rabota.md/ru/locuri-de-munca/quality-specialist/147333": "2026-12-21T09:31:59.905Z",
+    "https://www.rabota.md/ru/locuri-de-munca/sofer-taxi-bolt-yandex-lets/142564": "2026-12-21T09:31:59.905Z",
+    "https://www.rabota.md/ru/locuri-de-munca/pl-sql-developer/147340": "2026-12-21T09:31:59.905Z",
+    "https://jobsinmalta.com/job/accounting/tax-corporate-professional-103624": "2026-12-21T09:31:59.905Z",
+    "https://jobsinmalta.com/job/sales-business-development/sales-executive-b2b-102742": "2026-12-21T09:31:59.905Z",
+    "https://jobs.grsrecruitment.com/job/assistant-store-manager-12013.aspx": "2026-12-21T09:31:59.905Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 40,
-  "lastRunAt": "2026-12-21T09:01:59.930Z",
+  "lastRunAt": "2026-12-21T09:31:59.905Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 47,
+      "fetched": 51,
       "matched": 0
     },
     "skillshot": {
@@ -12200,7 +12224,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 52,
+      "fetched": 74,
       "matched": 0
     },
     "cv_ee": {
@@ -12240,7 +12264,7 @@
       "matched": 0
     },
     "grs_cy_mt": {
-      "fetched": 228,
+      "fetched": 233,
       "matched": 0
     },
     "cvbankas_lt": {
