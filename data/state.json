@@ -6118,7 +6118,13 @@
     "siipolska::applicationsecurityengineersastfmx": "2026-12-21T11:02:24.122Z",
     "b2bnetwork::seniordatagovernancedatastewardspecialistforamlrprogrammeimplementationdataqualityupliftworktrack": "2026-12-21T11:02:24.122Z",
     "peopletrustspzoo::cloudarchitectmicrosoftazurezniemieckimiangielskim": "2026-12-21T11:02:24.122Z",
-    "dcgspzoo::seniorfullstackdeveloperjavareact": "2026-12-21T11:02:24.122Z"
+    "dcgspzoo::seniorfullstackdeveloperjavareact": "2026-12-21T11:02:24.122Z",
+    "upvanta::cloudengineerawslinux": "2026-12-21T11:31:47.772Z",
+    "ubudusas::koordynatorkaprojektwzamwieiwysyekiotkm": "2026-12-21T11:31:47.772Z",
+    "creotech::phplaraveldevelopermidsenior": "2026-12-21T11:31:47.772Z",
+    "ubudusas::officemanagerzakupyifinansekm": "2026-12-21T11:31:47.772Z",
+    "siipolska::seniorfullstackdeveloperpythonreact": "2026-12-21T11:31:47.772Z",
+    "moldovaemployer::productionanalyst": "2026-12-21T11:31:47.772Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12239,16 +12245,22 @@
     "https://nofluffjobs.com/job/application-security-engineer-sast-f-m-x-sii-polska-remote": "2026-12-21T11:02:24.122Z",
     "https://nofluffjobs.com/job/senior-data-governance-data-steward-specialist-for-amlr-programme-implementation-data-quality-uplift-worktrack-b2bnetwork-gdansk": "2026-12-21T11:02:24.122Z",
     "https://nofluffjobs.com/job/cloud-architect-microsoft-azure-z-niemieckim-i-angielskim-people-trust-remote": "2026-12-21T11:02:24.122Z",
-    "https://nofluffjobs.com/job/senior-full-stack-developer-java-react-dcg-gdansk": "2026-12-21T11:02:24.122Z"
+    "https://nofluffjobs.com/job/senior-full-stack-developer-java-react-dcg-gdansk": "2026-12-21T11:02:24.122Z",
+    "https://nofluffjobs.com/job/cloud-engineer-aws-linux-upvanta-remote": "2026-12-21T11:31:47.772Z",
+    "https://nofluffjobs.com/job/koordynator-ka-projektow-zamowien-i-wysylek-iot-k-m-ubudu-sas-warszawa": "2026-12-21T11:31:47.772Z",
+    "https://nofluffjobs.com/job/php-laravel-developer-mid-senior-creotech-warszawa": "2026-12-21T11:31:47.772Z",
+    "https://nofluffjobs.com/job/office-manager-zakupy-i-finanse-k-m-ubudu-sas-warszawa": "2026-12-21T11:31:47.772Z",
+    "https://nofluffjobs.com/job/senior-fullstack-developer-python-react-sii-polska-remote": "2026-12-21T11:31:47.772Z",
+    "https://www.rabota.md/ru/locuri-de-munca/production-analyst/99262": "2026-12-21T11:31:47.772Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 40,
-  "lastRunAt": "2026-12-21T11:02:24.123Z",
+  "lastRunAt": "2026-12-21T11:31:47.773Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 21,
+      "fetched": 40,
       "matched": 0
     },
     "skillshot": {
@@ -12272,7 +12284,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 130,
+      "fetched": 74,
       "matched": 0
     },
     "cv_ee": {
@@ -12296,11 +12308,11 @@
       "matched": 0
     },
     "hr_ge": {
-      "fetched": 18,
+      "fetched": 38,
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 108,
+      "fetched": 115,
       "matched": 0
     },
     "bulldogjob_pl": {
