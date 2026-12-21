@@ -6215,7 +6215,16 @@
     "masterborn::juniorbackenddeveloperpython": "2026-12-21T18:01:54.381Z",
     "moldovaemployer::продавецконсультантshoppingmalldova": "2026-12-21T18:01:54.382Z",
     "moldovaemployer::vnztorconsultant1460019600leibrut": "2026-12-21T18:01:54.382Z",
-    "moldovaemployer::сolaboratoralserviciuluidesecuritatecontrolorlacasedemarcatnmagazin": "2026-12-21T18:01:54.382Z"
+    "moldovaemployer::сolaboratoralserviciuluidesecuritatecontrolorlacasedemarcatnmagazin": "2026-12-21T18:01:54.382Z",
+    "moldovaemployer::водителигрузовыхавтомобилейфуркатегорияce": "2026-12-21T18:31:36.296Z",
+    "moldovaemployer::операторcallцентрaсознаниемнемецкогоязыка": "2026-12-21T18:31:36.296Z",
+    "moldovaemployer::специалистыпоремонтуитехническомуобслуживанию": "2026-12-21T18:31:36.296Z",
+    "moldovaemployer::менеджерпозакупкампродуктовпитанияимпортиэкспорт": "2026-12-21T18:31:36.296Z",
+    "moldovaemployer::шефповарblackrabbit": "2026-12-21T18:31:36.296Z",
+    "moldovaemployer::buctarbuctrierece": "2026-12-21T18:31:36.296Z",
+    "moldovaemployer::buctaruniversal": "2026-12-21T18:31:36.296Z",
+    "moldovaemployer::повархолодногоцеха": "2026-12-21T18:31:36.296Z",
+    "moldovaemployer::поваруниверсал": "2026-12-21T18:31:36.296Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12433,16 +12442,25 @@
     "https://nofluffjobs.com/job/junior-backend-developer-python-masterborn-remote": "2026-12-21T18:01:54.381Z",
     "https://www.rabota.md/ru/locuri-de-munca/prodavec-konsultant-shopping-malldova/101167": "2026-12-21T18:01:54.382Z",
     "https://www.rabota.md/ru/locuri-de-munca/vanzator-consultant-14-600-19-600-lei-brut/9311": "2026-12-21T18:01:54.382Z",
-    "https://www.rabota.md/ru/locuri-de-munca/solaborator-al-serviciului-de-securitate-controlor-la-case-de-marcat-in-magazin/5097": "2026-12-21T18:01:54.382Z"
+    "https://www.rabota.md/ru/locuri-de-munca/solaborator-al-serviciului-de-securitate-controlor-la-case-de-marcat-in-magazin/5097": "2026-12-21T18:01:54.382Z",
+    "https://www.rabota.md/ru/locuri-de-munca/voditeli-gruzovyh-avtomobiley-fur-kategoriya-ce/146518": "2026-12-21T18:31:36.296Z",
+    "https://www.rabota.md/ru/locuri-de-munca/operator-call-centra-so-znaniem-nemeckogo-yazyka/42628": "2026-12-21T18:31:36.296Z",
+    "https://www.rabota.md/ru/locuri-de-munca/specialisty-po-remontu-i-tehnicheskomu-obsluzhivaniyu/146509": "2026-12-21T18:31:36.296Z",
+    "https://www.rabota.md/ru/locuri-de-munca/menedzher-po-zakupkam-produktov-pitaniya-import-i-eksport/146034": "2026-12-21T18:31:36.296Z",
+    "https://www.rabota.md/ru/locuri-de-munca/shef-povar-black-rabbit/59746": "2026-12-21T18:31:36.296Z",
+    "https://www.rabota.md/ru/locuri-de-munca/bucatar-bucatarie-rece/59193": "2026-12-21T18:31:36.296Z",
+    "https://www.rabota.md/ru/locuri-de-munca/bucatar-universal/39393": "2026-12-21T18:31:36.296Z",
+    "https://www.rabota.md/ru/locuri-de-munca/povar-holodnogo-ceha/39229": "2026-12-21T18:31:36.296Z",
+    "https://www.rabota.md/ru/locuri-de-munca/povar-universal/69655": "2026-12-21T18:31:36.296Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 40,
-  "lastRunAt": "2026-12-21T18:01:54.382Z",
+  "lastRunAt": "2026-12-21T18:31:36.297Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 54,
+      "fetched": 44,
       "matched": 0
     },
     "skillshot": {
@@ -12466,7 +12484,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 254,
+      "fetched": 238,
       "matched": 0
     },
     "cv_ee": {
@@ -12494,7 +12512,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 114,
+      "fetched": 116,
       "matched": 0
     },
     "bulldogjob_pl": {
