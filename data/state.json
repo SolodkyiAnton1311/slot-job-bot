@@ -6209,7 +6209,9 @@
     "moldovaemployer::administratorderestaurant": "2026-12-21T16:31:50.696Z",
     "maltaemployer::euaaadministrativeofficerinterimsupporthru": "2026-12-21T16:31:50.696Z",
     "playtech::softwareengineer": "2026-12-21T17:01:55.720Z",
-    "mindboxspzoo::governancemanager": "2026-12-21T17:01:55.721Z"
+    "mindboxspzoo::governancemanager": "2026-12-21T17:01:55.721Z",
+    "latvijasmobilaistelefonssia::veckaisfullstackprogrammatrasizstrdtjsaphpvuejs": "2026-12-21T17:32:00.839Z",
+    "balyasnyassetmanagementlp::frontendengineerrisktechnology": "2026-12-21T17:32:00.839Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12421,16 +12423,18 @@
     "https://www.rabota.md/ru/locuri-de-munca/administrator-de-restaurant/85073": "2026-12-21T16:31:50.696Z",
     "https://jobsinmalta.com/job/administrative/euaa-administrative-officer-interim-support-hru-103628": "2026-12-21T16:31:50.696Z",
     "https://cy.linkedin.com/jobs/view/software-engineer-at-playtech-4504818966": "2026-12-21T17:01:55.720Z",
-    "https://nofluffjobs.com/job/governance-manager-mindbox-krakow": "2026-12-21T17:01:55.721Z"
+    "https://nofluffjobs.com/job/governance-manager-mindbox-krakow": "2026-12-21T17:01:55.721Z",
+    "https://lv.linkedin.com/jobs/view/vec%C4%81kais-%C4%81-full-stack-programmat%C5%ABras-izstr%C4%81d%C4%81t%C4%81js-a-php-vue-js-at-latvijas-mobilais-telefons-sia-4504022943": "2026-12-21T17:32:00.839Z",
+    "https://pl.linkedin.com/jobs/view/front-end-engineer-risk-technology-at-balyasny-asset-management-l-p-4481689132": "2026-12-21T17:32:00.839Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 40,
-  "lastRunAt": "2026-12-21T17:01:55.722Z",
+  "lastRunAt": "2026-12-21T17:32:00.842Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 47,
+      "fetched": 49,
       "matched": 0
     },
     "skillshot": {
@@ -12482,7 +12486,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 108,
+      "fetched": 116,
       "matched": 0
     },
     "bulldogjob_pl": {
