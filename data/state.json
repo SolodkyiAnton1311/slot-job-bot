@@ -6207,7 +6207,9 @@
     "moldovaemployer::electricianmontatordemedietensiune10kv": "2026-12-21T16:01:54.172Z",
     "moldovaemployer::electricianmontatordejoastensiune04kv": "2026-12-21T16:01:54.172Z",
     "moldovaemployer::administratorderestaurant": "2026-12-21T16:31:50.696Z",
-    "maltaemployer::euaaadministrativeofficerinterimsupporthru": "2026-12-21T16:31:50.696Z"
+    "maltaemployer::euaaadministrativeofficerinterimsupporthru": "2026-12-21T16:31:50.696Z",
+    "playtech::softwareengineer": "2026-12-21T17:01:55.720Z",
+    "mindboxspzoo::governancemanager": "2026-12-21T17:01:55.721Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12417,16 +12419,18 @@
     "https://www.rabota.md/ru/locuri-de-munca/electrician-montator-de-medie-tensiune-10-kv/147332": "2026-12-21T16:01:54.172Z",
     "https://www.rabota.md/ru/locuri-de-munca/electrician-montator-de-joasa-tensiune-0-4-kv/147330": "2026-12-21T16:01:54.172Z",
     "https://www.rabota.md/ru/locuri-de-munca/administrator-de-restaurant/85073": "2026-12-21T16:31:50.696Z",
-    "https://jobsinmalta.com/job/administrative/euaa-administrative-officer-interim-support-hru-103628": "2026-12-21T16:31:50.696Z"
+    "https://jobsinmalta.com/job/administrative/euaa-administrative-officer-interim-support-hru-103628": "2026-12-21T16:31:50.696Z",
+    "https://cy.linkedin.com/jobs/view/software-engineer-at-playtech-4504818966": "2026-12-21T17:01:55.720Z",
+    "https://nofluffjobs.com/job/governance-manager-mindbox-krakow": "2026-12-21T17:01:55.721Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 40,
-  "lastRunAt": "2026-12-21T16:31:50.696Z",
+  "lastRunAt": "2026-12-21T17:01:55.722Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 58,
+      "fetched": 47,
       "matched": 0
     },
     "skillshot": {
@@ -12450,7 +12454,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 267,
+      "fetched": 254,
       "matched": 0
     },
     "cv_ee": {
@@ -12478,7 +12482,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 113,
+      "fetched": 108,
       "matched": 0
     },
     "bulldogjob_pl": {
