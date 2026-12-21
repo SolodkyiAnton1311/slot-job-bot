@@ -6124,7 +6124,17 @@
     "creotech::phplaraveldevelopermidsenior": "2026-12-21T11:31:47.772Z",
     "ubudusas::officemanagerzakupyifinansekm": "2026-12-21T11:31:47.772Z",
     "siipolska::seniorfullstackdeveloperpythonreact": "2026-12-21T11:31:47.772Z",
-    "moldovaemployer::productionanalyst": "2026-12-21T11:31:47.772Z"
+    "moldovaemployer::productionanalyst": "2026-12-21T11:31:47.772Z",
+    "dcgspzoo::itinfrastructurespecialistenterpriseprinting": "2026-12-21T12:02:04.272Z",
+    "moldovaemployer::работникпроизводстваиупаковкишпротава": "2026-12-21T12:02:04.273Z",
+    "moldovaemployer::работникскладаилова": "2026-12-21T12:02:04.273Z",
+    "moldovaemployer::opendecktruckdispatcherusatransportationmarket": "2026-12-21T12:02:04.273Z",
+    "moldovaemployer::работникпроизводстваупаковщиккофепольша": "2026-12-21T12:02:04.273Z",
+    "moldovaemployer::комплектовщикавтомобильныхзапчастейсосновец": "2026-12-21T12:02:04.273Z",
+    "moldovaemployer::упаковщиккофе": "2026-12-21T12:02:04.273Z",
+    "moldovaemployer::операторколлцентранагорячиезвонки": "2026-12-21T12:02:04.273Z",
+    "moldovaemployer::операторcallcenterудаленнонадому": "2026-12-21T12:02:04.273Z",
+    "moldovaemployer::менеджерпопродажамрумынскийязыкудаленно": "2026-12-21T12:02:04.273Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12251,16 +12261,26 @@
     "https://nofluffjobs.com/job/php-laravel-developer-mid-senior-creotech-warszawa": "2026-12-21T11:31:47.772Z",
     "https://nofluffjobs.com/job/office-manager-zakupy-i-finanse-k-m-ubudu-sas-warszawa": "2026-12-21T11:31:47.772Z",
     "https://nofluffjobs.com/job/senior-fullstack-developer-python-react-sii-polska-remote": "2026-12-21T11:31:47.772Z",
-    "https://www.rabota.md/ru/locuri-de-munca/production-analyst/99262": "2026-12-21T11:31:47.772Z"
+    "https://www.rabota.md/ru/locuri-de-munca/production-analyst/99262": "2026-12-21T11:31:47.772Z",
+    "https://nofluffjobs.com/job/it-infrastructure-specialist-enterprise-printing-dcg-warszawa": "2026-12-21T12:02:04.272Z",
+    "https://www.rabota.md/ru/locuri-de-munca/rabotnik-proizvodstva-i-upakovki-shprotava/146642": "2026-12-21T12:02:04.273Z",
+    "https://www.rabota.md/ru/locuri-de-munca/rabotnik-sklada-ilova/146641": "2026-12-21T12:02:04.273Z",
+    "https://www.rabota.md/ru/locuri-de-munca/opendeck-truck-dispatcher-usa-transportation-market/147322": "2026-12-21T12:02:04.273Z",
+    "https://www.rabota.md/ru/locuri-de-munca/rabotnik-proizvodstva-upakovschik-kofe-polsha/147032": "2026-12-21T12:02:04.273Z",
+    "https://www.rabota.md/ru/locuri-de-munca/komplektovschik-avtomobilnyh-zapchastey-sosnovec/146643": "2026-12-21T12:02:04.273Z",
+    "https://www.rabota.md/ru/locuri-de-munca/upakovschik-kofe/147033": "2026-12-21T12:02:04.273Z",
+    "https://www.rabota.md/ru/locuri-de-munca/operator-koll-centra-na-goryachie-zvonki/144897": "2026-12-21T12:02:04.273Z",
+    "https://www.rabota.md/ru/locuri-de-munca/operator-call-center-udalenno-na-domu/144866": "2026-12-21T12:02:04.273Z",
+    "https://www.rabota.md/ru/locuri-de-munca/menedzher-po-prodazham-rumynskiy-yazyk-udalenno/140879": "2026-12-21T12:02:04.273Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 40,
-  "lastRunAt": "2026-12-21T11:31:47.773Z",
+  "lastRunAt": "2026-12-21T12:02:04.274Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 40,
+      "fetched": 50,
       "matched": 0
     },
     "skillshot": {
@@ -12284,7 +12304,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 74,
+      "fetched": 222,
       "matched": 0
     },
     "cv_ee": {
@@ -12312,7 +12332,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 115,
+      "fetched": 113,
       "matched": 0
     },
     "bulldogjob_pl": {
