@@ -6248,7 +6248,9 @@
     "maltaemployer::seniortechnicianforemanelectricalrenewablesystems": "2026-12-21T20:31:54.605Z",
     "maltaemployer::cateringsalesrepresentative": "2026-12-21T20:31:54.605Z",
     "maltaemployer::motorclaimscostcontrolassociate": "2026-12-21T21:31:50.471Z",
-    "grscyprusmalta::chieffinancialofficercfo": "2026-12-21T21:31:50.471Z"
+    "grscyprusmalta::chieffinancialofficercfo": "2026-12-21T21:31:50.471Z",
+    "maltaemployer::accountsexecutivefmcg": "2026-12-21T22:31:45.960Z",
+    "maltaemployer::propertyconsultantturkishspeaking": "2026-12-21T22:31:45.960Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12499,16 +12501,18 @@
     "https://jobsinmalta.com/job/skilled-work/senior-technician-foreman-electrical-renewable-systems-94958": "2026-12-21T20:31:54.605Z",
     "https://jobsinmalta.com/job/sales-business-development/catering-sales-representative-80573": "2026-12-21T20:31:54.605Z",
     "https://jobsinmalta.com/job/insurance/motor-claims-cost-control-associate-91073": "2026-12-21T21:31:50.471Z",
-    "https://jobs.grsrecruitment.com/job/chief-financial-officer-(cfo)-11926.aspx": "2026-12-21T21:31:50.471Z"
+    "https://jobs.grsrecruitment.com/job/chief-financial-officer-(cfo)-11926.aspx": "2026-12-21T21:31:50.471Z",
+    "https://jobsinmalta.com/job/accounting/accounts-executive-fmcg-101674": "2026-12-21T22:31:45.960Z",
+    "https://jobsinmalta.com/job/estate-agent/property-consultant-turkish-speaking-87550": "2026-12-21T22:31:45.960Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 40,
-  "lastRunAt": "2026-12-21T22:01:49.478Z",
+  "lastRunAt": "2026-12-21T22:31:45.961Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 39,
+      "fetched": 60,
       "matched": 0
     },
     "skillshot": {
