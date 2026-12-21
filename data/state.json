@@ -6182,7 +6182,19 @@
     "moondigospzoo::dataengineerazuredatabricks": "2026-12-21T15:02:12.593Z",
     "grantthorntonglobaldeliverycenterpoland::securityengineernetskopedlp": "2026-12-21T15:02:12.593Z",
     "ritscenter::analitykdsbezpieczestwasystemwinformatycznych": "2026-12-21T15:02:12.594Z",
-    "moldovaemployer::buctarsushibotanica": "2026-12-21T15:02:12.595Z"
+    "moldovaemployer::buctarsushibotanica": "2026-12-21T15:02:12.595Z",
+    "doueuemployer::seniorazuredevopsengineer6173": "2026-12-21T15:31:56.729Z",
+    "upvanta::creatioconsultantconfiguratormidsenior": "2026-12-21T15:31:56.730Z",
+    "acaisoftpolandspzoo::secopsmobilereverseengineering": "2026-12-21T15:31:56.730Z",
+    "siipolska::accountspayableglobalprocessowner": "2026-12-21T15:31:56.730Z",
+    "siipolska::seniorprojectmanagerwithsapsdexperience": "2026-12-21T15:31:56.730Z",
+    "grantthorntonglobaldeliverycenterpoland::securityengineercrowdstrikeedr": "2026-12-21T15:31:56.730Z",
+    "siipolska::seniornetfullstackdeveloperwithangularfmx": "2026-12-21T15:31:56.730Z",
+    "moldovaemployer::qualityengineer": "2026-12-21T15:31:56.731Z",
+    "moldovaemployer::inginergospodrie": "2026-12-21T15:31:56.731Z",
+    "moldovaemployer::operatorbazdedate": "2026-12-21T15:31:56.731Z",
+    "moldovaemployer::oferexpeditor": "2026-12-21T15:31:56.731Z",
+    "maltaemployer::hardrockcafefrontofhouse": "2026-12-21T15:31:56.731Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12367,16 +12379,28 @@
     "https://nofluffjobs.com/job/data-engineer-azure-databricks-moondigo-warszawa": "2026-12-21T15:02:12.593Z",
     "https://nofluffjobs.com/job/security-engineer-netskope-dlp-grant-thornton-global-delivery-center-poland-poznan": "2026-12-21T15:02:12.593Z",
     "https://nofluffjobs.com/job/analityk-ds-bezpieczenstwa-systemow-informatycznych-rits-center-lodz": "2026-12-21T15:02:12.594Z",
-    "https://www.rabota.md/ru/locuri-de-munca/bucatar-sushi-botanica/63614": "2026-12-21T15:02:12.595Z"
+    "https://www.rabota.md/ru/locuri-de-munca/bucatar-sushi-botanica/63614": "2026-12-21T15:02:12.595Z",
+    "https://dou.eu/jobs/1797865518997d": "2026-12-21T15:31:56.729Z",
+    "https://nofluffjobs.com/job/creatio-consultant-configurator-mid-senior-upvanta-warszawa": "2026-12-21T15:31:56.730Z",
+    "https://nofluffjobs.com/job/secops-mobile-reverse-engineering-acaisoft-poland-remote": "2026-12-21T15:31:56.730Z",
+    "https://nofluffjobs.com/job/accounts-payable-global-process-owner-sii-polska-remote": "2026-12-21T15:31:56.730Z",
+    "https://nofluffjobs.com/job/senior-project-manager-with-sap-sd-experience-sii-polska-remote": "2026-12-21T15:31:56.730Z",
+    "https://nofluffjobs.com/job/security-engineer-crowdstrike-edr-grant-thornton-global-delivery-center-poland-poznan": "2026-12-21T15:31:56.730Z",
+    "https://nofluffjobs.com/job/senior-net-fullstack-developer-with-angular-f-m-x-sii-polska-katowice": "2026-12-21T15:31:56.730Z",
+    "https://www.rabota.md/ru/locuri-de-munca/quality-engineer/121064": "2026-12-21T15:31:56.731Z",
+    "https://www.rabota.md/ru/locuri-de-munca/inginer-gospodarie/147215": "2026-12-21T15:31:56.731Z",
+    "https://www.rabota.md/ru/locuri-de-munca/operator-baza-de-date/147190": "2026-12-21T15:31:56.731Z",
+    "https://www.rabota.md/ru/locuri-de-munca/sofer-expeditor/16246": "2026-12-21T15:31:56.731Z",
+    "https://jobsinmalta.com/job/hospitality-leisure/hard-rock-cafe-front-of-house-103630": "2026-12-21T15:31:56.731Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 40,
-  "lastRunAt": "2026-12-21T15:02:12.596Z",
+  "lastRunAt": "2026-12-21T15:31:56.732Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 36,
+      "fetched": 59,
       "matched": 0
     },
     "skillshot": {
@@ -12400,7 +12424,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 92,
+      "fetched": 174,
       "matched": 0
     },
     "cv_ee": {
@@ -12428,7 +12452,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 101,
+      "fetched": 115,
       "matched": 0
     },
     "bulldogjob_pl": {
