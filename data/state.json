@@ -6172,7 +6172,13 @@
     "moldovaemployer::customersupportspecialist": "2026-12-21T14:01:51.358Z",
     "moldovaemployer::truckdispatchersundaythursday": "2026-12-21T14:01:51.358Z",
     "moldovaemployer::customersupportspecialistnightshift": "2026-12-21T14:01:51.358Z",
-    "moldovaemployer::наладчиктехнологическогооборудования": "2026-12-21T14:01:51.358Z"
+    "moldovaemployer::наладчиктехнологическогооборудования": "2026-12-21T14:01:51.358Z",
+    "djinnicompany::senioraffiliatemanagerigamingtier1geos": "2026-12-21T14:32:02.258Z",
+    "darizespzoo::sapplatformleadbasisbtp": "2026-12-21T14:32:02.259Z",
+    "siipolska::seniorwebbusinessanalystbankingsectorfmx": "2026-12-21T14:32:02.259Z",
+    "siipolska::seniorbusinessanalystenova365erpfmx": "2026-12-21T14:32:02.259Z",
+    "moldovaemployer::afterhoursdispatchercarhauling": "2026-12-21T14:32:02.261Z",
+    "maltaemployer::civilcommerciallawyerlitigation": "2026-12-21T14:32:02.261Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12347,16 +12353,22 @@
     "https://www.rabota.md/ru/locuri-de-munca/customer-support-specialist/134617": "2026-12-21T14:01:51.358Z",
     "https://www.rabota.md/ru/locuri-de-munca/truck-dispatcher-sundaythursday/127614": "2026-12-21T14:01:51.358Z",
     "https://www.rabota.md/ru/locuri-de-munca/customer-support-specialist-night-shift/128142": "2026-12-21T14:01:51.358Z",
-    "https://www.rabota.md/ru/locuri-de-munca/naladchik-tehnologicheskogo-oborudovaniya/75166": "2026-12-21T14:01:51.358Z"
+    "https://www.rabota.md/ru/locuri-de-munca/naladchik-tehnologicheskogo-oborudovaniya/75166": "2026-12-21T14:01:51.358Z",
+    "https://djinni.co/jobs/863255-senior-affiliate-manager-igaming-tier-1-geos/": "2026-12-21T14:32:02.258Z",
+    "https://nofluffjobs.com/job/sap-platform-lead-basis-btp-darize-remote": "2026-12-21T14:32:02.259Z",
+    "https://nofluffjobs.com/job/senior-web-business-analyst-banking-sector-f-m-x-sii-polska-warszawa": "2026-12-21T14:32:02.259Z",
+    "https://nofluffjobs.com/job/senior-business-analyst-enova365-erp-f-m-x-sii-polska-krakow": "2026-12-21T14:32:02.259Z",
+    "https://www.rabota.md/ru/locuri-de-munca/after-hours-dispatcher-car-hauling/132790": "2026-12-21T14:32:02.261Z",
+    "https://jobsinmalta.com/job/legal/civil-commercial-lawyer-litigation-93724": "2026-12-21T14:32:02.261Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 40,
-  "lastRunAt": "2026-12-21T14:01:51.358Z",
+  "lastRunAt": "2026-12-21T14:32:02.261Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 56,
+      "fetched": 46,
       "matched": 0
     },
     "skillshot": {
@@ -12380,7 +12392,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 118,
+      "fetched": 138,
       "matched": 0
     },
     "cv_ee": {
