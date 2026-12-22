@@ -6280,7 +6280,9 @@
     "maltaemployer::euaainfrastructurestorageandserversexpertinterimsupportids": "2026-12-22T06:01:46.409Z",
     "moldovaemployer::cgвидеорежиссеригровыхтрейлеров": "2026-12-22T06:31:46.399Z",
     "moldovaemployer::managerdepartamentsemine": "2026-12-22T06:31:46.400Z",
-    "moldovaemployer::менеджерпопродажамсельскохозяйственнойтехники": "2026-12-22T06:31:46.400Z"
+    "moldovaemployer::менеджерпопродажамсельскохозяйственнойтехники": "2026-12-22T06:31:46.400Z",
+    "bimodalsolutions::juniorplanningplatformdeveloperibmplanninganalyticstm1": "2026-12-22T07:01:42.326Z",
+    "moldovaemployer::баристаботаника": "2026-12-22T07:01:42.327Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12563,16 +12565,18 @@
     "https://jobsinmalta.com/job/technical-infrastructure/euaa-infrastructure-storage-and-servers-expert-interim-support-ids-103629": "2026-12-22T06:01:46.409Z",
     "https://www.rabota.md/ru/locuri-de-munca/cg-video-rezhisser-igrovyh-treylerov/131565": "2026-12-22T06:31:46.399Z",
     "https://www.rabota.md/ru/locuri-de-munca/manager-departament-seminte/144142": "2026-12-22T06:31:46.400Z",
-    "https://www.rabota.md/ru/locuri-de-munca/menedzher-po-prodazham-selskohozyaystvennoy-tehniki/144475": "2026-12-22T06:31:46.400Z"
+    "https://www.rabota.md/ru/locuri-de-munca/menedzher-po-prodazham-selskohozyaystvennoy-tehniki/144475": "2026-12-22T06:31:46.400Z",
+    "https://nofluffjobs.com/job/junior-planning-platform-developer-ibm-planning-analytics-tm1-bimodal-solutions-krakow": "2026-12-22T07:01:42.326Z",
+    "https://www.rabota.md/ru/locuri-de-munca/barista-botanika/99579": "2026-12-22T07:01:42.327Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 40,
-  "lastRunAt": "2026-12-22T06:31:46.400Z",
+  "lastRunAt": "2026-12-22T07:01:42.327Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 57,
+      "fetched": 44,
       "matched": 0
     },
     "skillshot": {
@@ -12596,7 +12600,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 116,
+      "fetched": 132,
       "matched": 0
     },
     "cv_ee": {
@@ -12624,7 +12628,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 115,
+      "fetched": 113,
       "matched": 0
     },
     "bulldogjob_pl": {
