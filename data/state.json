@@ -6492,7 +6492,13 @@
     "moldovaemployer::businesssystemanalystasistemelorinformaticedepartamentulanalizatehnologicaasistemelorinformaionale": "2026-12-22T16:02:02.706Z",
     "moldovaemployer::managerprodussecialendingdepartamentulmarketing": "2026-12-22T16:02:02.706Z",
     "moldovaemployer::digitalmarketingmanagerseciamarketingicercetridepartamentulmarketing": "2026-12-22T16:02:02.706Z",
-    "moldovaemployer::asistentadministratormecanic": "2026-12-22T16:02:02.707Z"
+    "moldovaemployer::asistentadministratormecanic": "2026-12-22T16:02:02.707Z",
+    "foundtalent::technicallead": "2026-12-22T17:02:15.250Z",
+    "1dea::seniordataengineerniemieckidagsterpythondbtcore": "2026-12-22T17:02:15.250Z",
+    "moldovaemployer::печатникфлексографическоймашиныот21000лейкишинёв": "2026-12-22T17:02:15.251Z",
+    "moldovaemployer::колористхимикспециалистпоподборуисмешиваниюкрасокот16000лей": "2026-12-22T17:02:15.251Z",
+    "moldovaemployer::заместительначальникапроизводства": "2026-12-22T17:02:15.251Z",
+    "moldovaemployer::casiertelecentrubuiucani": "2026-12-22T17:02:15.251Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12987,16 +12993,22 @@
     "https://www.rabota.md/ru/locuri-de-munca/business-system-analyst-a-sistemelor-informatice-departamentul-analiza-tehnologica-a-sistemelor-informationale/146974": "2026-12-22T16:02:02.706Z",
     "https://www.rabota.md/ru/locuri-de-munca/manager-produs-sectia-lending-departamentul-marketing/146978": "2026-12-22T16:02:02.706Z",
     "https://www.rabota.md/ru/locuri-de-munca/digital-marketing-manager-sectia-marketing-si-cercetari-departamentul-marketing/146979": "2026-12-22T16:02:02.706Z",
-    "https://www.rabota.md/ru/locuri-de-munca/asistent-administrator-mecanic/146796": "2026-12-22T16:02:02.707Z"
+    "https://www.rabota.md/ru/locuri-de-munca/asistent-administrator-mecanic/146796": "2026-12-22T16:02:02.707Z",
+    "https://lv.linkedin.com/jobs/view/technical-lead-at-found-talent-4505424407": "2026-12-22T17:02:15.250Z",
+    "https://nofluffjobs.com/job/senior-data-engineer-niemiecki-dagster-python-dbt-core-1dea-remote": "2026-12-22T17:02:15.250Z",
+    "https://www.rabota.md/ru/locuri-de-munca/pechatnik-fleksograficheskoy-mashiny-ot-21000-ley-kishinev/102885": "2026-12-22T17:02:15.251Z",
+    "https://www.rabota.md/ru/locuri-de-munca/kolorist-himik-specialist-po-podboru-i-smeshivaniyu-krasok-ot-16000-ley/76989": "2026-12-22T17:02:15.251Z",
+    "https://www.rabota.md/ru/locuri-de-munca/zamestitel-nachalnika-proizvodstva/144996": "2026-12-22T17:02:15.251Z",
+    "https://www.rabota.md/ru/locuri-de-munca/casier-a-telecentru-buiucani/65464": "2026-12-22T17:02:15.251Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-22T16:31:48.302Z",
+  "lastRunAt": "2026-12-22T17:02:15.251Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 58,
+      "fetched": 40,
       "matched": 0
     },
     "skillshot": {
@@ -13020,7 +13032,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 204,
+      "fetched": 187,
       "matched": 0
     },
     "cv_ee": {
