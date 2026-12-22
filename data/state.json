@@ -6369,7 +6369,15 @@
     "moldovaemployer::бармен": "2026-12-22T10:02:08.834Z",
     "moldovaemployer::поваргорячегоцеха": "2026-12-22T10:02:08.834Z",
     "grscyprusmalta::cloudengineer": "2026-12-22T10:02:08.834Z",
-    "grscyprusmalta::systemsengineer": "2026-12-22T10:02:08.834Z"
+    "grscyprusmalta::systemsengineer": "2026-12-22T10:02:08.834Z",
+    "addtalentsolutions::vipaccountmanagerigaming": "2026-12-22T10:31:47.897Z",
+    "moondigospzoo::senioritarchitekthadr": "2026-12-22T10:31:47.897Z",
+    "mendio::technicalsupportengineer": "2026-12-22T10:31:47.897Z",
+    "veevasystems::juniortechconsultantgraduateprogram": "2026-12-22T10:31:47.897Z",
+    "darizespzoo::seniorcrmbusinessanalystparttime": "2026-12-22T10:31:47.897Z",
+    "moldovaemployer::inginerserviceсервисинженер": "2026-12-22T10:31:47.898Z",
+    "moldovaemployer::inginerspecialistnconectareaserviciilordetelecomunicaiiинженерпоподключенияминтернеттвтелефония": "2026-12-22T10:31:47.898Z",
+    "moldovaemployer::менеджерпопродажамиобслуживаниюклиентов": "2026-12-22T10:31:47.898Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12741,16 +12749,24 @@
     "https://www.rabota.md/ru/locuri-de-munca/barmen/124488": "2026-12-22T10:02:08.834Z",
     "https://www.rabota.md/ru/locuri-de-munca/povar-goryachego-ceha/83878": "2026-12-22T10:02:08.834Z",
     "https://jobs.grsrecruitment.com/job/cloud-engineer-12016.aspx": "2026-12-22T10:02:08.834Z",
-    "https://jobs.grsrecruitment.com/job/systems-engineer-12015.aspx": "2026-12-22T10:02:08.834Z"
+    "https://jobs.grsrecruitment.com/job/systems-engineer-12015.aspx": "2026-12-22T10:02:08.834Z",
+    "https://jobs.dou.ua/companies/add-talent-solutions/vacancies/328488/": "2026-12-22T10:31:47.897Z",
+    "https://nofluffjobs.com/job/senior-it-architekt-ha-dr-moondigo-warszawa": "2026-12-22T10:31:47.897Z",
+    "https://nofluffjobs.com/job/technical-support-engineer-mend-io-remote": "2026-12-22T10:31:47.897Z",
+    "https://nofluffjobs.com/job/junior-tech-consultant-graduate-program-veeva-systems-remote": "2026-12-22T10:31:47.897Z",
+    "https://nofluffjobs.com/job/senior-crm-business-analyst-part-time-darize-remote": "2026-12-22T10:31:47.897Z",
+    "https://www.rabota.md/ru/locuri-de-munca/inginer-service-servis-inzhener/15035": "2026-12-22T10:31:47.898Z",
+    "https://www.rabota.md/ru/locuri-de-munca/inginer-specialist-in-conectare-a-serviciilor-de-telecomunicatii-inzhener-po-podklyucheniyam-internet-tv-telefoniya/22977": "2026-12-22T10:31:47.898Z",
+    "https://www.rabota.md/ru/locuri-de-munca/menedzher-po-prodazham-i-obsluzhivaniyu-klientov/17003": "2026-12-22T10:31:47.898Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 40,
-  "lastRunAt": "2026-12-22T10:02:08.834Z",
+  "lastRunAt": "2026-12-22T10:31:47.898Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 38,
+      "fetched": 54,
       "matched": 0
     },
     "skillshot": {
@@ -12774,7 +12790,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 211,
+      "fetched": 148,
       "matched": 0
     },
     "cv_ee": {
@@ -12802,7 +12818,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 114,
+      "fetched": 110,
       "matched": 0
     },
     "bulldogjob_pl": {
