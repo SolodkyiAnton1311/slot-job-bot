@@ -6410,7 +6410,14 @@
     "maltaemployer::procurementassociate": "2026-12-22T12:01:54.096Z",
     "qatesterforenjoystudiosainwarszawabiaoka::qatester": "2026-12-22T12:31:42.357Z",
     "itmatch::marketingmixmodellingmmmconsultant": "2026-12-22T12:31:42.358Z",
-    "essexsolutionsbalkandoo::itbusinesssystemsanalystfinanceandpurchasing": "2026-12-22T12:31:42.359Z"
+    "essexsolutionsbalkandoo::itbusinesssystemsanalystfinanceandpurchasing": "2026-12-22T12:31:42.359Z",
+    "infinityquest::frontenddeveloperangular": "2026-12-22T13:02:05.029Z",
+    "thriveitsystems::frontenddeveloperangular": "2026-12-22T13:02:05.029Z",
+    "antal::technicalprogrammanagerprojectmanager": "2026-12-22T13:02:05.029Z",
+    "tmobilepolska::starszyspecjalistakadsrozwojusprzedayitransformacjibiznesowejict": "2026-12-22T13:02:05.029Z",
+    "moldovaemployer::oferexpeditorcategoriac": "2026-12-22T13:02:05.030Z",
+    "moldovaemployer::vnztordeprodusealimentare": "2026-12-22T13:02:05.030Z",
+    "maltaemployer::financialcontrollermalta": "2026-12-22T13:02:05.030Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12823,16 +12830,23 @@
     "https://jobsinmalta.com/job/supply-chain-warehousing/procurement-associate-102888": "2026-12-22T12:01:54.096Z",
     "https://www.skillshot.pl/jobs/40202-qa-tester-at-enjoy-studio-s-a": "2026-12-22T12:31:42.357Z",
     "https://nofluffjobs.com/job/marketing-mix-modelling-mmm-consultant-itmatch-warszawa": "2026-12-22T12:31:42.358Z",
-    "https://www.helloworld.rs/posao/IT-Business-Systems-Analyst-Finance-And-Purchasing/Essex-Solutions-Balkan-d.o.o/772305": "2026-12-22T12:31:42.359Z"
+    "https://www.helloworld.rs/posao/IT-Business-Systems-Analyst-Finance-And-Purchasing/Essex-Solutions-Balkan-d.o.o/772305": "2026-12-22T12:31:42.359Z",
+    "https://pl.linkedin.com/jobs/view/frontend-developer-angular-at-infinity-quest-4492002779": "2026-12-22T13:02:05.029Z",
+    "https://pl.linkedin.com/jobs/view/frontend-developer-angular-at-thrive-it-systems-4505191203": "2026-12-22T13:02:05.029Z",
+    "https://nofluffjobs.com/job/technical-program-manager-project-manager-antal-warszawa": "2026-12-22T13:02:05.029Z",
+    "https://nofluffjobs.com/job/starszy-specjalista-ka-ds-rozwoju-sprzedazy-i-transformacji-biznesowej-ict-t-mobile-polska-warszawa": "2026-12-22T13:02:05.029Z",
+    "https://www.rabota.md/ru/locuri-de-munca/sofer-expeditor-categoria-c/61654": "2026-12-22T13:02:05.030Z",
+    "https://www.rabota.md/ru/locuri-de-munca/vanzator-de-produse-alimentare/56701": "2026-12-22T13:02:05.030Z",
+    "https://jobsinmalta.com/job/accounting/financial-controller-malta-103637": "2026-12-22T13:02:05.030Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 40,
-  "lastRunAt": "2026-12-22T12:31:42.359Z",
+  "lastRunAt": "2026-12-22T13:02:05.030Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 58,
+      "fetched": 38,
       "matched": 0
     },
     "skillshot": {
@@ -12856,7 +12870,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 281,
+      "fetched": 159,
       "matched": 0
     },
     "cv_ee": {
@@ -12884,7 +12898,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 115,
       "matched": 0
     },
     "bulldogjob_pl": {
