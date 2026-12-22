@@ -6266,7 +6266,18 @@
     "moldovaemployer::lctu": "2026-12-22T05:02:00.212Z",
     "moldovaemployer::librarlalibrariuscentru": "2026-12-22T05:02:00.212Z",
     "moldovaemployer::vnztorgoodnewscentru": "2026-12-22T05:02:00.212Z",
-    "moldovaemployer::vnztordepreschiinu": "2026-12-22T05:02:00.212Z"
+    "moldovaemployer::vnztordepreschiinu": "2026-12-22T05:02:00.212Z",
+    "moldovaemployer::уборщицавресторанеот9000лейбельцыfm": "2026-12-22T06:01:46.409Z",
+    "moldovaemployer::барменкассирот12000лейкишиневибельцы": "2026-12-22T06:01:46.409Z",
+    "moldovaemployer::operatorsaldecomerorcricova": "2026-12-22T06:01:46.409Z",
+    "moldovaemployer::ajutorlagradini": "2026-12-22T06:01:46.409Z",
+    "moldovaemployer::помощниквдетскийсад": "2026-12-22T06:01:46.409Z",
+    "moldovaemployer::sudororstraseni": "2026-12-22T06:01:46.409Z",
+    "moldovaemployer::profesorprofesoardemuzicaingrdini": "2026-12-22T06:01:46.409Z",
+    "moldovaemployer::antrenordedans": "2026-12-22T06:01:46.409Z",
+    "moldovaemployer::consultantsuperiornsaladecomerorcricova": "2026-12-22T06:01:46.409Z",
+    "maltaemployer::luxuryresidencesdirectorofsalesmarketing": "2026-12-22T06:01:46.409Z",
+    "maltaemployer::euaainfrastructurestorageandserversexpertinterimsupportids": "2026-12-22T06:01:46.409Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12535,16 +12546,27 @@
     "https://www.rabota.md/ru/locuri-de-munca/lacatus/80484": "2026-12-22T05:02:00.212Z",
     "https://www.rabota.md/ru/locuri-de-munca/librar-la-librarius-centru/60429": "2026-12-22T05:02:00.212Z",
     "https://www.rabota.md/ru/locuri-de-munca/vanzator-good-news-centru/64842": "2026-12-22T05:02:00.212Z",
-    "https://www.rabota.md/ru/locuri-de-munca/vanzator-de-presa-chisinau/64947": "2026-12-22T05:02:00.212Z"
+    "https://www.rabota.md/ru/locuri-de-munca/vanzator-de-presa-chisinau/64947": "2026-12-22T05:02:00.212Z",
+    "https://www.rabota.md/ru/locuri-de-munca/uborschica-v-restorane-ot-9000-ley-belcy-f-m/140969": "2026-12-22T06:01:46.409Z",
+    "https://www.rabota.md/ru/locuri-de-munca/barmen-kassir-ot-12-000-ley-kishinev-i-belcy/142158": "2026-12-22T06:01:46.409Z",
+    "https://www.rabota.md/ru/locuri-de-munca/operator-sala-de-comert-or-cricova/146929": "2026-12-22T06:01:46.409Z",
+    "https://www.rabota.md/ru/locuri-de-munca/ajutor-la-gradinita/130793": "2026-12-22T06:01:46.409Z",
+    "https://www.rabota.md/ru/locuri-de-munca/pomoschnik-v-detskiy-sad/95929": "2026-12-22T06:01:46.409Z",
+    "https://www.rabota.md/ru/locuri-de-munca/sudor-or-straseni/146821": "2026-12-22T06:01:46.409Z",
+    "https://www.rabota.md/ru/locuri-de-munca/profesor-profesoara-de-muzica-in-gradinita/95812": "2026-12-22T06:01:46.409Z",
+    "https://www.rabota.md/ru/locuri-de-munca/antrenor-de-dans/109060": "2026-12-22T06:01:46.409Z",
+    "https://www.rabota.md/ru/locuri-de-munca/consultant-superior-in-sala-de-comert-or-cricova/146629": "2026-12-22T06:01:46.409Z",
+    "https://jobsinmalta.com/job/sales-business-development/luxury-residences-director-of-sales-marketing-103632": "2026-12-22T06:01:46.409Z",
+    "https://jobsinmalta.com/job/technical-infrastructure/euaa-infrastructure-storage-and-servers-expert-interim-support-ids-103629": "2026-12-22T06:01:46.409Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 40,
-  "lastRunAt": "2026-12-22T05:32:01.788Z",
+  "lastRunAt": "2026-12-22T06:01:46.410Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 24,
+      "fetched": 53,
       "matched": 0
     },
     "skillshot": {
@@ -12596,7 +12618,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 113,
+      "fetched": 105,
       "matched": 0
     },
     "bulldogjob_pl": {
@@ -12612,7 +12634,7 @@
       "matched": 0
     },
     "cvbankas_lt": {
-      "fetched": 0,
+      "fetched": 15,
       "matched": 0
     },
     "cvkeskus_ee": {
