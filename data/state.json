@@ -6488,7 +6488,11 @@
     "moldovaemployer::vnztorconsultantorchiinu": "2026-12-22T15:54:28.884Z",
     "moldovaemployer::старшийграфическийдизайнерупаковка": "2026-12-22T15:54:28.884Z",
     "maltaemployer::personalassistanttothedirector": "2026-12-22T15:54:28.884Z",
-    "maltaemployer::datainformationmanagementproductspecialist": "2026-12-22T15:54:28.884Z"
+    "maltaemployer::datainformationmanagementproductspecialist": "2026-12-22T15:54:28.884Z",
+    "moldovaemployer::businesssystemanalystasistemelorinformaticedepartamentulanalizatehnologicaasistemelorinformaionale": "2026-12-22T16:02:02.706Z",
+    "moldovaemployer::managerprodussecialendingdepartamentulmarketing": "2026-12-22T16:02:02.706Z",
+    "moldovaemployer::digitalmarketingmanagerseciamarketingicercetridepartamentulmarketing": "2026-12-22T16:02:02.706Z",
+    "moldovaemployer::asistentadministratormecanic": "2026-12-22T16:02:02.707Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12979,16 +12983,20 @@
     "https://www.rabota.md/ru/locuri-de-munca/vanzator-consultant-or-chisinau/147336": "2026-12-22T15:54:28.884Z",
     "https://www.rabota.md/ru/locuri-de-munca/starshiy-graficheskiy-dizayner-upakovka/137904": "2026-12-22T15:54:28.884Z",
     "https://jobsinmalta.com/job/administrative/personal-assistant-to-the-director-103644": "2026-12-22T15:54:28.884Z",
-    "https://jobsinmalta.com/job/data/data-information-management-product-specialist-103640": "2026-12-22T15:54:28.884Z"
+    "https://jobsinmalta.com/job/data/data-information-management-product-specialist-103640": "2026-12-22T15:54:28.884Z",
+    "https://www.rabota.md/ru/locuri-de-munca/business-system-analyst-a-sistemelor-informatice-departamentul-analiza-tehnologica-a-sistemelor-informationale/146974": "2026-12-22T16:02:02.706Z",
+    "https://www.rabota.md/ru/locuri-de-munca/manager-produs-sectia-lending-departamentul-marketing/146978": "2026-12-22T16:02:02.706Z",
+    "https://www.rabota.md/ru/locuri-de-munca/digital-marketing-manager-sectia-marketing-si-cercetari-departamentul-marketing/146979": "2026-12-22T16:02:02.706Z",
+    "https://www.rabota.md/ru/locuri-de-munca/asistent-administrator-mecanic/146796": "2026-12-22T16:02:02.707Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-22T15:54:28.884Z",
+  "lastRunAt": "2026-12-22T16:02:02.707Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 50,
+      "fetched": 44,
       "matched": 0
     },
     "skillshot": {
@@ -13012,7 +13020,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 234,
+      "fetched": 237,
       "matched": 0
     },
     "cv_ee": {
@@ -13036,11 +13044,11 @@
       "matched": 0
     },
     "hr_ge": {
-      "fetched": 38,
+      "fetched": 18,
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 112,
+      "fetched": 114,
       "matched": 0
     },
     "bulldogjob_pl": {
