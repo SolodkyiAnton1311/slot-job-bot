@@ -6257,7 +6257,16 @@
     "djinnicompany::mediabuyerfacebookinappsnapchattiktokigaming": "2026-12-22T00:01:55.663Z",
     "djinnicompany::mediabuyeruacigaming": "2026-12-22T00:01:55.663Z",
     "maltaemployer::officefacilitiesmanager": "2026-12-22T00:31:51.273Z",
-    "patrianna::dataengineer": "2026-12-22T04:31:31.312Z"
+    "patrianna::dataengineer": "2026-12-22T04:31:31.312Z",
+    "moldovaemployer::inginerelectric": "2026-12-22T05:02:00.211Z",
+    "moldovaemployer::revizor": "2026-12-22T05:02:00.211Z",
+    "moldovaemployer::librarlalibrariusciocana": "2026-12-22T05:02:00.211Z",
+    "moldovaemployer::vnztorgoodnewsorcahul": "2026-12-22T05:02:00.211Z",
+    "moldovaemployer::managerdezvoltareproiectretail": "2026-12-22T05:02:00.212Z",
+    "moldovaemployer::lctu": "2026-12-22T05:02:00.212Z",
+    "moldovaemployer::librarlalibrariuscentru": "2026-12-22T05:02:00.212Z",
+    "moldovaemployer::vnztorgoodnewscentru": "2026-12-22T05:02:00.212Z",
+    "moldovaemployer::vnztordepreschiinu": "2026-12-22T05:02:00.212Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12517,13 +12526,22 @@
     "https://djinni.co/jobs/832422-media-buyer-facebook-in-app-snapchat-tiktok-i/": "2026-12-22T00:01:55.663Z",
     "https://djinni.co/jobs/832423-media-buyer-uac-igaming/": "2026-12-22T00:01:55.663Z",
     "https://jobsinmalta.com/job/administrative/office-facilities-manager-102206": "2026-12-22T00:31:51.273Z",
-    "https://ua.linkedin.com/jobs/view/data-engineer-at-patrianna-4495024277": "2026-12-22T04:31:31.312Z"
+    "https://ua.linkedin.com/jobs/view/data-engineer-at-patrianna-4495024277": "2026-12-22T04:31:31.312Z",
+    "https://www.rabota.md/ru/locuri-de-munca/inginer-electric/56207": "2026-12-22T05:02:00.211Z",
+    "https://www.rabota.md/ru/locuri-de-munca/revizor/120079": "2026-12-22T05:02:00.211Z",
+    "https://www.rabota.md/ru/locuri-de-munca/librar-la-librarius-ciocana/61066": "2026-12-22T05:02:00.211Z",
+    "https://www.rabota.md/ru/locuri-de-munca/vanzator-good-news-or-cahul/56206": "2026-12-22T05:02:00.211Z",
+    "https://www.rabota.md/ru/locuri-de-munca/manager-dezvoltare-proiect-retail/146298": "2026-12-22T05:02:00.212Z",
+    "https://www.rabota.md/ru/locuri-de-munca/lacatus/80484": "2026-12-22T05:02:00.212Z",
+    "https://www.rabota.md/ru/locuri-de-munca/librar-la-librarius-centru/60429": "2026-12-22T05:02:00.212Z",
+    "https://www.rabota.md/ru/locuri-de-munca/vanzator-good-news-centru/64842": "2026-12-22T05:02:00.212Z",
+    "https://www.rabota.md/ru/locuri-de-munca/vanzator-de-presa-chisinau/64947": "2026-12-22T05:02:00.212Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 40,
-  "lastRunAt": "2026-12-22T04:31:31.314Z",
+  "lastRunAt": "2026-12-22T05:02:00.212Z",
   "lastRunStats": {
     "linkedin": {
       "fetched": 54,
@@ -12578,7 +12596,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 111,
+      "fetched": 114,
       "matched": 0
     },
     "bulldogjob_pl": {
