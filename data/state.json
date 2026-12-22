@@ -6430,7 +6430,13 @@
     "moldovaemployer::administratorserviciuladministrareareelelordireciaadministraresistemeisuporttehnicdti": "2026-12-22T13:31:31.145Z",
     "moldovaemployer::administratorserviciuladministrareareelelordireciaadministraresistemeisuporttehnic": "2026-12-22T13:31:31.145Z",
     "moldovaemployer::economistprincipalresponsabildeproducereaindicatorilorstatisticiisectoruluiexternan1803200pis": "2026-12-22T13:31:31.145Z",
-    "moldovaemployer::businessanalystprodusebusinessserviciulelaborritehnologicedireciadezvoltaresoftitehnologiidti": "2026-12-22T13:31:31.145Z"
+    "moldovaemployer::businessanalystprodusebusinessserviciulelaborritehnologicedireciadezvoltaresoftitehnologiidti": "2026-12-22T13:31:31.145Z",
+    "jamf::technicalcustomersupportassociatedayweekendbankholidayshifts": "2026-12-22T14:02:36.276Z",
+    "1dea::seniorclouddataplatformarchitectazure": "2026-12-22T14:02:36.276Z",
+    "archesolutions::sapkonsultantkafico": "2026-12-22T14:02:36.276Z",
+    "staffamemployer::graphicdesigner": "2026-12-22T14:02:36.276Z",
+    "staffamemployer::seniorgraphicdesigner": "2026-12-22T14:02:36.276Z",
+    "maltaemployer::deliverystoreshelper": "2026-12-22T14:02:36.277Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12863,16 +12869,22 @@
     "https://www.rabota.md/ru/locuri-de-munca/administrator-serviciul-administrare-a-retelelor-directia-administrare-sisteme-si-suport-tehnic-dti/147353": "2026-12-22T13:31:31.145Z",
     "https://www.rabota.md/ru/locuri-de-munca/administrator-serviciul-administrare-a-retelelor-directia-administrare-sisteme-si-suport-tehnic/135904": "2026-12-22T13:31:31.145Z",
     "https://www.rabota.md/ru/locuri-de-munca/economist-a-principal-a-responsabil-a-de-producerea-indicatorilor-statisticii-sectorului-extern-an-18-03-200-pis/147364": "2026-12-22T13:31:31.145Z",
-    "https://www.rabota.md/ru/locuri-de-munca/business-analyst-produse-business-serviciul-elaborari-tehnologice-directia-dezvoltare-soft-si-tehnologii-dti/147030": "2026-12-22T13:31:31.145Z"
+    "https://www.rabota.md/ru/locuri-de-munca/business-analyst-produse-business-serviciul-elaborari-tehnologice-directia-dezvoltare-soft-si-tehnologii-dti/147030": "2026-12-22T13:31:31.145Z",
+    "https://nofluffjobs.com/job/technical-customer-support-associate-day-weekend-bank-holiday-shifts-jamf-remote": "2026-12-22T14:02:36.276Z",
+    "https://nofluffjobs.com/job/senior-cloud-data-platform-architect-azure-1dea-remote": "2026-12-22T14:02:36.276Z",
+    "https://nofluffjobs.com/job/sap-konsultant-ka-fi-co-arche-solutions-warszawa": "2026-12-22T14:02:36.276Z",
+    "https://staff.am/en/jobs/software-development/graphic-designer-2018": "2026-12-22T14:02:36.276Z",
+    "https://staff.am/en/jobs/web-design/senior-graphic-designer-276": "2026-12-22T14:02:36.276Z",
+    "https://jobsinmalta.com/job/supply-chain-warehousing/delivery-stores-helper-102627": "2026-12-22T14:02:36.277Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 40,
-  "lastRunAt": "2026-12-22T13:31:31.146Z",
+  "lastRunAt": "2026-12-22T14:02:36.278Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 53,
+      "fetched": 38,
       "matched": 0
     },
     "skillshot": {
@@ -12896,7 +12908,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 248,
+      "fetched": 168,
       "matched": 0
     },
     "cv_ee": {
@@ -12912,7 +12924,7 @@
       "matched": 0
     },
     "staff_am": {
-      "fetched": 69,
+      "fetched": 70,
       "matched": 0
     },
     "helloworld_rs": {
@@ -12924,7 +12936,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 115,
+      "fetched": 112,
       "matched": 0
     },
     "bulldogjob_pl": {
