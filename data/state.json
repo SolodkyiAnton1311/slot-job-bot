@@ -6290,7 +6290,13 @@
     "moldovaemployer::inginergrupuridepompare": "2026-12-22T07:31:50.930Z",
     "moldovaemployer::inginerservice": "2026-12-22T07:31:50.930Z",
     "moldovaemployer::coordonatorobiectecrm500eurbonusuri": "2026-12-22T07:31:50.930Z",
-    "moldovaemployer::sofercurierinmagazinonlinesalariu14000program9001900": "2026-12-22T07:31:50.930Z"
+    "moldovaemployer::sofercurierinmagazinonlinesalariu14000program9001900": "2026-12-22T07:31:50.930Z",
+    "veritahr::gcpautomationengineerfinopscloudcontrols": "2026-12-22T08:01:57.415Z",
+    "itfsspzoo::crmbusinessanalyst": "2026-12-22T08:01:57.415Z",
+    "veritahr::itpmo": "2026-12-22T08:01:57.415Z",
+    "finturespzoo::architektrozwizaitkm": "2026-12-22T08:01:57.415Z",
+    "kuehnenagel::itimplementationengineerconfigurationdatamigrationwms": "2026-12-22T08:01:57.416Z",
+    "estoniaemployer::middleqaengineermanualtestingigamingplatform": "2026-12-22T08:01:57.417Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12583,16 +12589,22 @@
     "https://www.rabota.md/ru/locuri-de-munca/inginer-grupuri-de-pompare/142313": "2026-12-22T07:31:50.930Z",
     "https://www.rabota.md/ru/locuri-de-munca/inginer-service/58290": "2026-12-22T07:31:50.930Z",
     "https://www.rabota.md/ru/locuri-de-munca/coordonator-obiecte-crm-500-eur-bonusuri/147019": "2026-12-22T07:31:50.930Z",
-    "https://www.rabota.md/ru/locuri-de-munca/sofer-curier-in-magazin-online-salariu-14000-program-900-1900/70931": "2026-12-22T07:31:50.930Z"
+    "https://www.rabota.md/ru/locuri-de-munca/sofer-curier-in-magazin-online-salariu-14000-program-900-1900/70931": "2026-12-22T07:31:50.930Z",
+    "https://nofluffjobs.com/job/gcp-automation-engineer-finops-cloud-controls-verita-hr-krakow": "2026-12-22T08:01:57.415Z",
+    "https://nofluffjobs.com/job/crm-business-analyst-itfs-remote": "2026-12-22T08:01:57.415Z",
+    "https://nofluffjobs.com/job/it-pmo-verita-hr-krakow": "2026-12-22T08:01:57.415Z",
+    "https://nofluffjobs.com/job/architekt-rozwiazan-it-k-m-finture-warszawa": "2026-12-22T08:01:57.415Z",
+    "https://nofluffjobs.com/job/it-implementation-engineer-configuration-data-migration-wms-kuehne-nagel-warszawa": "2026-12-22T08:01:57.416Z",
+    "https://www.cvkeskus.ee/middle-qa-engineer-manual-testing-igaming-platform-tallinnas-grandx-online-casino-1071344": "2026-12-22T08:01:57.417Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 40,
-  "lastRunAt": "2026-12-22T07:31:50.931Z",
+  "lastRunAt": "2026-12-22T08:01:57.417Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 34,
+      "fetched": 50,
       "matched": 0
     },
     "skillshot": {
@@ -12616,7 +12628,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 150,
+      "fetched": 176,
       "matched": 0
     },
     "cv_ee": {
@@ -12644,7 +12656,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 108,
       "matched": 0
     },
     "bulldogjob_pl": {
@@ -12664,7 +12676,7 @@
       "matched": 0
     },
     "cvkeskus_ee": {
-      "fetched": 7,
+      "fetched": 8,
       "matched": 0
     }
   }
