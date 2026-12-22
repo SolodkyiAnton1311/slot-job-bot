@@ -6255,7 +6255,8 @@
     "scalo::seniorsoftwareengineer": "2026-12-21T23:31:48.898Z",
     "maltaemployer::riskcomplianceassociate": "2026-12-21T23:31:48.899Z",
     "djinnicompany::mediabuyerfacebookinappsnapchattiktokigaming": "2026-12-22T00:01:55.663Z",
-    "djinnicompany::mediabuyeruacigaming": "2026-12-22T00:01:55.663Z"
+    "djinnicompany::mediabuyeruacigaming": "2026-12-22T00:01:55.663Z",
+    "maltaemployer::officefacilitiesmanager": "2026-12-22T00:31:51.273Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12513,16 +12514,17 @@
     "https://nofluffjobs.com/job/senior-software-engineer-scalo-remote": "2026-12-21T23:31:48.898Z",
     "https://jobsinmalta.com/job/compliance/risk-compliance-associate-101190": "2026-12-21T23:31:48.899Z",
     "https://djinni.co/jobs/832422-media-buyer-facebook-in-app-snapchat-tiktok-i/": "2026-12-22T00:01:55.663Z",
-    "https://djinni.co/jobs/832423-media-buyer-uac-igaming/": "2026-12-22T00:01:55.663Z"
+    "https://djinni.co/jobs/832423-media-buyer-uac-igaming/": "2026-12-22T00:01:55.663Z",
+    "https://jobsinmalta.com/job/administrative/office-facilities-manager-102206": "2026-12-22T00:31:51.273Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 40,
-  "lastRunAt": "2026-12-22T00:01:55.664Z",
+  "lastRunAt": "2026-12-22T00:31:51.274Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 49,
+      "fetched": 43,
       "matched": 0
     },
     "skillshot": {
