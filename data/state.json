@@ -6510,7 +6510,9 @@
     "moldovaemployer::сотрудникпочисткеипокраскеобуви": "2026-12-22T19:02:04.845Z",
     "maltaemployer::propertymaintenancehandyperson": "2026-12-22T19:02:04.845Z",
     "maltaemployer::senioranalystauthorisation": "2026-12-22T19:02:04.845Z",
-    "ingamejobemployer::prmanagermiddlesenior": "2026-12-22T19:31:56.289Z"
+    "ingamejobemployer::prmanagermiddlesenior": "2026-12-22T19:31:56.289Z",
+    "maltaemployer::callcentreagent": "2026-12-22T20:01:54.624Z",
+    "maltaemployer::chiefexecutiveofficerceo": "2026-12-22T20:01:54.624Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13023,16 +13025,18 @@
     "https://www.rabota.md/ru/locuri-de-munca/sotrudnik-po-chistke-i-pokraske-obuvi/139896": "2026-12-22T19:02:04.845Z",
     "https://jobsinmalta.com/job/skilled-work/property-maintenance-handyperson-103645": "2026-12-22T19:02:04.845Z",
     "https://jobsinmalta.com/job/compliance/senior-analyst-authorisation-103639": "2026-12-22T19:02:04.845Z",
-    "https://ingamejob.com/en/job/pr-manager-middle-senior": "2026-12-22T19:31:56.289Z"
+    "https://ingamejob.com/en/job/pr-manager-middle-senior": "2026-12-22T19:31:56.289Z",
+    "https://jobsinmalta.com/job/customer-service/call-centre-agent-103651": "2026-12-22T20:01:54.624Z",
+    "https://jobsinmalta.com/job/corporate-services/chief-executive-officer-ceo-103648": "2026-12-22T20:01:54.624Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-22T19:31:56.291Z",
+  "lastRunAt": "2026-12-22T20:01:54.624Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 48,
+      "fetched": 33,
       "matched": 0
     },
     "skillshot": {
@@ -13056,7 +13060,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 184,
+      "fetched": 167,
       "matched": 0
     },
     "cv_ee": {
@@ -13084,7 +13088,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 114,
+      "fetched": 113,
       "matched": 0
     },
     "bulldogjob_pl": {
