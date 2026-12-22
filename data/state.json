@@ -6501,7 +6501,10 @@
     "moldovaemployer::casiertelecentrubuiucani": "2026-12-22T17:02:15.251Z",
     "ochk::microsoft365engineer": "2026-12-22T17:31:41.776Z",
     "moldovaemployer::agentimobiliarcuexperien": "2026-12-22T18:02:14.222Z",
-    "maltaemployer::healthclaimsspecialist": "2026-12-22T18:02:14.222Z"
+    "maltaemployer::healthclaimsspecialist": "2026-12-22T18:02:14.222Z",
+    "moldovaemployer::specialistncurarechimicauto": "2026-12-22T18:31:38.510Z",
+    "moldovaemployer::buctarseciacald": "2026-12-22T18:31:38.510Z",
+    "moldovaemployer::chefbuctarblackrabbit": "2026-12-22T18:31:38.510Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13005,16 +13008,19 @@
     "https://www.rabota.md/ru/locuri-de-munca/casier-a-telecentru-buiucani/65464": "2026-12-22T17:02:15.251Z",
     "https://nofluffjobs.com/job/microsoft-365-engineer-ochk-remote": "2026-12-22T17:31:41.776Z",
     "https://www.rabota.md/ru/locuri-de-munca/agent-imobiliar-cu-experienta/147160": "2026-12-22T18:02:14.222Z",
-    "https://jobsinmalta.com/job/insurance/health-claims-specialist-103643": "2026-12-22T18:02:14.222Z"
+    "https://jobsinmalta.com/job/insurance/health-claims-specialist-103643": "2026-12-22T18:02:14.222Z",
+    "https://www.rabota.md/ru/locuri-de-munca/specialist-in-curatare-chimica-auto/140408": "2026-12-22T18:31:38.510Z",
+    "https://www.rabota.md/ru/locuri-de-munca/bucatar-sectia-calda/120637": "2026-12-22T18:31:38.510Z",
+    "https://www.rabota.md/ru/locuri-de-munca/chef-bucatar-black-rabbit/120530": "2026-12-22T18:31:38.510Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-22T18:02:14.223Z",
+  "lastRunAt": "2026-12-22T18:31:38.511Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 59,
+      "fetched": 58,
       "matched": 0
     },
     "skillshot": {
@@ -13038,7 +13044,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 217,
+      "fetched": 184,
       "matched": 0
     },
     "cv_ee": {
@@ -13066,7 +13072,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 115,
+      "fetched": 114,
       "matched": 0
     },
     "bulldogjob_pl": {
