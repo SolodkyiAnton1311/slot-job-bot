@@ -6407,7 +6407,10 @@
     "moldovaemployer::fullstackdeveloperpythonreact1500eurnetpremiidinproiecterealizate": "2026-12-22T12:01:54.096Z",
     "bulldogjobemployer::fullstacknetdeveloperwithangularandaiskills": "2026-12-22T12:01:54.096Z",
     "maltaemployer::devopsteamleadzecuregaming": "2026-12-22T12:01:54.096Z",
-    "maltaemployer::procurementassociate": "2026-12-22T12:01:54.096Z"
+    "maltaemployer::procurementassociate": "2026-12-22T12:01:54.096Z",
+    "qatesterforenjoystudiosainwarszawabiaoka::qatester": "2026-12-22T12:31:42.357Z",
+    "itmatch::marketingmixmodellingmmmconsultant": "2026-12-22T12:31:42.358Z",
+    "essexsolutionsbalkandoo::itbusinesssystemsanalystfinanceandpurchasing": "2026-12-22T12:31:42.359Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12817,16 +12820,19 @@
     "https://www.rabota.md/ru/locuri-de-munca/full-stack-developer-python-react-1-500-eur-net-premii-din-proiecte-realizate/147374": "2026-12-22T12:01:54.096Z",
     "https://bulldogjob.pl/companies/jobs/284698-full-stack-net-developer-with-angular-and-ai-skills-futuresight": "2026-12-22T12:01:54.096Z",
     "https://jobsinmalta.com/job/software-development/devops-team-lead-zecure-gaming-102467": "2026-12-22T12:01:54.096Z",
-    "https://jobsinmalta.com/job/supply-chain-warehousing/procurement-associate-102888": "2026-12-22T12:01:54.096Z"
+    "https://jobsinmalta.com/job/supply-chain-warehousing/procurement-associate-102888": "2026-12-22T12:01:54.096Z",
+    "https://www.skillshot.pl/jobs/40202-qa-tester-at-enjoy-studio-s-a": "2026-12-22T12:31:42.357Z",
+    "https://nofluffjobs.com/job/marketing-mix-modelling-mmm-consultant-itmatch-warszawa": "2026-12-22T12:31:42.358Z",
+    "https://www.helloworld.rs/posao/IT-Business-Systems-Analyst-Finance-And-Purchasing/Essex-Solutions-Balkan-d.o.o/772305": "2026-12-22T12:31:42.359Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 40,
-  "lastRunAt": "2026-12-22T12:01:54.097Z",
+  "lastRunAt": "2026-12-22T12:31:42.359Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 53,
+      "fetched": 58,
       "matched": 0
     },
     "skillshot": {
@@ -12842,7 +12848,7 @@
       "matched": 0
     },
     "dou_ua": {
-      "fetched": 39,
+      "fetched": 38,
       "matched": 0
     },
     "dou_eu": {
@@ -12850,7 +12856,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 170,
+      "fetched": 281,
       "matched": 0
     },
     "cv_ee": {
@@ -12866,7 +12872,7 @@
       "matched": 0
     },
     "staff_am": {
-      "fetched": 69,
+      "fetched": 70,
       "matched": 0
     },
     "helloworld_rs": {
@@ -12878,7 +12884,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 111,
+      "fetched": 116,
       "matched": 0
     },
     "bulldogjob_pl": {
@@ -12894,7 +12900,7 @@
       "matched": 0
     },
     "cvbankas_lt": {
-      "fetched": 0,
+      "fetched": 15,
       "matched": 0
     },
     "cvkeskus_ee": {
