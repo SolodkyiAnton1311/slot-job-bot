@@ -6334,7 +6334,13 @@
     "moldovaemployer::specialistssmregiuneanord": "2026-12-22T09:02:10.999Z",
     "moldovaemployer::specialiststandardizareproducere": "2026-12-22T09:02:10.999Z",
     "moldovaemployer::managercategoriedulciuri": "2026-12-22T09:02:10.999Z",
-    "moldovaemployer::specialistssmregiuneasud": "2026-12-22T09:02:10.999Z"
+    "moldovaemployer::specialistssmregiuneasud": "2026-12-22T09:02:10.999Z",
+    "1dea::cloudlinuxsystemsengineer": "2026-12-22T09:32:13.111Z",
+    "moldovaemployer::qamanualtesteronboardingagent": "2026-12-22T09:32:13.112Z",
+    "moldovaemployer::coordonatoroperaional": "2026-12-22T09:32:13.112Z",
+    "moldovaemployer::financeaccountingcontrollerintern": "2026-12-22T09:32:13.112Z",
+    "moldovaemployer::asistentdirectorofficemanager": "2026-12-22T09:32:13.112Z",
+    "moldovaemployer::hrmanagertalentacquisitionlead": "2026-12-22T09:32:13.112Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12671,16 +12677,22 @@
     "https://www.rabota.md/ru/locuri-de-munca/specialist-ssm-regiunea-nord/142056": "2026-12-22T09:02:10.999Z",
     "https://www.rabota.md/ru/locuri-de-munca/specialist-standardizare-producere/145666": "2026-12-22T09:02:10.999Z",
     "https://www.rabota.md/ru/locuri-de-munca/manager-categorie-dulciuri/141034": "2026-12-22T09:02:10.999Z",
-    "https://www.rabota.md/ru/locuri-de-munca/specialist-ssm-regiunea-sud/142057": "2026-12-22T09:02:10.999Z"
+    "https://www.rabota.md/ru/locuri-de-munca/specialist-ssm-regiunea-sud/142057": "2026-12-22T09:02:10.999Z",
+    "https://nofluffjobs.com/job/cloud-linux-systems-engineer-1dea-krakow": "2026-12-22T09:32:13.111Z",
+    "https://www.rabota.md/ru/locuri-de-munca/qa-manual-tester-onboarding-agent/138808": "2026-12-22T09:32:13.112Z",
+    "https://www.rabota.md/ru/locuri-de-munca/coordonator-operational/139155": "2026-12-22T09:32:13.112Z",
+    "https://www.rabota.md/ru/locuri-de-munca/finance-accounting-controller-intern/139456": "2026-12-22T09:32:13.112Z",
+    "https://www.rabota.md/ru/locuri-de-munca/asistent-director-office-manager/144117": "2026-12-22T09:32:13.112Z",
+    "https://www.rabota.md/ru/locuri-de-munca/hr-manager-talent-acquisition-lead/145685": "2026-12-22T09:32:13.112Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 40,
-  "lastRunAt": "2026-12-22T09:02:10.999Z",
+  "lastRunAt": "2026-12-22T09:32:13.112Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 47,
+      "fetched": 33,
       "matched": 0
     },
     "skillshot": {
@@ -12704,7 +12716,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 116,
+      "fetched": 56,
       "matched": 0
     },
     "cv_ee": {
@@ -12732,7 +12744,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 113,
+      "fetched": 116,
       "matched": 0
     },
     "bulldogjob_pl": {
