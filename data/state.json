@@ -6277,7 +6277,10 @@
     "moldovaemployer::antrenordedans": "2026-12-22T06:01:46.409Z",
     "moldovaemployer::consultantsuperiornsaladecomerorcricova": "2026-12-22T06:01:46.409Z",
     "maltaemployer::luxuryresidencesdirectorofsalesmarketing": "2026-12-22T06:01:46.409Z",
-    "maltaemployer::euaainfrastructurestorageandserversexpertinterimsupportids": "2026-12-22T06:01:46.409Z"
+    "maltaemployer::euaainfrastructurestorageandserversexpertinterimsupportids": "2026-12-22T06:01:46.409Z",
+    "moldovaemployer::cgвидеорежиссеригровыхтрейлеров": "2026-12-22T06:31:46.399Z",
+    "moldovaemployer::managerdepartamentsemine": "2026-12-22T06:31:46.400Z",
+    "moldovaemployer::менеджерпопродажамсельскохозяйственнойтехники": "2026-12-22T06:31:46.400Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12557,16 +12560,19 @@
     "https://www.rabota.md/ru/locuri-de-munca/antrenor-de-dans/109060": "2026-12-22T06:01:46.409Z",
     "https://www.rabota.md/ru/locuri-de-munca/consultant-superior-in-sala-de-comert-or-cricova/146629": "2026-12-22T06:01:46.409Z",
     "https://jobsinmalta.com/job/sales-business-development/luxury-residences-director-of-sales-marketing-103632": "2026-12-22T06:01:46.409Z",
-    "https://jobsinmalta.com/job/technical-infrastructure/euaa-infrastructure-storage-and-servers-expert-interim-support-ids-103629": "2026-12-22T06:01:46.409Z"
+    "https://jobsinmalta.com/job/technical-infrastructure/euaa-infrastructure-storage-and-servers-expert-interim-support-ids-103629": "2026-12-22T06:01:46.409Z",
+    "https://www.rabota.md/ru/locuri-de-munca/cg-video-rezhisser-igrovyh-treylerov/131565": "2026-12-22T06:31:46.399Z",
+    "https://www.rabota.md/ru/locuri-de-munca/manager-departament-seminte/144142": "2026-12-22T06:31:46.400Z",
+    "https://www.rabota.md/ru/locuri-de-munca/menedzher-po-prodazham-selskohozyaystvennoy-tehniki/144475": "2026-12-22T06:31:46.400Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 40,
-  "lastRunAt": "2026-12-22T06:01:46.410Z",
+  "lastRunAt": "2026-12-22T06:31:46.400Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 53,
+      "fetched": 57,
       "matched": 0
     },
     "skillshot": {
@@ -12618,7 +12624,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 105,
+      "fetched": 115,
       "matched": 0
     },
     "bulldogjob_pl": {
