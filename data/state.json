@@ -6512,7 +6512,8 @@
     "maltaemployer::senioranalystauthorisation": "2026-12-22T19:02:04.845Z",
     "ingamejobemployer::prmanagermiddlesenior": "2026-12-22T19:31:56.289Z",
     "maltaemployer::callcentreagent": "2026-12-22T20:01:54.624Z",
-    "maltaemployer::chiefexecutiveofficerceo": "2026-12-22T20:01:54.624Z"
+    "maltaemployer::chiefexecutiveofficerceo": "2026-12-22T20:01:54.624Z",
+    "cloudferro::seniorsoftwareengineer": "2026-12-22T20:31:41.617Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13027,16 +13028,17 @@
     "https://jobsinmalta.com/job/compliance/senior-analyst-authorisation-103639": "2026-12-22T19:02:04.845Z",
     "https://ingamejob.com/en/job/pr-manager-middle-senior": "2026-12-22T19:31:56.289Z",
     "https://jobsinmalta.com/job/customer-service/call-centre-agent-103651": "2026-12-22T20:01:54.624Z",
-    "https://jobsinmalta.com/job/corporate-services/chief-executive-officer-ceo-103648": "2026-12-22T20:01:54.624Z"
+    "https://jobsinmalta.com/job/corporate-services/chief-executive-officer-ceo-103648": "2026-12-22T20:01:54.624Z",
+    "https://nofluffjobs.com/job/senior-software-engineer-cloudferro-warszawa-17": "2026-12-22T20:31:41.617Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-22T20:01:54.624Z",
+  "lastRunAt": "2026-12-22T20:31:41.618Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 33,
+      "fetched": 60,
       "matched": 0
     },
     "skillshot": {
@@ -13060,7 +13062,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 167,
+      "fetched": 154,
       "matched": 0
     },
     "cv_ee": {
@@ -13088,7 +13090,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 113,
+      "fetched": 109,
       "matched": 0
     },
     "bulldogjob_pl": {
