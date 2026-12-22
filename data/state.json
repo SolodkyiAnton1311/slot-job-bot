@@ -6395,7 +6395,19 @@
     "moldovaemployer::operatoroperatoarelacompresoare": "2026-12-22T11:31:52.435Z",
     "moldovaemployer::specialistspecialistnlaboratormicrobiolog": "2026-12-22T11:31:52.435Z",
     "moldovaemployer::operatoroperatoareseciambuteliere": "2026-12-22T11:31:52.435Z",
-    "moldovaemployer::oferpestivuitorводительпогрузчика": "2026-12-22T11:31:52.435Z"
+    "moldovaemployer::oferpestivuitorводительпогрузчика": "2026-12-22T11:31:52.435Z",
+    "upvanta::socanalystfortisiemoperator": "2026-12-22T12:01:54.095Z",
+    "kpmg::analystdealadvisoryvaluationrealestate": "2026-12-22T12:01:54.095Z",
+    "avengaagencjapracynrkraz8448::analitykbiznesowosystemowyhurtowniadanychibi": "2026-12-22T12:01:54.095Z",
+    "algotequeinnovationhub::osipileadengineer": "2026-12-22T12:01:54.095Z",
+    "algotequeinnovationhub::deltavsupportautomationengineer": "2026-12-22T12:01:54.095Z",
+    "algotequeinnovationhub::deltavautomationengineer": "2026-12-22T12:01:54.095Z",
+    "moldovaemployer::conductorautoofer": "2026-12-22T12:01:54.096Z",
+    "moldovaemployer::dispatcherspecialistmonitorizarecamioanelimbaenglezifrancezasistenncazdedefeciunicontrolzischimburiweekenddispecer": "2026-12-22T12:01:54.096Z",
+    "moldovaemployer::fullstackdeveloperpythonreact1500eurnetpremiidinproiecterealizate": "2026-12-22T12:01:54.096Z",
+    "bulldogjobemployer::fullstacknetdeveloperwithangularandaiskills": "2026-12-22T12:01:54.096Z",
+    "maltaemployer::devopsteamleadzecuregaming": "2026-12-22T12:01:54.096Z",
+    "maltaemployer::procurementassociate": "2026-12-22T12:01:54.096Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12793,16 +12805,28 @@
     "https://www.rabota.md/ru/locuri-de-munca/operator-operatoare-la-compresoare/145993": "2026-12-22T11:31:52.435Z",
     "https://www.rabota.md/ru/locuri-de-munca/specialist-specialista-in-laborator-microbiolog/71382": "2026-12-22T11:31:52.435Z",
     "https://www.rabota.md/ru/locuri-de-munca/operator-operatoare-sectia-imbuteliere/91938": "2026-12-22T11:31:52.435Z",
-    "https://www.rabota.md/ru/locuri-de-munca/sofer-pe-stivuitor-voditel-pogruzchika/17832": "2026-12-22T11:31:52.435Z"
+    "https://www.rabota.md/ru/locuri-de-munca/sofer-pe-stivuitor-voditel-pogruzchika/17832": "2026-12-22T11:31:52.435Z",
+    "https://nofluffjobs.com/job/soc-analyst-fortisiem-operator-upvanta-remote": "2026-12-22T12:01:54.095Z",
+    "https://nofluffjobs.com/job/analyst-deal-advisory-valuation-real-estate-kpmg-warszawa": "2026-12-22T12:01:54.095Z",
+    "https://nofluffjobs.com/job/analityk-biznesowo-systemowy-hurtownia-danych-i-bi-avenga-agencja-pracy-nr-kraz-8448-wroclaw": "2026-12-22T12:01:54.095Z",
+    "https://nofluffjobs.com/job/osi-pi-lead-engineer-algoteque-innovation-hub-warsaw": "2026-12-22T12:01:54.095Z",
+    "https://nofluffjobs.com/job/deltav-support-automation-engineer-algoteque-innovation-hub-warsaw": "2026-12-22T12:01:54.095Z",
+    "https://nofluffjobs.com/job/deltav-automation-engineer-algoteque-innovation-hub-warsaw": "2026-12-22T12:01:54.095Z",
+    "https://www.rabota.md/ru/locuri-de-munca/conducator-auto-sofer/147368": "2026-12-22T12:01:54.096Z",
+    "https://www.rabota.md/ru/locuri-de-munca/dispatcher-specialist-monitorizare-camioane-limba-engleza-si-franceza-asistenta-in-caz-de-defectiuni-control-zi-schimburi-weekend-dispecer/136526": "2026-12-22T12:01:54.096Z",
+    "https://www.rabota.md/ru/locuri-de-munca/full-stack-developer-python-react-1-500-eur-net-premii-din-proiecte-realizate/147374": "2026-12-22T12:01:54.096Z",
+    "https://bulldogjob.pl/companies/jobs/284698-full-stack-net-developer-with-angular-and-ai-skills-futuresight": "2026-12-22T12:01:54.096Z",
+    "https://jobsinmalta.com/job/software-development/devops-team-lead-zecure-gaming-102467": "2026-12-22T12:01:54.096Z",
+    "https://jobsinmalta.com/job/supply-chain-warehousing/procurement-associate-102888": "2026-12-22T12:01:54.096Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 40,
-  "lastRunAt": "2026-12-22T11:31:52.435Z",
+  "lastRunAt": "2026-12-22T12:01:54.097Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 60,
+      "fetched": 53,
       "matched": 0
     },
     "skillshot": {
@@ -12826,7 +12850,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 120,
+      "fetched": 170,
       "matched": 0
     },
     "cv_ee": {
@@ -12854,11 +12878,11 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 111,
       "matched": 0
     },
     "bulldogjob_pl": {
-      "fetched": 26,
+      "fetched": 27,
       "matched": 0
     },
     "jobsinmalta_mt": {
@@ -12870,7 +12894,7 @@
       "matched": 0
     },
     "cvbankas_lt": {
-      "fetched": 15,
+      "fetched": 0,
       "matched": 0
     },
     "cvkeskus_ee": {
