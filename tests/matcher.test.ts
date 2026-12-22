@@ -133,6 +133,20 @@ test("accepts Front-End Developer at Gaming / iGaming studios on Malta even with
     baseConfig
   );
   assert.equal(newGamingStudio.accepted, true);
+
+  const html5GameDev = evaluateJob(
+    makeJob({
+      company: "Djinni Company",
+      title: "HTML5 Game Developer",
+      location: "Remote, EU",
+      description: "Build browser games with TypeScript and Canvas.",
+      isRemote: true,
+      salaryRaw: "",
+      tags: ["djinni"],
+    }),
+    baseConfig
+  );
+  assert.equal(html5GameDev.accepted, true);
 });
 
 test("rejects non-game corporate/infra engineering roles even inside top iGaming studios", () => {

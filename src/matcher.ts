@@ -426,7 +426,23 @@ export function evaluateJob(job: JobPosting, config: AppConfig, mutedCompanies: 
     !isSocialCasino &&
     isUnityTitle;
 
-  if (!isKnownIgamingStudio && !isGamingCompany && !hasSlotKeywords && !isSocialCasino && !isGeneralUnity) {
+  const isGeneralHtml5Game =
+    !isKnownIgamingStudio &&
+    !isGamingCompany &&
+    !hasSlotKeywords &&
+    !isSocialCasino &&
+    !isGeneralUnity &&
+    (/\b(pixi|pixijs|pixi\.js|phaser|cocos)\b/i.test(titleLower) ||
+      (/\b(html5|webgl|canvas)\b/i.test(titleLower) && /\b(game|games|gamedev|gameplay)\b/i.test(roleTextWithoutCompany)));
+
+  if (
+    !isKnownIgamingStudio &&
+    !isGamingCompany &&
+    !hasSlotKeywords &&
+    !isSocialCasino &&
+    !isGeneralUnity &&
+    !isGeneralHtml5Game
+  ) {
     return {
       job,
       score: 0,
@@ -660,6 +676,9 @@ export function evaluateJob(job: JobPosting, config: AppConfig, mutedCompanies: 
   } else if (isGeneralUnity) {
     score += titleLower.includes("unity") ? 25 : 15;
     reasons.push("Unity GameDev");
+  } else if (isGeneralHtml5Game) {
+    score += 25;
+    reasons.push("HTML5 / PixiJS GameDev");
   }
 
   // Stack match (Unity/C# or HTML5/TS/PixiJS) — computed in step 4b
