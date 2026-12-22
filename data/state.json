@@ -6282,7 +6282,15 @@
     "moldovaemployer::managerdepartamentsemine": "2026-12-22T06:31:46.400Z",
     "moldovaemployer::менеджерпопродажамсельскохозяйственнойтехники": "2026-12-22T06:31:46.400Z",
     "bimodalsolutions::juniorplanningplatformdeveloperibmplanninganalyticstm1": "2026-12-22T07:01:42.326Z",
-    "moldovaemployer::баристаботаника": "2026-12-22T07:01:42.327Z"
+    "moldovaemployer::баристаботаника": "2026-12-22T07:01:42.327Z",
+    "djinnicompany::automationqaengineerhandsonexperienceinigamingandslotgametesting": "2026-12-22T07:31:50.929Z",
+    "neontri::architektsystemowykm": "2026-12-22T07:31:50.929Z",
+    "veritahr::contactcentertestengineergenesyscloudaws": "2026-12-22T07:31:50.929Z",
+    "moldovaemployer::accountmanagerdesigneriproiectedeinterior": "2026-12-22T07:31:50.930Z",
+    "moldovaemployer::inginergrupuridepompare": "2026-12-22T07:31:50.930Z",
+    "moldovaemployer::inginerservice": "2026-12-22T07:31:50.930Z",
+    "moldovaemployer::coordonatorobiectecrm500eurbonusuri": "2026-12-22T07:31:50.930Z",
+    "moldovaemployer::sofercurierinmagazinonlinesalariu14000program9001900": "2026-12-22T07:31:50.930Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12567,16 +12575,24 @@
     "https://www.rabota.md/ru/locuri-de-munca/manager-departament-seminte/144142": "2026-12-22T06:31:46.400Z",
     "https://www.rabota.md/ru/locuri-de-munca/menedzher-po-prodazham-selskohozyaystvennoy-tehniki/144475": "2026-12-22T06:31:46.400Z",
     "https://nofluffjobs.com/job/junior-planning-platform-developer-ibm-planning-analytics-tm1-bimodal-solutions-krakow": "2026-12-22T07:01:42.326Z",
-    "https://www.rabota.md/ru/locuri-de-munca/barista-botanika/99579": "2026-12-22T07:01:42.327Z"
+    "https://www.rabota.md/ru/locuri-de-munca/barista-botanika/99579": "2026-12-22T07:01:42.327Z",
+    "https://djinni.co/jobs/863329-automation-qa-engineer-hands-on-experience-in/": "2026-12-22T07:31:50.929Z",
+    "https://nofluffjobs.com/job/architekt-systemowy-k-m-neontri-remote": "2026-12-22T07:31:50.929Z",
+    "https://nofluffjobs.com/job/contact-center-test-engineer-genesys-cloud-aws-verita-hr-krakow": "2026-12-22T07:31:50.929Z",
+    "https://www.rabota.md/ru/locuri-de-munca/account-manager-designeri-proiecte-de-interior/143949": "2026-12-22T07:31:50.930Z",
+    "https://www.rabota.md/ru/locuri-de-munca/inginer-grupuri-de-pompare/142313": "2026-12-22T07:31:50.930Z",
+    "https://www.rabota.md/ru/locuri-de-munca/inginer-service/58290": "2026-12-22T07:31:50.930Z",
+    "https://www.rabota.md/ru/locuri-de-munca/coordonator-obiecte-crm-500-eur-bonusuri/147019": "2026-12-22T07:31:50.930Z",
+    "https://www.rabota.md/ru/locuri-de-munca/sofer-curier-in-magazin-online-salariu-14000-program-900-1900/70931": "2026-12-22T07:31:50.930Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 40,
-  "lastRunAt": "2026-12-22T07:01:42.327Z",
+  "lastRunAt": "2026-12-22T07:31:50.931Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 44,
+      "fetched": 34,
       "matched": 0
     },
     "skillshot": {
@@ -12600,7 +12616,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 132,
+      "fetched": 150,
       "matched": 0
     },
     "cv_ee": {
@@ -12628,7 +12644,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 113,
+      "fetched": 116,
       "matched": 0
     },
     "bulldogjob_pl": {
