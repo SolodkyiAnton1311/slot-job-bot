@@ -6436,7 +6436,19 @@
     "archesolutions::sapkonsultantkafico": "2026-12-22T14:02:36.276Z",
     "staffamemployer::graphicdesigner": "2026-12-22T14:02:36.276Z",
     "staffamemployer::seniorgraphicdesigner": "2026-12-22T14:02:36.276Z",
-    "maltaemployer::deliverystoreshelper": "2026-12-22T14:02:36.277Z"
+    "maltaemployer::deliverystoreshelper": "2026-12-22T14:02:36.277Z",
+    "deeperuab::iosdeveloper": "2026-12-22T14:31:49.533Z",
+    "djinnicompany::mediabuyerinappigaming": "2026-12-22T14:31:49.533Z",
+    "djinnicompany::globalheadofvipigaming": "2026-12-22T14:31:49.533Z",
+    "connectis::dwhdeveloper": "2026-12-22T14:31:49.534Z",
+    "tmobilepolska::solutiondesignerkasoftwarearchitecturedzianewbusiness": "2026-12-22T14:31:49.534Z",
+    "margo::seniorfullstackdeveloper": "2026-12-22T14:31:49.534Z",
+    "istatechnologiespoland::itsystemsadministratororaclepostgresql": "2026-12-22T14:31:49.534Z",
+    "siipolska::datawarehousedeveloper": "2026-12-22T14:31:49.534Z",
+    "siipolska::kierownikprojektwkierowniczkaprojektwprzemyscikifmx": "2026-12-22T14:31:49.534Z",
+    "siipolska::seniormicrosoftcopilotengineer": "2026-12-22T14:31:49.534Z",
+    "siipolska::globalprocessowneraccountsreceivable": "2026-12-22T14:31:49.534Z",
+    "bidfoodfarutex::programistaembarcaderocmidsenior": "2026-12-22T14:31:49.534Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12875,16 +12887,28 @@
     "https://nofluffjobs.com/job/sap-konsultant-ka-fi-co-arche-solutions-warszawa": "2026-12-22T14:02:36.276Z",
     "https://staff.am/en/jobs/software-development/graphic-designer-2018": "2026-12-22T14:02:36.276Z",
     "https://staff.am/en/jobs/web-design/senior-graphic-designer-276": "2026-12-22T14:02:36.276Z",
-    "https://jobsinmalta.com/job/supply-chain-warehousing/delivery-stores-helper-102627": "2026-12-22T14:02:36.277Z"
+    "https://jobsinmalta.com/job/supply-chain-warehousing/delivery-stores-helper-102627": "2026-12-22T14:02:36.277Z",
+    "https://lt.linkedin.com/jobs/view/ios-developer-at-deeper-uab-4505195860": "2026-12-22T14:31:49.533Z",
+    "https://djinni.co/jobs/863430-media-buyer-in-app-igaming/": "2026-12-22T14:31:49.533Z",
+    "https://djinni.co/jobs/863429-global-head-of-vip-igaming/": "2026-12-22T14:31:49.533Z",
+    "https://nofluffjobs.com/job/dwh-developer-connectis--wroclaw": "2026-12-22T14:31:49.534Z",
+    "https://nofluffjobs.com/job/solution-designer-ka-software-architecture-dzial-new-business-t-mobile-polska-warszawa": "2026-12-22T14:31:49.534Z",
+    "https://nofluffjobs.com/job/senior-fullstack-developer-margo-warszawa": "2026-12-22T14:31:49.534Z",
+    "https://nofluffjobs.com/job/it-systems-administrator-oracle-postgresql-ista-technologies-poland-gliwice": "2026-12-22T14:31:49.534Z",
+    "https://nofluffjobs.com/job/data-warehouse-developer-sii-polska-warszawa": "2026-12-22T14:31:49.534Z",
+    "https://nofluffjobs.com/job/kierownik-projektow-kierowniczka-projektow-przemysl-ciezki-f-m-x-sii-polska-krakow": "2026-12-22T14:31:49.534Z",
+    "https://nofluffjobs.com/job/senior-microsoft-copilot-engineer-sii-polska-remote": "2026-12-22T14:31:49.534Z",
+    "https://nofluffjobs.com/job/global-process-owner-accounts-receivable-sii-polska-remote": "2026-12-22T14:31:49.534Z",
+    "https://nofluffjobs.com/job/programista-embarcadero-c-mid-senior-bidfood-farutex-wroclaw": "2026-12-22T14:31:49.534Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 40,
-  "lastRunAt": "2026-12-22T14:02:36.278Z",
+  "lastRunAt": "2026-12-22T14:31:49.536Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 38,
+      "fetched": 49,
       "matched": 0
     },
     "skillshot": {
@@ -12896,7 +12920,7 @@
       "matched": 0
     },
     "djinni": {
-      "fetched": 151,
+      "fetched": 150,
       "matched": 0
     },
     "dou_ua": {
@@ -12908,7 +12932,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 168,
+      "fetched": 88,
       "matched": 0
     },
     "cv_ee": {
@@ -12936,7 +12960,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 112,
+      "fetched": 116,
       "matched": 0
     },
     "bulldogjob_pl": {
