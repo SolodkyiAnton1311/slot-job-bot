@@ -6516,7 +6516,19 @@
     "cloudferro::seniorsoftwareengineer": "2026-12-22T20:31:41.617Z",
     "veritahr::gcpautomationengineerpythonbigquery": "2026-12-22T21:01:59.848Z",
     "moldovaemployer::vnztornautomagazinorhnceti12000lei": "2026-12-22T21:01:59.849Z",
-    "maltaemployer::shiftmanager": "2026-12-22T21:01:59.849Z"
+    "maltaemployer::shiftmanager": "2026-12-22T21:01:59.849Z",
+    "svitlasystemsinc::seniorfullstackgamedeveloper": "2026-12-22T22:02:13.239Z",
+    "moldovaemployer::barmani": "2026-12-22T22:02:13.242Z",
+    "moldovaemployer::chelneri": "2026-12-22T22:02:13.242Z",
+    "moldovaemployer::официанты": "2026-12-22T22:02:13.242Z",
+    "moldovaemployer::баристакассирвкофейне": "2026-12-22T22:02:13.242Z",
+    "moldovaemployer::бармены": "2026-12-22T22:02:13.242Z",
+    "moldovaemployer::baristacasierlapatiserie": "2026-12-22T22:02:13.242Z",
+    "maltaemployer::machineoperator": "2026-12-22T22:02:13.242Z",
+    "grscyprusmalta::hrgeneralist": "2026-12-22T22:02:13.242Z",
+    "grscyprusmalta::legalcorporateofficershippingexperience": "2026-12-22T22:02:13.242Z",
+    "grscyprusmalta::itsupportengineer": "2026-12-22T22:02:13.242Z",
+    "grscyprusmalta::supplyplanningofficer": "2026-12-22T22:02:13.242Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13035,16 +13047,28 @@
     "https://nofluffjobs.com/job/senior-software-engineer-cloudferro-warszawa-17": "2026-12-22T20:31:41.617Z",
     "https://nofluffjobs.com/job/gcp-automation-engineer-python-bigquery-verita-hr-krakow": "2026-12-22T21:01:59.848Z",
     "https://www.rabota.md/ru/locuri-de-munca/vinzator-in-automagazin-or-hincesti-12000-lei/60214": "2026-12-22T21:01:59.849Z",
-    "https://jobsinmalta.com/job/production-management/shift-manager-101438": "2026-12-22T21:01:59.849Z"
+    "https://jobsinmalta.com/job/production-management/shift-manager-101438": "2026-12-22T21:01:59.849Z",
+    "https://ua.linkedin.com/jobs/view/senior-full-stack-game-developer-at-svitla-systems-inc-4504891367": "2026-12-22T22:02:13.239Z",
+    "https://www.rabota.md/ru/locuri-de-munca/barmani/21028": "2026-12-22T22:02:13.242Z",
+    "https://www.rabota.md/ru/locuri-de-munca/chelneri/21029": "2026-12-22T22:02:13.242Z",
+    "https://www.rabota.md/ru/locuri-de-munca/oficianty/123658": "2026-12-22T22:02:13.242Z",
+    "https://www.rabota.md/ru/locuri-de-munca/barista-kassir-v-kofeyne/143409": "2026-12-22T22:02:13.242Z",
+    "https://www.rabota.md/ru/locuri-de-munca/barmeny/20944": "2026-12-22T22:02:13.242Z",
+    "https://www.rabota.md/ru/locuri-de-munca/barista-casier-a-la-patiserie/143149": "2026-12-22T22:02:13.242Z",
+    "https://jobsinmalta.com/job/machine-operation/machine-operator-95618": "2026-12-22T22:02:13.242Z",
+    "https://jobs.grsrecruitment.com/job/hr-generalist-12022.aspx": "2026-12-22T22:02:13.242Z",
+    "https://jobs.grsrecruitment.com/job/legal-and-corporate-officer-(shipping-experience)-12021.aspx": "2026-12-22T22:02:13.242Z",
+    "https://jobs.grsrecruitment.com/job/it-support-engineer-12020.aspx": "2026-12-22T22:02:13.242Z",
+    "https://jobs.grsrecruitment.com/job/supply-planning-officer-12019.aspx": "2026-12-22T22:02:13.242Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-22T21:31:31.458Z",
+  "lastRunAt": "2026-12-22T22:02:13.242Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 52,
+      "fetched": 45,
       "matched": 0
     },
     "skillshot": {
@@ -13108,7 +13132,7 @@
       "matched": 0
     },
     "grs_cy_mt": {
-      "fetched": 239,
+      "fetched": 243,
       "matched": 0
     },
     "cvbankas_lt": {
