@@ -6448,7 +6448,20 @@
     "siipolska::kierownikprojektwkierowniczkaprojektwprzemyscikifmx": "2026-12-22T14:31:49.534Z",
     "siipolska::seniormicrosoftcopilotengineer": "2026-12-22T14:31:49.534Z",
     "siipolska::globalprocessowneraccountsreceivable": "2026-12-22T14:31:49.534Z",
-    "bidfoodfarutex::programistaembarcaderocmidsenior": "2026-12-22T14:31:49.534Z"
+    "bidfoodfarutex::programistaembarcaderocmidsenior": "2026-12-22T14:31:49.534Z",
+    "programistagierunity3dgamedevelopermrpoliceforfreemindgamessainzdalnie::programistagierunity3dgamedevelopermrpolice": "2026-12-22T15:02:02.839Z",
+    "webellian::seniorfullstackengineerjavareact": "2026-12-22T15:02:02.840Z",
+    "webellian::senioruxuidesigner": "2026-12-22T15:02:02.840Z",
+    "siipolska::atlassiandeveloperfmx": "2026-12-22T15:02:02.840Z",
+    "moldovaemployer::casiertelecentru": "2026-12-22T15:02:02.841Z",
+    "moldovaemployer::curiercumainapersonal": "2026-12-22T15:02:02.841Z",
+    "moldovaemployer::casierrcani": "2026-12-22T15:02:02.841Z",
+    "moldovaemployer::buctarsushitelecentru": "2026-12-22T15:02:02.841Z",
+    "moldovaemployer::inginerproiectantdesistemehvac": "2026-12-22T15:02:02.841Z",
+    "moldovaemployer::поварсушист": "2026-12-22T15:02:02.841Z",
+    "maltaemployer::frontofficeexecutive": "2026-12-22T15:02:02.841Z",
+    "maltaemployer::salesrepresentativeoutdoor": "2026-12-22T15:02:02.841Z",
+    "maltaemployer::demichefdepartie": "2026-12-22T15:02:02.841Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12899,21 +12912,34 @@
     "https://nofluffjobs.com/job/kierownik-projektow-kierowniczka-projektow-przemysl-ciezki-f-m-x-sii-polska-krakow": "2026-12-22T14:31:49.534Z",
     "https://nofluffjobs.com/job/senior-microsoft-copilot-engineer-sii-polska-remote": "2026-12-22T14:31:49.534Z",
     "https://nofluffjobs.com/job/global-process-owner-accounts-receivable-sii-polska-remote": "2026-12-22T14:31:49.534Z",
-    "https://nofluffjobs.com/job/programista-embarcadero-c-mid-senior-bidfood-farutex-wroclaw": "2026-12-22T14:31:49.534Z"
+    "https://nofluffjobs.com/job/programista-embarcadero-c-mid-senior-bidfood-farutex-wroclaw": "2026-12-22T14:31:49.534Z",
+    "https://www.skillshot.pl/jobs/40201-programista-gier-unity3d-game-developer-mr-police-": "2026-12-22T15:02:02.839Z",
+    "https://nofluffjobs.com/job/senior-full-stack-engineer-java-react-webellian-warszawa": "2026-12-22T15:02:02.840Z",
+    "https://nofluffjobs.com/job/senior-ux-ui-designer-webellian-warszawa": "2026-12-22T15:02:02.840Z",
+    "https://nofluffjobs.com/job/atlassian-developer-f-m-x-sii-polska-remote": "2026-12-22T15:02:02.840Z",
+    "https://www.rabota.md/ru/locuri-de-munca/casier-a-telecentru/73964": "2026-12-22T15:02:02.841Z",
+    "https://www.rabota.md/ru/locuri-de-munca/curier-cu-masina-personala/76051": "2026-12-22T15:02:02.841Z",
+    "https://www.rabota.md/ru/locuri-de-munca/casier-a-riscani/70982": "2026-12-22T15:02:02.841Z",
+    "https://www.rabota.md/ru/locuri-de-munca/bucatar-sushi-telecentru/72768": "2026-12-22T15:02:02.841Z",
+    "https://www.rabota.md/ru/locuri-de-munca/inginer-proiectant-de-sisteme-hvac/82719": "2026-12-22T15:02:02.841Z",
+    "https://www.rabota.md/ru/locuri-de-munca/povar-sushist/67902": "2026-12-22T15:02:02.841Z",
+    "https://jobsinmalta.com/job/administrative/front-office-executive-103638": "2026-12-22T15:02:02.841Z",
+    "https://jobsinmalta.com/job/sales-business-development/sales-representative-outdoor-103646": "2026-12-22T15:02:02.841Z",
+    "https://jobsinmalta.com/job/hospitality-leisure/demi-chef-de-partie-95534": "2026-12-22T15:02:02.841Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
-  "totalAlertsSent": 40,
-  "lastRunAt": "2026-12-22T14:31:49.536Z",
+  "totalAlertsSent": 41,
+  "lastRunAt": "2026-12-22T15:02:13.270Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 49,
+      "fetched": 44,
       "matched": 0
     },
     "skillshot": {
       "fetched": 30,
-      "matched": 0
+      "matched": 1
     },
     "ingamejob": {
       "fetched": 36,
@@ -12932,7 +12958,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 88,
+      "fetched": 184,
       "matched": 0
     },
     "cv_ee": {
@@ -12960,7 +12986,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 104,
       "matched": 0
     },
     "bulldogjob_pl": {
@@ -12976,7 +13002,7 @@
       "matched": 0
     },
     "cvbankas_lt": {
-      "fetched": 15,
+      "fetched": 14,
       "matched": 0
     },
     "cvkeskus_ee": {
