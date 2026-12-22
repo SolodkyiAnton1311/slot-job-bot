@@ -6480,7 +6480,15 @@
     "moldovaemployer::officemanagerdocumentexpert": "2026-12-22T15:32:07.346Z",
     "moldovaemployer::asistentspecialistmarketingdigitalparttime": "2026-12-22T15:32:07.346Z",
     "moldovaemployer::operatorcallcentru15000lei": "2026-12-22T15:32:07.346Z",
-    "moldovaemployer::consultantclieni1400019000lei": "2026-12-22T15:32:07.346Z"
+    "moldovaemployer::consultantclieni1400019000lei": "2026-12-22T15:32:07.346Z",
+    "emergesoft::seniorcloudinfrastructurearchitectazurehybridcloudfintech": "2026-12-22T15:54:28.883Z",
+    "webellian::seniordatascientist": "2026-12-22T15:54:28.883Z",
+    "gftpoland::techleadqaconsultant": "2026-12-22T15:54:28.883Z",
+    "moldovaemployer::merchandiserмерчандайзерsectorulbotanicatelecentru": "2026-12-22T15:54:28.884Z",
+    "moldovaemployer::vnztorconsultantorchiinu": "2026-12-22T15:54:28.884Z",
+    "moldovaemployer::старшийграфическийдизайнерупаковка": "2026-12-22T15:54:28.884Z",
+    "maltaemployer::personalassistanttothedirector": "2026-12-22T15:54:28.884Z",
+    "maltaemployer::datainformationmanagementproductspecialist": "2026-12-22T15:54:28.884Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -12963,13 +12971,21 @@
     "https://www.rabota.md/ru/locuri-de-munca/office-manager-documentexpert/109415": "2026-12-22T15:32:07.346Z",
     "https://www.rabota.md/ru/locuri-de-munca/asistent-specialist-marketing-digital-part-time/103309": "2026-12-22T15:32:07.346Z",
     "https://www.rabota.md/ru/locuri-de-munca/operator-call-centru-15000-lei/135754": "2026-12-22T15:32:07.346Z",
-    "https://www.rabota.md/ru/locuri-de-munca/consultant-clienti-1400019000-lei/92681": "2026-12-22T15:32:07.346Z"
+    "https://www.rabota.md/ru/locuri-de-munca/consultant-clienti-1400019000-lei/92681": "2026-12-22T15:32:07.346Z",
+    "https://nofluffjobs.com/job/senior-cloud-infrastructure-architect-azure-hybrid-cloud-fintech-emerge-soft-remote": "2026-12-22T15:54:28.883Z",
+    "https://nofluffjobs.com/job/senior-data-scientist-webellian-warszawa": "2026-12-22T15:54:28.883Z",
+    "https://nofluffjobs.com/job/tech-lead-qa-consultant-gft-poland-krakow": "2026-12-22T15:54:28.883Z",
+    "https://www.rabota.md/ru/locuri-de-munca/merchandiser-merchandayzer-sectorul-botanica-telecentru/146448": "2026-12-22T15:54:28.884Z",
+    "https://www.rabota.md/ru/locuri-de-munca/vanzator-consultant-or-chisinau/147336": "2026-12-22T15:54:28.884Z",
+    "https://www.rabota.md/ru/locuri-de-munca/starshiy-graficheskiy-dizayner-upakovka/137904": "2026-12-22T15:54:28.884Z",
+    "https://jobsinmalta.com/job/administrative/personal-assistant-to-the-director-103644": "2026-12-22T15:54:28.884Z",
+    "https://jobsinmalta.com/job/data/data-information-management-product-specialist-103640": "2026-12-22T15:54:28.884Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-22T15:32:07.346Z",
+  "lastRunAt": "2026-12-22T15:54:28.884Z",
   "lastRunStats": {
     "linkedin": {
       "fetched": 50,
@@ -12984,7 +13000,7 @@
       "matched": 0
     },
     "djinni": {
-      "fetched": 150,
+      "fetched": 151,
       "matched": 0
     },
     "dou_ua": {
@@ -12996,7 +13012,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 220,
+      "fetched": 234,
       "matched": 0
     },
     "cv_ee": {
