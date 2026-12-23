@@ -6537,7 +6537,17 @@
     "maltaemployer::productionmaintenancetechnician": "2026-12-22T23:02:23.248Z",
     "maltaemployer::customersupportclerk": "2026-12-23T03:02:05.557Z",
     "maltaemployer::hardrockcafebackofhouse": "2026-12-23T03:02:05.557Z",
-    "maltaemployer::heavyvehicledriver": "2026-12-23T03:02:05.557Z"
+    "maltaemployer::heavyvehicledriver": "2026-12-23T03:02:05.557Z",
+    "moldovaemployer::managervinzarimobila": "2026-12-23T05:01:53.134Z",
+    "moldovaemployer::specialistrecrutarepersonal": "2026-12-23T05:01:53.134Z",
+    "moldovaemployer::operatorproducieautomotive": "2026-12-23T05:01:53.134Z",
+    "moldovaemployer::controlorcalitateautomotive": "2026-12-23T05:01:53.134Z",
+    "moldovaemployer::sofertircurseinternationale": "2026-12-23T05:01:53.134Z",
+    "moldovaemployer::tehnicianproductieautomotive": "2026-12-23T05:01:53.134Z",
+    "moldovaemployer::operatorutilajedebitareautomatizate": "2026-12-23T05:01:53.134Z",
+    "moldovaemployer::tehniciancalitateautomotive": "2026-12-23T05:01:53.134Z",
+    "moldovaemployer::specialistmobilmoaletapier": "2026-12-23T05:01:53.134Z",
+    "moldovaemployer::operatorlamainadecusutnindustriaautomotive": "2026-12-23T05:01:53.134Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13077,16 +13087,26 @@
     "https://jobsinmalta.com/job/skilled-work/production-maintenance-technician-96781": "2026-12-22T23:02:23.248Z",
     "https://jobsinmalta.com/job/customer-service/customer-support-clerk-103649": "2026-12-23T03:02:05.557Z",
     "https://jobsinmalta.com/job/hospitality-leisure/hard-rock-cafe-back-of-house-103652": "2026-12-23T03:02:05.557Z",
-    "https://jobsinmalta.com/job/supply-chain-warehousing/heavy-vehicle-driver-90810": "2026-12-23T03:02:05.557Z"
+    "https://jobsinmalta.com/job/supply-chain-warehousing/heavy-vehicle-driver-90810": "2026-12-23T03:02:05.557Z",
+    "https://www.rabota.md/ru/locuri-de-munca/manager-vinzari-mobila/86242": "2026-12-23T05:01:53.134Z",
+    "https://www.rabota.md/ru/locuri-de-munca/specialist-recrutare-personal/141967": "2026-12-23T05:01:53.134Z",
+    "https://www.rabota.md/ru/locuri-de-munca/operator-productie-automotive/33658": "2026-12-23T05:01:53.134Z",
+    "https://www.rabota.md/ru/locuri-de-munca/controlor-calitate-automotive/75185": "2026-12-23T05:01:53.134Z",
+    "https://www.rabota.md/ru/locuri-de-munca/sofer-tir-curse-internationale/138641": "2026-12-23T05:01:53.134Z",
+    "https://www.rabota.md/ru/locuri-de-munca/tehnician-productie-automotive/48268": "2026-12-23T05:01:53.134Z",
+    "https://www.rabota.md/ru/locuri-de-munca/operator-utilaje-debitare-automatizate/142065": "2026-12-23T05:01:53.134Z",
+    "https://www.rabota.md/ru/locuri-de-munca/tehnician-calitate-automotive/33659": "2026-12-23T05:01:53.134Z",
+    "https://www.rabota.md/ru/locuri-de-munca/specialist-mobila-moale-tapiter/119304": "2026-12-23T05:01:53.134Z",
+    "https://www.rabota.md/ru/locuri-de-munca/operator-la-masina-de-cusut-in-industria-automotive/112748": "2026-12-23T05:01:53.134Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-23T04:31:59.891Z",
+  "lastRunAt": "2026-12-23T05:01:53.134Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 29,
+      "fetched": 57,
       "matched": 0
     },
     "skillshot": {
@@ -13110,7 +13130,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 134,
+      "fetched": 118,
       "matched": 0
     },
     "cv_ee": {
@@ -13138,7 +13158,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 112,
+      "fetched": 115,
       "matched": 0
     },
     "bulldogjob_pl": {
