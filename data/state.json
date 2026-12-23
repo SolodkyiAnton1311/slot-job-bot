@@ -6574,7 +6574,14 @@
     "itfsspzoo::seniorsapficonsultantanalyst": "2026-12-23T08:02:04.803Z",
     "sisutecho::legalcounsel": "2026-12-23T08:02:04.803Z",
     "telesign::productreadinessenablementmanagernetworkapis": "2026-12-23T08:02:04.803Z",
-    "moldovaemployer::managervnzricallcentercitygrupconstruct": "2026-12-23T08:02:04.803Z"
+    "moldovaemployer::managervnzricallcentercitygrupconstruct": "2026-12-23T08:02:04.803Z",
+    "djinnicompany::bonusmanagerigaming": "2026-12-23T08:31:56.780Z",
+    "dsstream::zdalnieplsenioraifullstackengineer": "2026-12-23T08:31:56.781Z",
+    "grantthorntonglobaldeliverycenterpoland::productaiportfolioleadpoznahybrid": "2026-12-23T08:31:56.781Z",
+    "grantthorntonglobaldeliverycenterpoland::programmanagerproductsaiportfoliopoznahybrid": "2026-12-23T08:31:56.781Z",
+    "moldovaemployer::специалиствнутреннегоконтроляspecialistcontrolintern800usdnet": "2026-12-23T08:31:56.782Z",
+    "moldovaemployer::бухгалтероперационистбезопытаcontabiloperatorfrexperien800usdnet": "2026-12-23T08:31:56.782Z",
+    "bulldogjobemployer::seniorfullstackdeveloper": "2026-12-23T08:31:56.782Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13151,16 +13158,23 @@
     "https://nofluffjobs.com/job/senior-sap-fi-consultant-analyst-itfs-remote": "2026-12-23T08:02:04.803Z",
     "https://www.cv.ee/en/vacancy/1694087": "2026-12-23T08:02:04.803Z",
     "https://www.helloworld.rs/posao/Product-Readiness-Enablement-Manager-Network-APIs/Telesign/772366": "2026-12-23T08:02:04.803Z",
-    "https://www.rabota.md/ru/locuri-de-munca/manager-vanzari-call-center-citygrup-construct/146578": "2026-12-23T08:02:04.803Z"
+    "https://www.rabota.md/ru/locuri-de-munca/manager-vanzari-call-center-citygrup-construct/146578": "2026-12-23T08:02:04.803Z",
+    "https://djinni.co/jobs/859765-bonus-manager-igaming/": "2026-12-23T08:31:56.780Z",
+    "https://nofluffjobs.com/job/zdalnie-pl-senior-ai-fullstack-engineer-ds-stream-remote": "2026-12-23T08:31:56.781Z",
+    "https://nofluffjobs.com/job/product-ai-portfolio-lead-poznan-hybrid-grant-thornton-global-delivery-center-poland-poznan": "2026-12-23T08:31:56.781Z",
+    "https://nofluffjobs.com/job/program-manager-products-ai-portfolio-poznan-hybrid-grant-thornton-global-delivery-center-poland-poznan": "2026-12-23T08:31:56.781Z",
+    "https://www.rabota.md/ru/locuri-de-munca/specialist-vnutrennego-kontrolya-specialist-control-intern-800-usd-net/100579": "2026-12-23T08:31:56.782Z",
+    "https://www.rabota.md/ru/locuri-de-munca/buhgalter-operacionist-bez-opyta-contabil-operator-fara-experienta-800-usd-net/100577": "2026-12-23T08:31:56.782Z",
+    "https://bulldogjob.pl/companies/jobs/285410-senior-full-stack-developer-luxoft-dxc": "2026-12-23T08:31:56.782Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-23T08:02:04.804Z",
+  "lastRunAt": "2026-12-23T08:31:56.782Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 45,
+      "fetched": 30,
       "matched": 0
     },
     "skillshot": {
@@ -13184,7 +13198,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 213,
+      "fetched": 44,
       "matched": 0
     },
     "cv_ee": {
@@ -13212,11 +13226,11 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 106,
+      "fetched": 94,
       "matched": 0
     },
     "bulldogjob_pl": {
-      "fetched": 27,
+      "fetched": 28,
       "matched": 0
     },
     "jobsinmalta_mt": {
