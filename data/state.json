@@ -6786,7 +6786,10 @@
     "moldovaemployer::specialistnrencrcareacartuelordela12000mdl": "2026-12-23T19:31:48.812Z",
     "maltaemployer::generalmanagerinvestmentoffice": "2026-12-23T20:01:53.893Z",
     "maltaemployer::germanspeakingvipmanagerigaming": "2026-12-23T20:01:53.893Z",
-    "fairplaysportsmedia::aidataengineer": "2026-12-23T20:31:43.723Z"
+    "fairplaysportsmedia::aidataengineer": "2026-12-23T20:31:43.723Z",
+    "recruitivaspzoo::architektrozwizait": "2026-12-23T21:01:51.600Z",
+    "maltaemployer::foodpacker": "2026-12-23T21:01:51.600Z",
+    "maltaemployer::kitchenhelper": "2026-12-23T21:01:51.600Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13575,16 +13578,19 @@
     "https://www.rabota.md/ru/locuri-de-munca/specialist-in-reincarcarea-cartuselor-de-la-12-000-mdl/143666": "2026-12-23T19:31:48.812Z",
     "https://jobsinmalta.com/job/general-management/general-manager-investment-office-102816": "2026-12-23T20:01:53.893Z",
     "https://jobsinmalta.com/job/customer-service/german-speaking-vip-manager-igaming-98286": "2026-12-23T20:01:53.893Z",
-    "https://lt.linkedin.com/jobs/view/ai-data-engineer-at-fairplay-sports-media-4495483825": "2026-12-23T20:31:43.723Z"
+    "https://lt.linkedin.com/jobs/view/ai-data-engineer-at-fairplay-sports-media-4495483825": "2026-12-23T20:31:43.723Z",
+    "https://nofluffjobs.com/job/architekt-rozwiazan-it-recruitiva-wroclaw-1": "2026-12-23T21:01:51.600Z",
+    "https://jobsinmalta.com/job/hospitality-leisure/food-packer-103661": "2026-12-23T21:01:51.600Z",
+    "https://jobsinmalta.com/job/hospitality-leisure/kitchen-helper-98771": "2026-12-23T21:01:51.600Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-23T20:31:43.725Z",
+  "lastRunAt": "2026-12-23T21:01:51.601Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 54,
+      "fetched": 49,
       "matched": 0
     },
     "skillshot": {
@@ -13608,7 +13614,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 71,
+      "fetched": 53,
       "matched": 0
     },
     "cv_ee": {
@@ -13636,7 +13642,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 106,
+      "fetched": 108,
       "matched": 0
     },
     "bulldogjob_pl": {
