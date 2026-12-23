@@ -6785,7 +6785,8 @@
     "moldovaemployer::заправщиккартриджейот12000mdl": "2026-12-23T19:31:48.812Z",
     "moldovaemployer::specialistnrencrcareacartuelordela12000mdl": "2026-12-23T19:31:48.812Z",
     "maltaemployer::generalmanagerinvestmentoffice": "2026-12-23T20:01:53.893Z",
-    "maltaemployer::germanspeakingvipmanagerigaming": "2026-12-23T20:01:53.893Z"
+    "maltaemployer::germanspeakingvipmanagerigaming": "2026-12-23T20:01:53.893Z",
+    "fairplaysportsmedia::aidataengineer": "2026-12-23T20:31:43.723Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13573,16 +13574,17 @@
     "https://www.rabota.md/ru/locuri-de-munca/zapravschik-kartridzhey-ot-12-000-mdl/143665": "2026-12-23T19:31:48.812Z",
     "https://www.rabota.md/ru/locuri-de-munca/specialist-in-reincarcarea-cartuselor-de-la-12-000-mdl/143666": "2026-12-23T19:31:48.812Z",
     "https://jobsinmalta.com/job/general-management/general-manager-investment-office-102816": "2026-12-23T20:01:53.893Z",
-    "https://jobsinmalta.com/job/customer-service/german-speaking-vip-manager-igaming-98286": "2026-12-23T20:01:53.893Z"
+    "https://jobsinmalta.com/job/customer-service/german-speaking-vip-manager-igaming-98286": "2026-12-23T20:01:53.893Z",
+    "https://lt.linkedin.com/jobs/view/ai-data-engineer-at-fairplay-sports-media-4495483825": "2026-12-23T20:31:43.723Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-23T20:01:53.894Z",
+  "lastRunAt": "2026-12-23T20:31:43.725Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 50,
+      "fetched": 54,
       "matched": 0
     },
     "skillshot": {
@@ -13630,11 +13632,11 @@
       "matched": 0
     },
     "hr_ge": {
-      "fetched": 40,
+      "fetched": 39,
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 113,
+      "fetched": 106,
       "matched": 0
     },
     "bulldogjob_pl": {
