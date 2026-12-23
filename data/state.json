@@ -6556,7 +6556,19 @@
     "moldovaemployer::lctusudor": "2026-12-23T06:31:58.738Z",
     "moldovaemployer::zootehnic1500020000lei": "2026-12-23T06:31:58.738Z",
     "moldovaemployer::muncitoruniversalngrijireanimaleconstrucii1200014000lei": "2026-12-23T06:31:58.738Z",
-    "moldovaemployer::medicveterinarporcine2000025000lei": "2026-12-23T06:31:58.738Z"
+    "moldovaemployer::medicveterinarporcine2000025000lei": "2026-12-23T06:31:58.738Z",
+    "linkgroup::pythonsoftwareengineerdataai": "2026-12-23T07:02:01.162Z",
+    "linkgroup::cloudengineer": "2026-12-23T07:02:01.162Z",
+    "linkgroup::servicenowdevelopercmdb": "2026-12-23T07:02:01.162Z",
+    "linkgroup::servicenowdeveloperitom": "2026-12-23T07:02:01.162Z",
+    "linkgroup::servicenowdeveloperhrsd": "2026-12-23T07:02:01.162Z",
+    "linkgroup::servicenowdeveloperitsm": "2026-12-23T07:02:01.162Z",
+    "codilime::seniorprincipalnetworkautomationengineerdatacenter": "2026-12-23T07:02:01.162Z",
+    "moldovaemployer::systemanalystcreatiodireciafrontsystemdepartamentultehnologiiinformaionale": "2026-12-23T07:02:01.162Z",
+    "moldovaemployer::agilecoachperioaddeterminat": "2026-12-23T07:02:01.162Z",
+    "moldovaemployer::businessanalystperioaddeterminat": "2026-12-23T07:02:01.162Z",
+    "moldovaemployer::specialistcontinuitateaafaceriiperioaddeterminat": "2026-12-23T07:02:01.162Z",
+    "moldovaemployer::baristasectbuiucani": "2026-12-23T07:02:01.162Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13115,16 +13127,28 @@
     "https://www.rabota.md/ru/locuri-de-munca/lacatus-sudor/146779": "2026-12-23T06:31:58.738Z",
     "https://www.rabota.md/ru/locuri-de-munca/zootehnic-15000-20000-lei/132628": "2026-12-23T06:31:58.738Z",
     "https://www.rabota.md/ru/locuri-de-munca/muncitor-universal-ingrijire-animale-constructii-12000-14000-lei/139951": "2026-12-23T06:31:58.738Z",
-    "https://www.rabota.md/ru/locuri-de-munca/medic-veterinar-porcine-20-000-25-000-lei/132632": "2026-12-23T06:31:58.738Z"
+    "https://www.rabota.md/ru/locuri-de-munca/medic-veterinar-porcine-20-000-25-000-lei/132632": "2026-12-23T06:31:58.738Z",
+    "https://nofluffjobs.com/job/python-software-engineer-data-ai-link-group-warszawa": "2026-12-23T07:02:01.162Z",
+    "https://nofluffjobs.com/job/cloud-engineer-link-group-remote-4": "2026-12-23T07:02:01.162Z",
+    "https://nofluffjobs.com/job/servicenow-developer-cmdb-link-group-remote": "2026-12-23T07:02:01.162Z",
+    "https://nofluffjobs.com/job/servicenow-developer-itom-link-group-remote": "2026-12-23T07:02:01.162Z",
+    "https://nofluffjobs.com/job/servicenow-developer-hrsd-link-group-remote": "2026-12-23T07:02:01.162Z",
+    "https://nofluffjobs.com/job/servicenow-developer-itsm-link-group-remote": "2026-12-23T07:02:01.162Z",
+    "https://nofluffjobs.com/job/senior-principal-network-automation-engineer-data-center-codilime-remote": "2026-12-23T07:02:01.162Z",
+    "https://www.rabota.md/ru/locuri-de-munca/system-analyst-creatio-directia-front-system-departamentul-tehnologii-informationale/134634": "2026-12-23T07:02:01.162Z",
+    "https://www.rabota.md/ru/locuri-de-munca/agile-coach-perioada-determinata/147005": "2026-12-23T07:02:01.162Z",
+    "https://www.rabota.md/ru/locuri-de-munca/business-analyst-perioada-determinata/147006": "2026-12-23T07:02:01.162Z",
+    "https://www.rabota.md/ru/locuri-de-munca/specialist-continuitatea-afacerii-perioada-determinata/147213": "2026-12-23T07:02:01.162Z",
+    "https://www.rabota.md/ru/locuri-de-munca/barista-sect-buiucani/118205": "2026-12-23T07:02:01.162Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-23T06:31:58.738Z",
+  "lastRunAt": "2026-12-23T07:02:01.163Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 48,
+      "fetched": 55,
       "matched": 0
     },
     "skillshot": {
@@ -13148,7 +13172,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 118,
+      "fetched": 164,
       "matched": 0
     },
     "cv_ee": {
