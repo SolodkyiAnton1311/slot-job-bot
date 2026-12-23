@@ -6734,7 +6734,19 @@
     "upvanta::appsdeveloper": "2026-12-23T14:31:43.231Z",
     "1dea::qaengineermanualtestingtestautomation": "2026-12-23T14:31:43.231Z",
     "innowise::businessanalystwithsecondlanguagegermanspanishfrenchitalianpolish": "2026-12-23T14:31:43.231Z",
-    "staffamemployer::leadgraphicdesigner": "2026-12-23T14:31:43.231Z"
+    "staffamemployer::leadgraphicdesigner": "2026-12-23T14:31:43.231Z",
+    "traviangames::seniorfrontenddeveloperwmd": "2026-12-23T15:01:53.715Z",
+    "djinnicompany::customersupportagentigamingnightshifts": "2026-12-23T15:01:53.716Z",
+    "darizespzoo::analitykbiznesowyanalityczkabiznesowa": "2026-12-23T15:01:53.716Z",
+    "vertexrecruitments::traineedataengineer": "2026-12-23T15:01:53.716Z",
+    "hitachienergy::projectadministrator": "2026-12-23T15:01:53.716Z",
+    "hitachienergy::seniorcloudopsengineer": "2026-12-23T15:01:53.716Z",
+    "moldovaemployer::hostessoperatorsondajeblicercetaredepiastaiipeco": "2026-12-23T15:01:53.717Z",
+    "moldovaemployer::ngrijitoaredencpericureniefm": "2026-12-23T15:01:53.717Z",
+    "moldovaemployer::хостесоператоропросовкагулмаркетинговыеисследованияазс": "2026-12-23T15:01:53.717Z",
+    "moldovaemployer::хостесоператоропросовбельцымаркетинговыеисследованиянаазс": "2026-12-23T15:01:53.717Z",
+    "moldovaemployer::hostessoperatorsondajecahulcercetaredepiastaiipeco": "2026-12-23T15:01:53.717Z",
+    "moldovaemployer::hostessoperatorsondajechiinucercetaredepiastaiipeco": "2026-12-23T15:01:53.717Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13471,16 +13483,28 @@
     "https://nofluffjobs.com/job/apps-developer-upvanta-remote": "2026-12-23T14:31:43.231Z",
     "https://nofluffjobs.com/job/qa-engineer-manual-testing-test-automation-1dea-remote": "2026-12-23T14:31:43.231Z",
     "https://nofluffjobs.com/job/business-analyst-with-second-language-german-spanish-french-italian-polish-innowise-warszawa": "2026-12-23T14:31:43.231Z",
-    "https://staff.am/en/jobs/web-design/lead-graphic-designer-10": "2026-12-23T14:31:43.231Z"
+    "https://staff.am/en/jobs/web-design/lead-graphic-designer-10": "2026-12-23T14:31:43.231Z",
+    "https://de.linkedin.com/jobs/view/senior-frontend-developer-w-m-d-at-travian-games-4502881793": "2026-12-23T15:01:53.715Z",
+    "https://djinni.co/jobs/863572-customer-support-agent-igaming-night-shifts/": "2026-12-23T15:01:53.716Z",
+    "https://nofluffjobs.com/job/analityk-biznesowy-analityczka-biznesowa-darize-lodz": "2026-12-23T15:01:53.716Z",
+    "https://nofluffjobs.com/job/trainee-data-engineer-vertex-recruitments-remote-1": "2026-12-23T15:01:53.716Z",
+    "https://nofluffjobs.com/job/project-administrator-hitachi-energy-krakow": "2026-12-23T15:01:53.716Z",
+    "https://nofluffjobs.com/job/senior-cloudops-engineer-hitachi-energy-krakow": "2026-12-23T15:01:53.716Z",
+    "https://www.rabota.md/ru/locuri-de-munca/hostess-operator-sondaje-balti-cercetare-de-piata-statii-peco/137326": "2026-12-23T15:01:53.717Z",
+    "https://www.rabota.md/ru/locuri-de-munca/ingrijitoare-de-incaperi-curatenie-f-m/136333": "2026-12-23T15:01:53.717Z",
+    "https://www.rabota.md/ru/locuri-de-munca/hostes-operator-oprosov-kagul-marketingovye-issledovaniya-azs/137318": "2026-12-23T15:01:53.717Z",
+    "https://www.rabota.md/ru/locuri-de-munca/hostes-operator-oprosov-belcy-marketingovye-issledovaniya-na-azs/137325": "2026-12-23T15:01:53.717Z",
+    "https://www.rabota.md/ru/locuri-de-munca/hostess-operator-sondaje-cahul-cercetare-de-piata-statii-peco/137324": "2026-12-23T15:01:53.717Z",
+    "https://www.rabota.md/ru/locuri-de-munca/hostess-operator-sondaje-chisinau-cercetare-de-piata-statii-peco/137317": "2026-12-23T15:01:53.717Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-23T14:31:43.232Z",
+  "lastRunAt": "2026-12-23T15:01:53.718Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 49,
+      "fetched": 50,
       "matched": 0
     },
     "skillshot": {
@@ -13504,7 +13528,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 160,
+      "fetched": 124,
       "matched": 0
     },
     "cv_ee": {
@@ -13532,7 +13556,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 113,
+      "fetched": 107,
       "matched": 0
     },
     "bulldogjob_pl": {
