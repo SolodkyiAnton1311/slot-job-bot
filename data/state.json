@@ -6581,7 +6581,19 @@
     "grantthorntonglobaldeliverycenterpoland::programmanagerproductsaiportfoliopoznahybrid": "2026-12-23T08:31:56.781Z",
     "moldovaemployer::специалиствнутреннегоконтроляspecialistcontrolintern800usdnet": "2026-12-23T08:31:56.782Z",
     "moldovaemployer::бухгалтероперационистбезопытаcontabiloperatorfrexperien800usdnet": "2026-12-23T08:31:56.782Z",
-    "bulldogjobemployer::seniorfullstackdeveloper": "2026-12-23T08:31:56.782Z"
+    "bulldogjobemployer::seniorfullstackdeveloper": "2026-12-23T08:31:56.782Z",
+    "doueuemployer::cadmechanicaldesignengineer": "2026-12-23T09:01:49.585Z",
+    "b2bnetwork::technicalsmetechnicaltestcoordinatorkmx": "2026-12-23T09:01:49.585Z",
+    "b2bnetwork::testcoordinatorrecoverytestcoordinatorkmx": "2026-12-23T09:01:49.585Z",
+    "komputronik::starszyadministratorsystemwinformatycznychkm": "2026-12-23T09:01:49.585Z",
+    "virtusa::salesforceclarityadministrator": "2026-12-23T09:01:49.585Z",
+    "moldovaemployer::сотрудникинапищевомпроизводствепольша": "2026-12-23T09:01:49.586Z",
+    "moldovaemployer::работникивпольшенапищевомпроизводствеowicz": "2026-12-23T09:01:49.586Z",
+    "moldovaemployer::работникивпольшевыкладкатовароввпродуктовоммагазине": "2026-12-23T09:01:49.586Z",
+    "moldovaemployer::работникивпольшегорничныевотельfm": "2026-12-23T09:01:49.586Z",
+    "maltaemployer::headofficebillingexecutive": "2026-12-23T09:01:49.586Z",
+    "maltaemployer::accountantfinancemanager": "2026-12-23T09:01:49.586Z",
+    "lithuaniaemployer::businessintegrationexpert": "2026-12-23T09:01:49.587Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13165,16 +13177,28 @@
     "https://nofluffjobs.com/job/program-manager-products-ai-portfolio-poznan-hybrid-grant-thornton-global-delivery-center-poland-poznan": "2026-12-23T08:31:56.781Z",
     "https://www.rabota.md/ru/locuri-de-munca/specialist-vnutrennego-kontrolya-specialist-control-intern-800-usd-net/100579": "2026-12-23T08:31:56.782Z",
     "https://www.rabota.md/ru/locuri-de-munca/buhgalter-operacionist-bez-opyta-contabil-operator-fara-experienta-800-usd-net/100577": "2026-12-23T08:31:56.782Z",
-    "https://bulldogjob.pl/companies/jobs/285410-senior-full-stack-developer-luxoft-dxc": "2026-12-23T08:31:56.782Z"
+    "https://bulldogjob.pl/companies/jobs/285410-senior-full-stack-developer-luxoft-dxc": "2026-12-23T08:31:56.782Z",
+    "https://dou.eu/jobs/1798014946dca2": "2026-12-23T09:01:49.585Z",
+    "https://nofluffjobs.com/job/technical-sme-technical-test-coordinator-k-m-x-b2bnetwork-warszawa": "2026-12-23T09:01:49.585Z",
+    "https://nofluffjobs.com/job/test-coordinator-recovery-test-coordinator-k-m-x-b2bnetwork-warszawa": "2026-12-23T09:01:49.585Z",
+    "https://nofluffjobs.com/job/starszy-administrator-systemow-informatycznych-k-m-komputronik-poznan": "2026-12-23T09:01:49.585Z",
+    "https://nofluffjobs.com/job/salesforce-clarity-administrator-virtusa-warsaw": "2026-12-23T09:01:49.585Z",
+    "https://www.rabota.md/ru/locuri-de-munca/sotrudniki-na-pischevom-proizvodstve-polsha/147283": "2026-12-23T09:01:49.586Z",
+    "https://www.rabota.md/ru/locuri-de-munca/rabotniki-v-polshe-na-pischevom-proizvodstve-owicz/146835": "2026-12-23T09:01:49.586Z",
+    "https://www.rabota.md/ru/locuri-de-munca/rabotniki-v-polshe-vykladka-tovarov-v-produktovom-magazine/146838": "2026-12-23T09:01:49.586Z",
+    "https://www.rabota.md/ru/locuri-de-munca/rabotniki-v-polshe-gornichnye-v-otel-f-m/146847": "2026-12-23T09:01:49.586Z",
+    "https://jobsinmalta.com/job/accounting/head-office-billing-executive-103642": "2026-12-23T09:01:49.586Z",
+    "https://jobsinmalta.com/job/finance/accountant-finance-manager-103653": "2026-12-23T09:01:49.586Z",
+    "https://www.cvbankas.lt/business-integration-expert-vilniuje/1-14203556": "2026-12-23T09:01:49.587Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-23T08:31:56.782Z",
+  "lastRunAt": "2026-12-23T09:01:49.587Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 30,
+      "fetched": 45,
       "matched": 0
     },
     "skillshot": {
@@ -13198,7 +13222,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 44,
+      "fetched": 150,
       "matched": 0
     },
     "cv_ee": {
@@ -13226,7 +13250,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 94,
+      "fetched": 112,
       "matched": 0
     },
     "bulldogjob_pl": {
@@ -13242,7 +13266,7 @@
       "matched": 0
     },
     "cvbankas_lt": {
-      "fetched": 14,
+      "fetched": 15,
       "matched": 0
     },
     "cvkeskus_ee": {
