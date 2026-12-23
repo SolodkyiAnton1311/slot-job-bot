@@ -6749,7 +6749,9 @@
     "moldovaemployer::hostessoperatorsondajechiinucercetaredepiastaiipeco": "2026-12-23T15:01:53.717Z",
     "playtech::javadeveloper": "2026-12-23T15:31:39.607Z",
     "moldovaemployer::specialistvnzrib2b": "2026-12-23T15:31:39.608Z",
-    "moldovaemployer::работникмучногоцехаseciedepanificaie": "2026-12-23T15:31:39.608Z"
+    "moldovaemployer::работникмучногоцехаseciedepanificaie": "2026-12-23T15:31:39.608Z",
+    "moldovaemployer::vnztorcasierorchiinurcanovca": "2026-12-23T15:49:08.399Z",
+    "moldovaemployer::marketingmanagersalariufixdela1250bonusurifrplafon": "2026-12-23T15:49:08.399Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13501,16 +13503,18 @@
     "https://www.rabota.md/ru/locuri-de-munca/hostess-operator-sondaje-chisinau-cercetare-de-piata-statii-peco/137317": "2026-12-23T15:01:53.717Z",
     "https://ua.linkedin.com/jobs/view/java-developer-at-playtech-4505955428": "2026-12-23T15:31:39.607Z",
     "https://www.rabota.md/ru/locuri-de-munca/specialist-vanzari-b2b/142767": "2026-12-23T15:31:39.608Z",
-    "https://www.rabota.md/ru/locuri-de-munca/rabotnik-muchnogo-ceha-sectie-de-panificatie/130728": "2026-12-23T15:31:39.608Z"
+    "https://www.rabota.md/ru/locuri-de-munca/rabotnik-muchnogo-ceha-sectie-de-panificatie/130728": "2026-12-23T15:31:39.608Z",
+    "https://www.rabota.md/ru/locuri-de-munca/vanzator-casier-or-chisinau-rascanovca/139108": "2026-12-23T15:49:08.399Z",
+    "https://www.rabota.md/ru/locuri-de-munca/marketing-manager-salariu-fix-de-la-1250-bonusuri-fara-plafon/147413": "2026-12-23T15:49:08.399Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-23T15:31:39.609Z",
+  "lastRunAt": "2026-12-23T15:49:08.400Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 53,
+      "fetched": 57,
       "matched": 0
     },
     "skillshot": {
@@ -13534,7 +13538,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 174,
+      "fetched": 220,
       "matched": 0
     },
     "cv_ee": {
@@ -13562,7 +13566,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 114,
+      "fetched": 112,
       "matched": 0
     },
     "bulldogjob_pl": {
