@@ -6759,7 +6759,8 @@
     "moldovaemployer::категорийныйменеджерcategorymanager": "2026-12-23T16:31:48.358Z",
     "maltaemployer::headofroamingwholesaleservices": "2026-12-23T17:01:57.011Z",
     "bykovarecruitmentagency::middletoseniorproductmanagerb2cigaminglatam": "2026-12-23T18:02:06.920Z",
-    "moldovaemployer::vpmarketing": "2026-12-23T18:02:06.921Z"
+    "moldovaemployer::vpmarketing": "2026-12-23T18:02:06.921Z",
+    "evoke::crmcampaignexecutive": "2026-12-23T18:31:45.899Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13521,16 +13522,17 @@
     "https://www.rabota.md/ru/locuri-de-munca/kategoriynyy-menedzher-category-manager/144493": "2026-12-23T16:31:48.358Z",
     "https://jobsinmalta.com/job/engineering/head-of-roaming-wholesale-services-103668": "2026-12-23T17:01:57.011Z",
     "https://jobs.dou.ua/companies/bykova-recruitment-agency/vacancies/383647/": "2026-12-23T18:02:06.920Z",
-    "https://www.rabota.md/ru/locuri-de-munca/vp-marketing/82359": "2026-12-23T18:02:06.921Z"
+    "https://www.rabota.md/ru/locuri-de-munca/vp-marketing/82359": "2026-12-23T18:02:06.921Z",
+    "https://www.linkedin.com/jobs/view/crm-campaign-executive-at-evoke-4504908468": "2026-12-23T18:31:45.899Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-23T18:02:06.921Z",
+  "lastRunAt": "2026-12-23T18:31:45.901Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 40,
+      "fetched": 56,
       "matched": 0
     },
     "skillshot": {
@@ -13554,7 +13556,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 218,
+      "fetched": 202,
       "matched": 0
     },
     "cv_ee": {
