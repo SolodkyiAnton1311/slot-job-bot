@@ -6790,7 +6790,8 @@
     "recruitivaspzoo::architektrozwizait": "2026-12-23T21:01:51.600Z",
     "maltaemployer::foodpacker": "2026-12-23T21:01:51.600Z",
     "maltaemployer::kitchenhelper": "2026-12-23T21:01:51.600Z",
-    "intralot::talentacquisitionmanager": "2026-12-23T21:31:37.167Z"
+    "intralot::talentacquisitionmanager": "2026-12-23T21:31:37.167Z",
+    "maltaemployer::digitalcontentassistantfulltime": "2026-12-23T22:01:59.208Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13583,16 +13584,17 @@
     "https://nofluffjobs.com/job/architekt-rozwiazan-it-recruitiva-wroclaw-1": "2026-12-23T21:01:51.600Z",
     "https://jobsinmalta.com/job/hospitality-leisure/food-packer-103661": "2026-12-23T21:01:51.600Z",
     "https://jobsinmalta.com/job/hospitality-leisure/kitchen-helper-98771": "2026-12-23T21:01:51.600Z",
-    "https://www.linkedin.com/jobs/view/talent-acquisition-manager-at-intralot-4504152679": "2026-12-23T21:31:37.167Z"
+    "https://www.linkedin.com/jobs/view/talent-acquisition-manager-at-intralot-4504152679": "2026-12-23T21:31:37.167Z",
+    "https://jobsinmalta.com/job/writing/digital-content-assistant-full-time-103667": "2026-12-23T22:01:59.208Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-23T21:31:37.169Z",
+  "lastRunAt": "2026-12-23T22:01:59.209Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 56,
+      "fetched": 54,
       "matched": 0
     },
     "skillshot": {
@@ -13664,7 +13666,7 @@
       "matched": 0
     },
     "cvkeskus_ee": {
-      "fetched": 8,
+      "fetched": 5,
       "matched": 0
     }
   }
