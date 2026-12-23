@@ -6593,7 +6593,13 @@
     "moldovaemployer::работникивпольшегорничныевотельfm": "2026-12-23T09:01:49.586Z",
     "maltaemployer::headofficebillingexecutive": "2026-12-23T09:01:49.586Z",
     "maltaemployer::accountantfinancemanager": "2026-12-23T09:01:49.586Z",
-    "lithuaniaemployer::businessintegrationexpert": "2026-12-23T09:01:49.587Z"
+    "lithuaniaemployer::businessintegrationexpert": "2026-12-23T09:01:49.587Z",
+    "spyrosoft::technicalapplicationsupportengineerl2withgerman": "2026-12-23T09:31:51.118Z",
+    "b2bnetwork::solutionarchitectapiintegrationskmx": "2026-12-23T09:31:51.118Z",
+    "eygds::agenticaiarchitect": "2026-12-23T09:31:51.118Z",
+    "bbraun::juniorglobalitservicedeskanalystczechslovakspeaker": "2026-12-23T09:31:51.118Z",
+    "moldovaemployer::administratorreeaitorhei": "2026-12-23T09:31:51.118Z",
+    "moldovaemployer::seniorlegalspecialist": "2026-12-23T09:31:51.118Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13189,16 +13195,22 @@
     "https://www.rabota.md/ru/locuri-de-munca/rabotniki-v-polshe-gornichnye-v-otel-f-m/146847": "2026-12-23T09:01:49.586Z",
     "https://jobsinmalta.com/job/accounting/head-office-billing-executive-103642": "2026-12-23T09:01:49.586Z",
     "https://jobsinmalta.com/job/finance/accountant-finance-manager-103653": "2026-12-23T09:01:49.586Z",
-    "https://www.cvbankas.lt/business-integration-expert-vilniuje/1-14203556": "2026-12-23T09:01:49.587Z"
+    "https://www.cvbankas.lt/business-integration-expert-vilniuje/1-14203556": "2026-12-23T09:01:49.587Z",
+    "https://nofluffjobs.com/job/technical-application-support-engineer-l2-with-german-spyrosoft-wroclaw": "2026-12-23T09:31:51.118Z",
+    "https://nofluffjobs.com/job/solution-architect-api-integrations-k-m-x-b2bnetwork-warszawa": "2026-12-23T09:31:51.118Z",
+    "https://nofluffjobs.com/job/agentic-ai-architect-ey-gds-katowice": "2026-12-23T09:31:51.118Z",
+    "https://nofluffjobs.com/job/junior-global-it-service-desk-analyst-czech-slovak-speaker-b-braun-poznan": "2026-12-23T09:31:51.118Z",
+    "https://www.rabota.md/ru/locuri-de-munca/administrator-retea-it-orhei/130486": "2026-12-23T09:31:51.118Z",
+    "https://www.rabota.md/ru/locuri-de-munca/senior-legal-specialist/142515": "2026-12-23T09:31:51.118Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-23T09:01:49.587Z",
+  "lastRunAt": "2026-12-23T09:31:51.119Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 45,
+      "fetched": 38,
       "matched": 0
     },
     "skillshot": {
@@ -13222,7 +13234,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 150,
+      "fetched": 123,
       "matched": 0
     },
     "cv_ee": {
@@ -13250,7 +13262,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 112,
+      "fetched": 115,
       "matched": 0
     },
     "bulldogjob_pl": {
