@@ -6725,7 +6725,16 @@
     "moldovaemployer::специалистсервисаключейкишинёвзарплатаот15000лееввмесяц": "2026-12-23T14:02:06.266Z",
     "maltaemployer::chiefoperationsofficercooaviation": "2026-12-23T14:02:06.266Z",
     "maltaemployer::compliancetechnologyspecialist": "2026-12-23T14:02:06.266Z",
-    "maltaemployer::itoperationsengineer": "2026-12-23T14:02:06.267Z"
+    "maltaemployer::itoperationsengineer": "2026-12-23T14:02:06.267Z",
+    "gepardmedia::casinomanager": "2026-12-23T14:31:43.230Z",
+    "forwardband::seniorbusinessperformancemanagerigaming": "2026-12-23T14:31:43.230Z",
+    "veritahr::businessanalyst": "2026-12-23T14:31:43.231Z",
+    "upvanta::ekspertkonsultantsaps4hana": "2026-12-23T14:31:43.231Z",
+    "1dea::netdeveloper": "2026-12-23T14:31:43.231Z",
+    "upvanta::appsdeveloper": "2026-12-23T14:31:43.231Z",
+    "1dea::qaengineermanualtestingtestautomation": "2026-12-23T14:31:43.231Z",
+    "innowise::businessanalystwithsecondlanguagegermanspanishfrenchitalianpolish": "2026-12-23T14:31:43.231Z",
+    "staffamemployer::leadgraphicdesigner": "2026-12-23T14:31:43.231Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13453,16 +13462,25 @@
     "https://www.rabota.md/ru/locuri-de-munca/specialist-servisa-klyuchey-kishinev-zarplata-ot-15-000-leev-v-mesyac/147386": "2026-12-23T14:02:06.266Z",
     "https://jobsinmalta.com/job/corporate-services/chief-operations-officer-coo-aviation-103657": "2026-12-23T14:02:06.266Z",
     "https://jobsinmalta.com/job/quality-assurance/compliance-technology-specialist-101959": "2026-12-23T14:02:06.266Z",
-    "https://jobsinmalta.com/job/technical-support/it-operations-engineer-101951": "2026-12-23T14:02:06.267Z"
+    "https://jobsinmalta.com/job/technical-support/it-operations-engineer-101951": "2026-12-23T14:02:06.267Z",
+    "https://cy.linkedin.com/jobs/view/casino-manager-at-gepard-media-4505476101": "2026-12-23T14:31:43.230Z",
+    "https://jobs.dou.ua/companies/forward-band/vacancies/383626/": "2026-12-23T14:31:43.230Z",
+    "https://nofluffjobs.com/job/business-analyst-verita-hr-krakow-12": "2026-12-23T14:31:43.231Z",
+    "https://nofluffjobs.com/job/ekspert-konsultant-sap-s-4hana-upvanta-remote": "2026-12-23T14:31:43.231Z",
+    "https://nofluffjobs.com/job/net-developer-1dea-remote-1": "2026-12-23T14:31:43.231Z",
+    "https://nofluffjobs.com/job/apps-developer-upvanta-remote": "2026-12-23T14:31:43.231Z",
+    "https://nofluffjobs.com/job/qa-engineer-manual-testing-test-automation-1dea-remote": "2026-12-23T14:31:43.231Z",
+    "https://nofluffjobs.com/job/business-analyst-with-second-language-german-spanish-french-italian-polish-innowise-warszawa": "2026-12-23T14:31:43.231Z",
+    "https://staff.am/en/jobs/web-design/lead-graphic-designer-10": "2026-12-23T14:31:43.231Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-23T14:02:06.267Z",
+  "lastRunAt": "2026-12-23T14:31:43.232Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 55,
+      "fetched": 49,
       "matched": 0
     },
     "skillshot": {
@@ -13486,7 +13504,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 56,
+      "fetched": 160,
       "matched": 0
     },
     "cv_ee": {
@@ -13514,7 +13532,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 114,
+      "fetched": 113,
       "matched": 0
     },
     "bulldogjob_pl": {
