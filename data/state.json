@@ -6717,7 +6717,15 @@
     "moldovaemployer::ofer": "2026-12-23T13:31:49.204Z",
     "moldovaemployer::ngrijitorngrijitoareteritoriu": "2026-12-23T13:31:49.204Z",
     "moldovaemployer::muncitorauxiliarcurenieteritoriu": "2026-12-23T13:31:49.204Z",
-    "moldovaemployer::lucrtorlucrtoarentreinereicurenie": "2026-12-23T13:31:49.204Z"
+    "moldovaemployer::lucrtorlucrtoarentreinereicurenie": "2026-12-23T13:31:49.204Z",
+    "hr_ge::507363": "2026-12-23T14:02:06.266Z",
+    "georgiaemployer::game": "2026-12-23T14:02:06.266Z",
+    "moldovaemployer::travelconsultantskylux": "2026-12-23T14:02:06.266Z",
+    "moldovaemployer::specialistserviciicheichiinusalariudela15000deleipelun": "2026-12-23T14:02:06.266Z",
+    "moldovaemployer::специалистсервисаключейкишинёвзарплатаот15000лееввмесяц": "2026-12-23T14:02:06.266Z",
+    "maltaemployer::chiefoperationsofficercooaviation": "2026-12-23T14:02:06.266Z",
+    "maltaemployer::compliancetechnologyspecialist": "2026-12-23T14:02:06.266Z",
+    "maltaemployer::itoperationsengineer": "2026-12-23T14:02:06.267Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13437,16 +13445,24 @@
     "https://www.rabota.md/ru/locuri-de-munca/sofer/95496": "2026-12-23T13:31:49.204Z",
     "https://www.rabota.md/ru/locuri-de-munca/ingrijitor-ingrijitoare-teritoriu/147400": "2026-12-23T13:31:49.204Z",
     "https://www.rabota.md/ru/locuri-de-munca/muncitor-auxiliar-curatenie-teritoriu/147402": "2026-12-23T13:31:49.204Z",
-    "https://www.rabota.md/ru/locuri-de-munca/lucrator-lucratoare-intretinere-si-curatenie/136752": "2026-12-23T13:31:49.204Z"
+    "https://www.rabota.md/ru/locuri-de-munca/lucrator-lucratoare-intretinere-si-curatenie/136752": "2026-12-23T13:31:49.204Z",
+    "https://www.hr.ge/announcement/507363/turkulenovani-tamashis-tsarmdgeni": "2026-12-23T14:02:06.266Z",
+    "https://www.hr.ge/announcement/507831/game-developeri": "2026-12-23T14:02:06.266Z",
+    "https://www.rabota.md/ru/locuri-de-munca/travel-consultant-skylux/144228": "2026-12-23T14:02:06.266Z",
+    "https://www.rabota.md/ru/locuri-de-munca/specialist-servicii-chei-chisinau-salariu-de-la-15-000-de-lei-pe-luna/147387": "2026-12-23T14:02:06.266Z",
+    "https://www.rabota.md/ru/locuri-de-munca/specialist-servisa-klyuchey-kishinev-zarplata-ot-15-000-leev-v-mesyac/147386": "2026-12-23T14:02:06.266Z",
+    "https://jobsinmalta.com/job/corporate-services/chief-operations-officer-coo-aviation-103657": "2026-12-23T14:02:06.266Z",
+    "https://jobsinmalta.com/job/quality-assurance/compliance-technology-specialist-101959": "2026-12-23T14:02:06.266Z",
+    "https://jobsinmalta.com/job/technical-support/it-operations-engineer-101951": "2026-12-23T14:02:06.267Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-23T13:31:49.205Z",
+  "lastRunAt": "2026-12-23T14:02:06.267Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 58,
+      "fetched": 55,
       "matched": 0
     },
     "skillshot": {
@@ -13458,7 +13474,7 @@
       "matched": 0
     },
     "djinni": {
-      "fetched": 152,
+      "fetched": 151,
       "matched": 0
     },
     "dou_ua": {
@@ -13470,7 +13486,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 236,
+      "fetched": 56,
       "matched": 0
     },
     "cv_ee": {
@@ -13494,11 +13510,11 @@
       "matched": 0
     },
     "hr_ge": {
-      "fetched": 38,
+      "fetched": 40,
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 114,
       "matched": 0
     },
     "bulldogjob_pl": {
