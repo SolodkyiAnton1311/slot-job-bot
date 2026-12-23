@@ -6534,7 +6534,10 @@
     "scalo::fullstackdevelopergolangreactnext": "2026-12-22T23:02:23.246Z",
     "goodidteamdoo::seniord365foscmfunctionalconsultant": "2026-12-22T23:02:23.247Z",
     "maltaemployer::customerserviceassociate": "2026-12-22T23:02:23.248Z",
-    "maltaemployer::productionmaintenancetechnician": "2026-12-22T23:02:23.248Z"
+    "maltaemployer::productionmaintenancetechnician": "2026-12-22T23:02:23.248Z",
+    "maltaemployer::customersupportclerk": "2026-12-23T03:02:05.557Z",
+    "maltaemployer::hardrockcafebackofhouse": "2026-12-23T03:02:05.557Z",
+    "maltaemployer::heavyvehicledriver": "2026-12-23T03:02:05.557Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13071,16 +13074,19 @@
     "https://nofluffjobs.com/job/fullstack-developer-golang-react-next-scalo-remote": "2026-12-22T23:02:23.246Z",
     "https://www.helloworld.rs/posao/Senior-D365-FO-SCM-Functional-Consultant/goodID-team-d.o.o/771521": "2026-12-22T23:02:23.247Z",
     "https://jobsinmalta.com/job/customer-service/customer-service-associate-103647": "2026-12-22T23:02:23.248Z",
-    "https://jobsinmalta.com/job/skilled-work/production-maintenance-technician-96781": "2026-12-22T23:02:23.248Z"
+    "https://jobsinmalta.com/job/skilled-work/production-maintenance-technician-96781": "2026-12-22T23:02:23.248Z",
+    "https://jobsinmalta.com/job/customer-service/customer-support-clerk-103649": "2026-12-23T03:02:05.557Z",
+    "https://jobsinmalta.com/job/hospitality-leisure/hard-rock-cafe-back-of-house-103652": "2026-12-23T03:02:05.557Z",
+    "https://jobsinmalta.com/job/supply-chain-warehousing/heavy-vehicle-driver-90810": "2026-12-23T03:02:05.557Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-23T02:31:44.535Z",
+  "lastRunAt": "2026-12-23T03:02:05.558Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 44,
+      "fetched": 48,
       "matched": 0
     },
     "skillshot": {
