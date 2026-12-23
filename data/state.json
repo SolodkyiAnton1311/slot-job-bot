@@ -13077,10 +13077,10 @@
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-23T01:31:42.219Z",
+  "lastRunAt": "2026-12-23T02:01:57.125Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 38,
+      "fetched": 48,
       "matched": 0
     },
     "skillshot": {
@@ -13148,7 +13148,7 @@
       "matched": 0
     },
     "cvbankas_lt": {
-      "fetched": 0,
+      "fetched": 14,
       "matched": 0
     },
     "cvkeskus_ee": {
