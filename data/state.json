@@ -6621,7 +6621,12 @@
     "moldovaemployer::vinzatorconsultantsinsaystauceni": "2026-12-23T10:01:52.134Z",
     "maltaemployer::seniorfinancecompliancemanagerfmcg": "2026-12-23T10:01:52.134Z",
     "maltaemployer::healthsafetyofficer": "2026-12-23T10:01:52.134Z",
-    "lithuaniaemployer::financialplanninganalysismanager": "2026-12-23T10:01:52.134Z"
+    "lithuaniaemployer::financialplanninganalysismanager": "2026-12-23T10:01:52.134Z",
+    "virtusa::softwareengineer": "2026-12-23T10:31:54.414Z",
+    "nexa::appsdeveloperbackendsystems": "2026-12-23T10:31:54.414Z",
+    "siipolska::starszykonsultantsalesforcedatacloudfmx": "2026-12-23T10:31:54.414Z",
+    "appstronauts::remotemidnetdeveloper": "2026-12-23T10:31:54.415Z",
+    "siipolska::servicenowarchitectfmx": "2026-12-23T10:31:54.415Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13245,16 +13250,21 @@
     "https://www.rabota.md/ru/locuri-de-munca/vinzator-consultant-sinsay-stauceni/146710": "2026-12-23T10:01:52.134Z",
     "https://jobsinmalta.com/job/finance/senior-finance-compliance-manager-fmcg-102442": "2026-12-23T10:01:52.134Z",
     "https://jobsinmalta.com/job/health-safety/health-safety-officer-103654": "2026-12-23T10:01:52.134Z",
-    "https://www.cvbankas.lt/financial-planning-analysis-manager-vilniuje/1-14203566": "2026-12-23T10:01:52.134Z"
+    "https://www.cvbankas.lt/financial-planning-analysis-manager-vilniuje/1-14203566": "2026-12-23T10:01:52.134Z",
+    "https://nofluffjobs.com/job/software-engineer-virtusa-krakow": "2026-12-23T10:31:54.414Z",
+    "https://nofluffjobs.com/job/apps-developer-backend-systems-nexa-remote": "2026-12-23T10:31:54.414Z",
+    "https://nofluffjobs.com/job/starszy-konsultant-salesforce-data-cloud-f-m-x-sii-polska-remote": "2026-12-23T10:31:54.414Z",
+    "https://nofluffjobs.com/job/remote-mid-net-developer-appstronauts-2": "2026-12-23T10:31:54.415Z",
+    "https://nofluffjobs.com/job/servicenow-architect-f-m-x-sii-polska-remote": "2026-12-23T10:31:54.415Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-23T10:01:52.134Z",
+  "lastRunAt": "2026-12-23T10:31:54.416Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 50,
+      "fetched": 48,
       "matched": 0
     },
     "skillshot": {
@@ -13278,7 +13288,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 132,
+      "fetched": 159,
       "matched": 0
     },
     "cv_ee": {
@@ -13302,11 +13312,11 @@
       "matched": 0
     },
     "hr_ge": {
-      "fetched": 38,
+      "fetched": 26,
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 112,
+      "fetched": 110,
       "matched": 0
     },
     "bulldogjob_pl": {
@@ -13318,7 +13328,7 @@
       "matched": 0
     },
     "grs_cy_mt": {
-      "fetched": 243,
+      "fetched": 241,
       "matched": 0
     },
     "cvbankas_lt": {
