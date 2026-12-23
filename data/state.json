@@ -6698,7 +6698,13 @@
     "moldovaemployer::pavatorasfaltatormontator8001000leizi": "2026-12-23T12:02:17.034Z",
     "moldovaemployer::operatorgreiderbuldoexcavator": "2026-12-23T12:02:17.034Z",
     "maltaemployer::iterpspecialist": "2026-12-23T12:02:17.034Z",
-    "maltaemployer::tatellifestylegroupfohteam": "2026-12-23T12:02:17.034Z"
+    "maltaemployer::tatellifestylegroupfohteam": "2026-12-23T12:02:17.034Z",
+    "scalo::seniorwindowsengineer": "2026-12-23T12:31:45.277Z",
+    "wakacjeplxtravelplanetpl::datascientist": "2026-12-23T12:31:45.277Z",
+    "algotequeinnovationhub::csvengineer": "2026-12-23T12:31:45.277Z",
+    "x1f::seniortechnicalconsultantsapcmlcmsmfdgermanspeaking": "2026-12-23T12:31:45.277Z",
+    "moldovaemployer::lucrtoruniversalnseciadeproduceremobilmoaleisaltele": "2026-12-23T12:31:45.278Z",
+    "moldovaemployer::videografvideoeditorpentrusocialmedia": "2026-12-23T12:31:45.278Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13399,16 +13405,22 @@
     "https://www.rabota.md/ru/locuri-de-munca/pavator-asfaltator-montator-800-1000-lei-zi/145216": "2026-12-23T12:02:17.034Z",
     "https://www.rabota.md/ru/locuri-de-munca/operator-greider-buldoexcavator/145217": "2026-12-23T12:02:17.034Z",
     "https://jobsinmalta.com/job/technical-infrastructure/it-erp-specialist-101778": "2026-12-23T12:02:17.034Z",
-    "https://jobsinmalta.com/job/hospitality-leisure/tatel-lifestyle-group-foh-team-103662": "2026-12-23T12:02:17.034Z"
+    "https://jobsinmalta.com/job/hospitality-leisure/tatel-lifestyle-group-foh-team-103662": "2026-12-23T12:02:17.034Z",
+    "https://nofluffjobs.com/job/senior-windows-engineer-scalo-krakow": "2026-12-23T12:31:45.277Z",
+    "https://nofluffjobs.com/job/data-scientist-wakacje-pl-x-travelplanet-pl-warszawa": "2026-12-23T12:31:45.277Z",
+    "https://nofluffjobs.com/job/csv-engineer-algoteque-innovation-hub-warsaw": "2026-12-23T12:31:45.277Z",
+    "https://nofluffjobs.com/job/senior-technical-consultant-sap-cml-cms-m-f-d-german-speaking-x1f-budapest": "2026-12-23T12:31:45.277Z",
+    "https://www.rabota.md/ru/locuri-de-munca/lucrator-universal-in-sectia-de-producere-mobila-moale-si-saltele/129949": "2026-12-23T12:31:45.278Z",
+    "https://www.rabota.md/ru/locuri-de-munca/videograf-video-editor-pentru-social-media/141417": "2026-12-23T12:31:45.278Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-23T12:02:17.034Z",
+  "lastRunAt": "2026-12-23T12:31:45.278Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 38,
+      "fetched": 45,
       "matched": 0
     },
     "skillshot": {
@@ -13432,7 +13444,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 145,
+      "fetched": 128,
       "matched": 0
     },
     "cv_ee": {
@@ -13460,7 +13472,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 111,
+      "fetched": 116,
       "matched": 0
     },
     "bulldogjob_pl": {
