@@ -6548,7 +6548,9 @@
     "moldovaemployer::tehniciancalitateautomotive": "2026-12-23T05:01:53.134Z",
     "moldovaemployer::specialistmobilmoaletapier": "2026-12-23T05:01:53.134Z",
     "moldovaemployer::operatorlamainadecusutnindustriaautomotive": "2026-12-23T05:01:53.134Z",
-    "staffamemployer::financialspecialistvbet": "2026-12-23T05:31:37.555Z"
+    "staffamemployer::financialspecialistvbet": "2026-12-23T05:31:37.555Z",
+    "moldovaemployer::мастерпоремонтуиобслуживаниютехникибельцыmecanicdereparatiisiintretinereaechipamentului": "2026-12-23T06:02:15.854Z",
+    "moldovaemployer::proiectantconstruciidinsticlпроектировщикстеклянныхконструкций": "2026-12-23T06:02:15.854Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13099,16 +13101,18 @@
     "https://www.rabota.md/ru/locuri-de-munca/tehnician-calitate-automotive/33659": "2026-12-23T05:01:53.134Z",
     "https://www.rabota.md/ru/locuri-de-munca/specialist-mobila-moale-tapiter/119304": "2026-12-23T05:01:53.134Z",
     "https://www.rabota.md/ru/locuri-de-munca/operator-la-masina-de-cusut-in-industria-automotive/112748": "2026-12-23T05:01:53.134Z",
-    "https://staff.am/en/jobs/finance-management/financial-specialist-vbet": "2026-12-23T05:31:37.555Z"
+    "https://staff.am/en/jobs/finance-management/financial-specialist-vbet": "2026-12-23T05:31:37.555Z",
+    "https://www.rabota.md/ru/locuri-de-munca/master-po-remontu-i-obsluzhivaniyu-tehniki-belcy-mecanic-de-reparatii-si-intretinere-a-echipamentului/51967": "2026-12-23T06:02:15.854Z",
+    "https://www.rabota.md/ru/locuri-de-munca/proiectant-constructii-din-sticla-proektirovschik-steklyannyh-konstrukciy/142748": "2026-12-23T06:02:15.854Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-23T05:31:37.556Z",
+  "lastRunAt": "2026-12-23T06:02:15.855Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 43,
+      "fetched": 45,
       "matched": 0
     },
     "skillshot": {
@@ -13176,7 +13180,7 @@
       "matched": 0
     },
     "cvbankas_lt": {
-      "fetched": 14,
+      "fetched": 0,
       "matched": 0
     },
     "cvkeskus_ee": {
