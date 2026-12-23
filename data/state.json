@@ -6547,7 +6547,8 @@
     "moldovaemployer::operatorutilajedebitareautomatizate": "2026-12-23T05:01:53.134Z",
     "moldovaemployer::tehniciancalitateautomotive": "2026-12-23T05:01:53.134Z",
     "moldovaemployer::specialistmobilmoaletapier": "2026-12-23T05:01:53.134Z",
-    "moldovaemployer::operatorlamainadecusutnindustriaautomotive": "2026-12-23T05:01:53.134Z"
+    "moldovaemployer::operatorlamainadecusutnindustriaautomotive": "2026-12-23T05:01:53.134Z",
+    "staffamemployer::financialspecialistvbet": "2026-12-23T05:31:37.555Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13097,16 +13098,17 @@
     "https://www.rabota.md/ru/locuri-de-munca/operator-utilaje-debitare-automatizate/142065": "2026-12-23T05:01:53.134Z",
     "https://www.rabota.md/ru/locuri-de-munca/tehnician-calitate-automotive/33659": "2026-12-23T05:01:53.134Z",
     "https://www.rabota.md/ru/locuri-de-munca/specialist-mobila-moale-tapiter/119304": "2026-12-23T05:01:53.134Z",
-    "https://www.rabota.md/ru/locuri-de-munca/operator-la-masina-de-cusut-in-industria-automotive/112748": "2026-12-23T05:01:53.134Z"
+    "https://www.rabota.md/ru/locuri-de-munca/operator-la-masina-de-cusut-in-industria-automotive/112748": "2026-12-23T05:01:53.134Z",
+    "https://staff.am/en/jobs/finance-management/financial-specialist-vbet": "2026-12-23T05:31:37.555Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-23T05:01:53.134Z",
+  "lastRunAt": "2026-12-23T05:31:37.556Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 57,
+      "fetched": 43,
       "matched": 0
     },
     "skillshot": {
@@ -13146,7 +13148,7 @@
       "matched": 0
     },
     "staff_am": {
-      "fetched": 70,
+      "fetched": 71,
       "matched": 0
     },
     "helloworld_rs": {
@@ -13158,7 +13160,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 115,
+      "fetched": 111,
       "matched": 0
     },
     "bulldogjob_pl": {
