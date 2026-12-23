@@ -6752,7 +6752,11 @@
     "moldovaemployer::работникмучногоцехаseciedepanificaie": "2026-12-23T15:31:39.608Z",
     "moldovaemployer::vnztorcasierorchiinurcanovca": "2026-12-23T15:49:08.399Z",
     "moldovaemployer::marketingmanagersalariufixdela1250bonusurifrplafon": "2026-12-23T15:49:08.399Z",
-    "djinnicompany::kycmanagerigamingexperiencerequired": "2026-12-23T16:02:07.647Z"
+    "djinnicompany::kycmanagerigamingexperiencerequired": "2026-12-23T16:02:07.647Z",
+    "spyrosoft::roboticssimulationofflineprogrammingengineer": "2026-12-23T16:31:48.357Z",
+    "unitytgroup::administratorsiecimk": "2026-12-23T16:31:48.357Z",
+    "unitytgroup::administratorsystemwlinuxmk": "2026-12-23T16:31:48.357Z",
+    "moldovaemployer::категорийныйменеджерcategorymanager": "2026-12-23T16:31:48.358Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13507,16 +13511,20 @@
     "https://www.rabota.md/ru/locuri-de-munca/rabotnik-muchnogo-ceha-sectie-de-panificatie/130728": "2026-12-23T15:31:39.608Z",
     "https://www.rabota.md/ru/locuri-de-munca/vanzator-casier-or-chisinau-rascanovca/139108": "2026-12-23T15:49:08.399Z",
     "https://www.rabota.md/ru/locuri-de-munca/marketing-manager-salariu-fix-de-la-1250-bonusuri-fara-plafon/147413": "2026-12-23T15:49:08.399Z",
-    "https://djinni.co/jobs/764837-kyc-manager-igaming-experience-required/": "2026-12-23T16:02:07.647Z"
+    "https://djinni.co/jobs/764837-kyc-manager-igaming-experience-required/": "2026-12-23T16:02:07.647Z",
+    "https://nofluffjobs.com/job/robotics-simulation-offline-programming-engineer-spyrosoft-remote": "2026-12-23T16:31:48.357Z",
+    "https://nofluffjobs.com/job/administrator-sieci-m-k-unity-t-group-krakow": "2026-12-23T16:31:48.357Z",
+    "https://nofluffjobs.com/job/administrator-systemow-linux-m-k-unity-t-group-krakow": "2026-12-23T16:31:48.357Z",
+    "https://www.rabota.md/ru/locuri-de-munca/kategoriynyy-menedzher-category-manager/144493": "2026-12-23T16:31:48.358Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-23T16:02:07.649Z",
+  "lastRunAt": "2026-12-23T16:31:48.358Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 53,
+      "fetched": 44,
       "matched": 0
     },
     "skillshot": {
@@ -13540,7 +13548,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 218,
+      "fetched": 206,
       "matched": 0
     },
     "cv_ee": {
@@ -13568,7 +13576,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 111,
       "matched": 0
     },
     "bulldogjob_pl": {
