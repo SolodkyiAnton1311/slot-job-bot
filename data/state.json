@@ -6791,7 +6791,13 @@
     "maltaemployer::foodpacker": "2026-12-23T21:01:51.600Z",
     "maltaemployer::kitchenhelper": "2026-12-23T21:01:51.600Z",
     "intralot::talentacquisitionmanager": "2026-12-23T21:31:37.167Z",
-    "maltaemployer::digitalcontentassistantfulltime": "2026-12-23T22:01:59.208Z"
+    "maltaemployer::digitalcontentassistantfulltime": "2026-12-23T22:01:59.208Z",
+    "astekpolska::incidentmanagerkm": "2026-12-23T23:02:04.802Z",
+    "scalo::systemanalystmobilebanking": "2026-12-23T23:02:04.802Z",
+    "astekpolska::devopsinynierkm": "2026-12-23T23:02:04.802Z",
+    "devire::dataplatformengineerwithapachedruid": "2026-12-23T23:02:04.802Z",
+    "scalo::businessanalystfinancialmarkets": "2026-12-23T23:02:04.802Z",
+    "goodidteamdoo::seniord365fofinancefunctionalconsultant": "2026-12-23T23:02:04.802Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13585,13 +13591,19 @@
     "https://jobsinmalta.com/job/hospitality-leisure/food-packer-103661": "2026-12-23T21:01:51.600Z",
     "https://jobsinmalta.com/job/hospitality-leisure/kitchen-helper-98771": "2026-12-23T21:01:51.600Z",
     "https://www.linkedin.com/jobs/view/talent-acquisition-manager-at-intralot-4504152679": "2026-12-23T21:31:37.167Z",
-    "https://jobsinmalta.com/job/writing/digital-content-assistant-full-time-103667": "2026-12-23T22:01:59.208Z"
+    "https://jobsinmalta.com/job/writing/digital-content-assistant-full-time-103667": "2026-12-23T22:01:59.208Z",
+    "https://nofluffjobs.com/job/incident-manager-k-m-astek-polska-warszawa": "2026-12-23T23:02:04.802Z",
+    "https://nofluffjobs.com/job/system-analyst-mobile-banking-scalo-warszawa": "2026-12-23T23:02:04.802Z",
+    "https://nofluffjobs.com/job/devops-inzynier-k-m-astek-polska-warszawa": "2026-12-23T23:02:04.802Z",
+    "https://nofluffjobs.com/job/data-platform-engineer-with-apache-druid--devire-remote": "2026-12-23T23:02:04.802Z",
+    "https://nofluffjobs.com/job/business-analyst-financial-markets-scalo-warszawa": "2026-12-23T23:02:04.802Z",
+    "https://www.helloworld.rs/posao/Senior-D365FO-Finance-Functional-Consultant/goodID-team-d.o.o/771315": "2026-12-23T23:02:04.802Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-23T22:31:53.588Z",
+  "lastRunAt": "2026-12-23T23:02:04.803Z",
   "lastRunStats": {
     "linkedin": {
       "fetched": 48,
@@ -13618,7 +13630,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 53,
+      "fetched": 48,
       "matched": 0
     },
     "cv_ee": {
