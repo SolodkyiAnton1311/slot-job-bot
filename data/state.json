@@ -13587,7 +13587,7 @@
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-23T21:01:51.601Z",
+  "lastRunAt": "2026-12-23T21:21:05.265Z",
   "lastRunStats": {
     "linkedin": {
       "fetched": 49,
@@ -13642,7 +13642,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 108,
+      "fetched": 111,
       "matched": 0
     },
     "bulldogjob_pl": {
@@ -13658,7 +13658,7 @@
       "matched": 0
     },
     "cvbankas_lt": {
-      "fetched": 16,
+      "fetched": 0,
       "matched": 0
     },
     "cvkeskus_ee": {
