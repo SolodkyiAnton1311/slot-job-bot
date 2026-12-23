@@ -6781,7 +6781,9 @@
     "itconnect::seniordataengineerdatabrickspython": "2026-12-23T19:02:06.473Z",
     "itconnect::junioroperationsspecialistretentiondeletion": "2026-12-23T19:02:06.473Z",
     "maltaemployer::nursefulltimeparttime": "2026-12-23T19:02:06.474Z",
-    "maltaemployer::headofsupplychain": "2026-12-23T19:02:06.474Z"
+    "maltaemployer::headofsupplychain": "2026-12-23T19:02:06.474Z",
+    "moldovaemployer::заправщиккартриджейот12000mdl": "2026-12-23T19:31:48.812Z",
+    "moldovaemployer::specialistnrencrcareacartuelordela12000mdl": "2026-12-23T19:31:48.812Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13565,16 +13567,18 @@
     "https://nofluffjobs.com/job/senior-data-engineer-databricks-python-itconnect-remote": "2026-12-23T19:02:06.473Z",
     "https://nofluffjobs.com/job/junior-operations-specialist-retention-deletion-itconnect-lodz": "2026-12-23T19:02:06.473Z",
     "https://jobsinmalta.com/job/health-fitness/nurse-full-time-part-time-103669": "2026-12-23T19:02:06.474Z",
-    "https://jobsinmalta.com/job/supply-chain-warehousing/head-of-supply-chain-102199": "2026-12-23T19:02:06.474Z"
+    "https://jobsinmalta.com/job/supply-chain-warehousing/head-of-supply-chain-102199": "2026-12-23T19:02:06.474Z",
+    "https://www.rabota.md/ru/locuri-de-munca/zapravschik-kartridzhey-ot-12-000-mdl/143665": "2026-12-23T19:31:48.812Z",
+    "https://www.rabota.md/ru/locuri-de-munca/specialist-in-reincarcarea-cartuselor-de-la-12-000-mdl/143666": "2026-12-23T19:31:48.812Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-23T19:02:06.474Z",
+  "lastRunAt": "2026-12-23T19:31:48.814Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 55,
+      "fetched": 49,
       "matched": 0
     },
     "skillshot": {
@@ -13626,7 +13630,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 100,
+      "fetched": 114,
       "matched": 0
     },
     "bulldogjob_pl": {
