@@ -6569,7 +6569,12 @@
     "moldovaemployer::businessanalystperioaddeterminat": "2026-12-23T07:02:01.162Z",
     "moldovaemployer::specialistcontinuitateaafaceriiperioaddeterminat": "2026-12-23T07:02:01.162Z",
     "moldovaemployer::baristasectbuiucani": "2026-12-23T07:02:01.162Z",
-    "moldovaemployer::b2bsalesmanager": "2026-12-23T07:31:50.343Z"
+    "moldovaemployer::b2bsalesmanager": "2026-12-23T07:31:50.343Z",
+    "profitroom::seniordevopsengineeringdataplatformdatabricks": "2026-12-23T08:02:04.803Z",
+    "itfsspzoo::seniorsapficonsultantanalyst": "2026-12-23T08:02:04.803Z",
+    "sisutecho::legalcounsel": "2026-12-23T08:02:04.803Z",
+    "telesign::productreadinessenablementmanagernetworkapis": "2026-12-23T08:02:04.803Z",
+    "moldovaemployer::managervnzricallcentercitygrupconstruct": "2026-12-23T08:02:04.803Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13141,16 +13146,21 @@
     "https://www.rabota.md/ru/locuri-de-munca/business-analyst-perioada-determinata/147006": "2026-12-23T07:02:01.162Z",
     "https://www.rabota.md/ru/locuri-de-munca/specialist-continuitatea-afacerii-perioada-determinata/147213": "2026-12-23T07:02:01.162Z",
     "https://www.rabota.md/ru/locuri-de-munca/barista-sect-buiucani/118205": "2026-12-23T07:02:01.162Z",
-    "https://www.rabota.md/ru/locuri-de-munca/b2b-sales-manager/147231": "2026-12-23T07:31:50.343Z"
+    "https://www.rabota.md/ru/locuri-de-munca/b2b-sales-manager/147231": "2026-12-23T07:31:50.343Z",
+    "https://nofluffjobs.com/job/senior-devops-engineering-data-platform-databricks-profitroom-remote-1": "2026-12-23T08:02:04.803Z",
+    "https://nofluffjobs.com/job/senior-sap-fi-consultant-analyst-itfs-remote": "2026-12-23T08:02:04.803Z",
+    "https://www.cv.ee/en/vacancy/1694087": "2026-12-23T08:02:04.803Z",
+    "https://www.helloworld.rs/posao/Product-Readiness-Enablement-Manager-Network-APIs/Telesign/772366": "2026-12-23T08:02:04.803Z",
+    "https://www.rabota.md/ru/locuri-de-munca/manager-vanzari-call-center-citygrup-construct/146578": "2026-12-23T08:02:04.803Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-23T07:31:50.344Z",
+  "lastRunAt": "2026-12-23T08:02:04.804Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 59,
+      "fetched": 45,
       "matched": 0
     },
     "skillshot": {
@@ -13174,11 +13184,11 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 197,
+      "fetched": 213,
       "matched": 0
     },
     "cv_ee": {
-      "fetched": 15,
+      "fetched": 16,
       "matched": 0
     },
     "cv_lv": {
@@ -13190,7 +13200,7 @@
       "matched": 0
     },
     "staff_am": {
-      "fetched": 71,
+      "fetched": 70,
       "matched": 0
     },
     "helloworld_rs": {
@@ -13202,7 +13212,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 113,
+      "fetched": 106,
       "matched": 0
     },
     "bulldogjob_pl": {
