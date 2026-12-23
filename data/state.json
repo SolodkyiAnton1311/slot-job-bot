@@ -6550,7 +6550,13 @@
     "moldovaemployer::operatorlamainadecusutnindustriaautomotive": "2026-12-23T05:01:53.134Z",
     "staffamemployer::financialspecialistvbet": "2026-12-23T05:31:37.555Z",
     "moldovaemployer::мастерпоремонтуиобслуживаниютехникибельцыmecanicdereparatiisiintretinereaechipamentului": "2026-12-23T06:02:15.854Z",
-    "moldovaemployer::proiectantconstruciidinsticlпроектировщикстеклянныхконструкций": "2026-12-23T06:02:15.854Z"
+    "moldovaemployer::proiectantconstruciidinsticlпроектировщикстеклянныхконструкций": "2026-12-23T06:02:15.854Z",
+    "moldovaemployer::felcerveterniar": "2026-12-23T06:31:58.738Z",
+    "moldovaemployer::сотрудниквцехопоросадляработысмаленькимипоросятами1000012000лей": "2026-12-23T06:31:58.738Z",
+    "moldovaemployer::lctusudor": "2026-12-23T06:31:58.738Z",
+    "moldovaemployer::zootehnic1500020000lei": "2026-12-23T06:31:58.738Z",
+    "moldovaemployer::muncitoruniversalngrijireanimaleconstrucii1200014000lei": "2026-12-23T06:31:58.738Z",
+    "moldovaemployer::medicveterinarporcine2000025000lei": "2026-12-23T06:31:58.738Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13103,16 +13109,22 @@
     "https://www.rabota.md/ru/locuri-de-munca/operator-la-masina-de-cusut-in-industria-automotive/112748": "2026-12-23T05:01:53.134Z",
     "https://staff.am/en/jobs/finance-management/financial-specialist-vbet": "2026-12-23T05:31:37.555Z",
     "https://www.rabota.md/ru/locuri-de-munca/master-po-remontu-i-obsluzhivaniyu-tehniki-belcy-mecanic-de-reparatii-si-intretinere-a-echipamentului/51967": "2026-12-23T06:02:15.854Z",
-    "https://www.rabota.md/ru/locuri-de-munca/proiectant-constructii-din-sticla-proektirovschik-steklyannyh-konstrukciy/142748": "2026-12-23T06:02:15.854Z"
+    "https://www.rabota.md/ru/locuri-de-munca/proiectant-constructii-din-sticla-proektirovschik-steklyannyh-konstrukciy/142748": "2026-12-23T06:02:15.854Z",
+    "https://www.rabota.md/ru/locuri-de-munca/felcer-veterniar/146809": "2026-12-23T06:31:58.738Z",
+    "https://www.rabota.md/ru/locuri-de-munca/sotrudnik-v-ceh-oporosa-dlya-raboty-s-malenkimi-porosyatami-10000-12000-ley/138419": "2026-12-23T06:31:58.738Z",
+    "https://www.rabota.md/ru/locuri-de-munca/lacatus-sudor/146779": "2026-12-23T06:31:58.738Z",
+    "https://www.rabota.md/ru/locuri-de-munca/zootehnic-15000-20000-lei/132628": "2026-12-23T06:31:58.738Z",
+    "https://www.rabota.md/ru/locuri-de-munca/muncitor-universal-ingrijire-animale-constructii-12000-14000-lei/139951": "2026-12-23T06:31:58.738Z",
+    "https://www.rabota.md/ru/locuri-de-munca/medic-veterinar-porcine-20-000-25-000-lei/132632": "2026-12-23T06:31:58.738Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-23T06:02:15.855Z",
+  "lastRunAt": "2026-12-23T06:31:58.738Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 45,
+      "fetched": 48,
       "matched": 0
     },
     "skillshot": {
@@ -13164,7 +13176,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 111,
+      "fetched": 115,
       "matched": 0
     },
     "bulldogjob_pl": {
@@ -13180,7 +13192,7 @@
       "matched": 0
     },
     "cvbankas_lt": {
-      "fetched": 0,
+      "fetched": 14,
       "matched": 0
     },
     "cvkeskus_ee": {
