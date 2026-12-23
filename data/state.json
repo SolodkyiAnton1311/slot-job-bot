@@ -6568,7 +6568,8 @@
     "moldovaemployer::agilecoachperioaddeterminat": "2026-12-23T07:02:01.162Z",
     "moldovaemployer::businessanalystperioaddeterminat": "2026-12-23T07:02:01.162Z",
     "moldovaemployer::specialistcontinuitateaafaceriiperioaddeterminat": "2026-12-23T07:02:01.162Z",
-    "moldovaemployer::baristasectbuiucani": "2026-12-23T07:02:01.162Z"
+    "moldovaemployer::baristasectbuiucani": "2026-12-23T07:02:01.162Z",
+    "moldovaemployer::b2bsalesmanager": "2026-12-23T07:31:50.343Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13139,16 +13140,17 @@
     "https://www.rabota.md/ru/locuri-de-munca/agile-coach-perioada-determinata/147005": "2026-12-23T07:02:01.162Z",
     "https://www.rabota.md/ru/locuri-de-munca/business-analyst-perioada-determinata/147006": "2026-12-23T07:02:01.162Z",
     "https://www.rabota.md/ru/locuri-de-munca/specialist-continuitatea-afacerii-perioada-determinata/147213": "2026-12-23T07:02:01.162Z",
-    "https://www.rabota.md/ru/locuri-de-munca/barista-sect-buiucani/118205": "2026-12-23T07:02:01.162Z"
+    "https://www.rabota.md/ru/locuri-de-munca/barista-sect-buiucani/118205": "2026-12-23T07:02:01.162Z",
+    "https://www.rabota.md/ru/locuri-de-munca/b2b-sales-manager/147231": "2026-12-23T07:31:50.343Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-23T07:02:01.163Z",
+  "lastRunAt": "2026-12-23T07:31:50.344Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 55,
+      "fetched": 59,
       "matched": 0
     },
     "skillshot": {
@@ -13172,7 +13174,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 164,
+      "fetched": 197,
       "matched": 0
     },
     "cv_ee": {
@@ -13200,7 +13202,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 115,
+      "fetched": 113,
       "matched": 0
     },
     "bulldogjob_pl": {
