@@ -6704,7 +6704,14 @@
     "algotequeinnovationhub::csvengineer": "2026-12-23T12:31:45.277Z",
     "x1f::seniortechnicalconsultantsapcmlcmsmfdgermanspeaking": "2026-12-23T12:31:45.277Z",
     "moldovaemployer::lucrtoruniversalnseciadeproduceremobilmoaleisaltele": "2026-12-23T12:31:45.278Z",
-    "moldovaemployer::videografvideoeditorpentrusocialmedia": "2026-12-23T12:31:45.278Z"
+    "moldovaemployer::videografvideoeditorpentrusocialmedia": "2026-12-23T12:31:45.278Z",
+    "archesolutions::seniordatascientistparttimemf": "2026-12-23T13:02:11.948Z",
+    "mindboxspzoo::qamanualtester": "2026-12-23T13:02:11.949Z",
+    "antal::seniorproductdesignerai": "2026-12-23T13:02:11.949Z",
+    "tescotechnology::seniorsoftwareengineermachinelearningmlops": "2026-12-23T13:02:11.949Z",
+    "connectis::javabackenddeveloper": "2026-12-23T13:02:11.949Z",
+    "moldovaemployer::librarlalibrariussoroca": "2026-12-23T13:02:11.950Z",
+    "maltaemployer::hrmanagerlearningdevelopmentandoperations": "2026-12-23T13:02:11.950Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13411,16 +13418,23 @@
     "https://nofluffjobs.com/job/csv-engineer-algoteque-innovation-hub-warsaw": "2026-12-23T12:31:45.277Z",
     "https://nofluffjobs.com/job/senior-technical-consultant-sap-cml-cms-m-f-d-german-speaking-x1f-budapest": "2026-12-23T12:31:45.277Z",
     "https://www.rabota.md/ru/locuri-de-munca/lucrator-universal-in-sectia-de-producere-mobila-moale-si-saltele/129949": "2026-12-23T12:31:45.278Z",
-    "https://www.rabota.md/ru/locuri-de-munca/videograf-video-editor-pentru-social-media/141417": "2026-12-23T12:31:45.278Z"
+    "https://www.rabota.md/ru/locuri-de-munca/videograf-video-editor-pentru-social-media/141417": "2026-12-23T12:31:45.278Z",
+    "https://nofluffjobs.com/job/senior-data-scientist-part-time-m-f-arche-solutions-remote": "2026-12-23T13:02:11.948Z",
+    "https://nofluffjobs.com/job/qa-manual-tester-mindbox-krakow": "2026-12-23T13:02:11.949Z",
+    "https://nofluffjobs.com/job/senior-product-designer-ai-antal-krakow": "2026-12-23T13:02:11.949Z",
+    "https://nofluffjobs.com/job/senior-software-engineer-machine-learning-mlops-tesco-technology-krakow-8": "2026-12-23T13:02:11.949Z",
+    "https://nofluffjobs.com/job/java-backend-developer-connectis--remote": "2026-12-23T13:02:11.949Z",
+    "https://www.rabota.md/ru/locuri-de-munca/librar-la-librarius-soroca/91792": "2026-12-23T13:02:11.950Z",
+    "https://jobsinmalta.com/job/human-resources/hr-manager-learning-development-and-operations-102385": "2026-12-23T13:02:11.950Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-23T12:31:45.278Z",
+  "lastRunAt": "2026-12-23T13:02:11.950Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 45,
+      "fetched": 28,
       "matched": 0
     },
     "skillshot": {
@@ -13444,7 +13458,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 128,
+      "fetched": 259,
       "matched": 0
     },
     "cv_ee": {
@@ -13472,7 +13486,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 115,
       "matched": 0
     },
     "bulldogjob_pl": {
