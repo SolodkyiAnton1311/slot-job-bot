@@ -6746,7 +6746,10 @@
     "moldovaemployer::хостесоператоропросовкагулмаркетинговыеисследованияазс": "2026-12-23T15:01:53.717Z",
     "moldovaemployer::хостесоператоропросовбельцымаркетинговыеисследованиянаазс": "2026-12-23T15:01:53.717Z",
     "moldovaemployer::hostessoperatorsondajecahulcercetaredepiastaiipeco": "2026-12-23T15:01:53.717Z",
-    "moldovaemployer::hostessoperatorsondajechiinucercetaredepiastaiipeco": "2026-12-23T15:01:53.717Z"
+    "moldovaemployer::hostessoperatorsondajechiinucercetaredepiastaiipeco": "2026-12-23T15:01:53.717Z",
+    "playtech::javadeveloper": "2026-12-23T15:31:39.607Z",
+    "moldovaemployer::specialistvnzrib2b": "2026-12-23T15:31:39.608Z",
+    "moldovaemployer::работникмучногоцехаseciedepanificaie": "2026-12-23T15:31:39.608Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13495,16 +13498,19 @@
     "https://www.rabota.md/ru/locuri-de-munca/hostes-operator-oprosov-kagul-marketingovye-issledovaniya-azs/137318": "2026-12-23T15:01:53.717Z",
     "https://www.rabota.md/ru/locuri-de-munca/hostes-operator-oprosov-belcy-marketingovye-issledovaniya-na-azs/137325": "2026-12-23T15:01:53.717Z",
     "https://www.rabota.md/ru/locuri-de-munca/hostess-operator-sondaje-cahul-cercetare-de-piata-statii-peco/137324": "2026-12-23T15:01:53.717Z",
-    "https://www.rabota.md/ru/locuri-de-munca/hostess-operator-sondaje-chisinau-cercetare-de-piata-statii-peco/137317": "2026-12-23T15:01:53.717Z"
+    "https://www.rabota.md/ru/locuri-de-munca/hostess-operator-sondaje-chisinau-cercetare-de-piata-statii-peco/137317": "2026-12-23T15:01:53.717Z",
+    "https://ua.linkedin.com/jobs/view/java-developer-at-playtech-4505955428": "2026-12-23T15:31:39.607Z",
+    "https://www.rabota.md/ru/locuri-de-munca/specialist-vanzari-b2b/142767": "2026-12-23T15:31:39.608Z",
+    "https://www.rabota.md/ru/locuri-de-munca/rabotnik-muchnogo-ceha-sectie-de-panificatie/130728": "2026-12-23T15:31:39.608Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-23T15:01:53.718Z",
+  "lastRunAt": "2026-12-23T15:31:39.609Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 50,
+      "fetched": 53,
       "matched": 0
     },
     "skillshot": {
@@ -13528,7 +13534,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 124,
+      "fetched": 174,
       "matched": 0
     },
     "cv_ee": {
@@ -13556,7 +13562,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 107,
+      "fetched": 114,
       "matched": 0
     },
     "bulldogjob_pl": {
