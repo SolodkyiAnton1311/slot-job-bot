@@ -6711,7 +6711,13 @@
     "tescotechnology::seniorsoftwareengineermachinelearningmlops": "2026-12-23T13:02:11.949Z",
     "connectis::javabackenddeveloper": "2026-12-23T13:02:11.949Z",
     "moldovaemployer::librarlalibrariussoroca": "2026-12-23T13:02:11.950Z",
-    "maltaemployer::hrmanagerlearningdevelopmentandoperations": "2026-12-23T13:02:11.950Z"
+    "maltaemployer::hrmanagerlearningdevelopmentandoperations": "2026-12-23T13:02:11.950Z",
+    "linkgroup::azuresolutionarchitect": "2026-12-23T13:31:49.204Z",
+    "moldovaemployer::каталогменеджерecommerceинтернетмагазин": "2026-12-23T13:31:49.204Z",
+    "moldovaemployer::ofer": "2026-12-23T13:31:49.204Z",
+    "moldovaemployer::ngrijitorngrijitoareteritoriu": "2026-12-23T13:31:49.204Z",
+    "moldovaemployer::muncitorauxiliarcurenieteritoriu": "2026-12-23T13:31:49.204Z",
+    "moldovaemployer::lucrtorlucrtoarentreinereicurenie": "2026-12-23T13:31:49.204Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13425,16 +13431,22 @@
     "https://nofluffjobs.com/job/senior-software-engineer-machine-learning-mlops-tesco-technology-krakow-8": "2026-12-23T13:02:11.949Z",
     "https://nofluffjobs.com/job/java-backend-developer-connectis--remote": "2026-12-23T13:02:11.949Z",
     "https://www.rabota.md/ru/locuri-de-munca/librar-la-librarius-soroca/91792": "2026-12-23T13:02:11.950Z",
-    "https://jobsinmalta.com/job/human-resources/hr-manager-learning-development-and-operations-102385": "2026-12-23T13:02:11.950Z"
+    "https://jobsinmalta.com/job/human-resources/hr-manager-learning-development-and-operations-102385": "2026-12-23T13:02:11.950Z",
+    "https://nofluffjobs.com/job/azure-solution-architect-link-group-warszawa": "2026-12-23T13:31:49.204Z",
+    "https://www.rabota.md/ru/locuri-de-munca/katalog-menedzher-e-commerce-internet-magazin/50095": "2026-12-23T13:31:49.204Z",
+    "https://www.rabota.md/ru/locuri-de-munca/sofer/95496": "2026-12-23T13:31:49.204Z",
+    "https://www.rabota.md/ru/locuri-de-munca/ingrijitor-ingrijitoare-teritoriu/147400": "2026-12-23T13:31:49.204Z",
+    "https://www.rabota.md/ru/locuri-de-munca/muncitor-auxiliar-curatenie-teritoriu/147402": "2026-12-23T13:31:49.204Z",
+    "https://www.rabota.md/ru/locuri-de-munca/lucrator-lucratoare-intretinere-si-curatenie/136752": "2026-12-23T13:31:49.204Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-23T13:02:11.950Z",
+  "lastRunAt": "2026-12-23T13:31:49.205Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 28,
+      "fetched": 58,
       "matched": 0
     },
     "skillshot": {
@@ -13458,7 +13470,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 259,
+      "fetched": 236,
       "matched": 0
     },
     "cv_ee": {
@@ -13486,7 +13498,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 115,
+      "fetched": 116,
       "matched": 0
     },
     "bulldogjob_pl": {
