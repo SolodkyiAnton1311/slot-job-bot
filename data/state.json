@@ -6871,7 +6871,12 @@
     "siipolska::seniorworkdayhcmconsultant": "2026-12-24T12:01:46.143Z",
     "siipolska::aiengineeringtechnicalleadwithmscopilot": "2026-12-24T12:01:46.143Z",
     "moldovaemployer::сварщикmigmag135германия": "2026-12-24T12:01:46.144Z",
-    "maltaemployer::roomattendanthousekeeping": "2026-12-24T12:01:46.144Z"
+    "maltaemployer::roomattendanthousekeeping": "2026-12-24T12:01:46.144Z",
+    "gameloftukraine::datalakedataengineer": "2026-12-24T12:31:53.431Z",
+    "ingamejobemployer::unrealdeveloper": "2026-12-24T12:31:53.431Z",
+    "avengaagencjapracynrkraz8448::seniorsitereliabilityengineerdevops": "2026-12-24T12:31:53.432Z",
+    "vlogit::specjalistadsraportowaniakonsultantsap": "2026-12-24T12:31:53.432Z",
+    "moldovaemployer::experiencedafterhoursweekendoperationssalaryupto500": "2026-12-24T12:31:53.432Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13745,16 +13750,21 @@
     "https://nofluffjobs.com/job/senior-workday-hcm-consultant-sii-polska-remote": "2026-12-24T12:01:46.143Z",
     "https://nofluffjobs.com/job/ai-engineering-technical-lead-with-ms-copilot-sii-polska-remote": "2026-12-24T12:01:46.143Z",
     "https://www.rabota.md/ru/locuri-de-munca/svarschik-mig-mag-135-germaniya/143304": "2026-12-24T12:01:46.144Z",
-    "https://jobsinmalta.com/job/skilled-work/room-attendant-housekeeping-103671": "2026-12-24T12:01:46.144Z"
+    "https://jobsinmalta.com/job/skilled-work/room-attendant-housekeeping-103671": "2026-12-24T12:01:46.144Z",
+    "https://ua.linkedin.com/jobs/view/datalake-data-engineer-at-gameloft-ukraine-4504211137": "2026-12-24T12:31:53.431Z",
+    "https://ingamejob.com/en/job/unreal-developer-6": "2026-12-24T12:31:53.431Z",
+    "https://nofluffjobs.com/job/senior-site-reliability-engineer-devops-avenga-agencja-pracy-nr-kraz-8448-remote": "2026-12-24T12:31:53.432Z",
+    "https://nofluffjobs.com/job/specjalista-ds-raportowania-konsultant-sap-vlogit-remote": "2026-12-24T12:31:53.432Z",
+    "https://www.rabota.md/ru/locuri-de-munca/experienced-after-hours-weekend-operations-salary-up-to-500/127765": "2026-12-24T12:31:53.432Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-24T12:01:46.144Z",
+  "lastRunAt": "2026-12-24T12:31:53.433Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 51,
+      "fetched": 48,
       "matched": 0
     },
     "skillshot": {
@@ -13778,7 +13788,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 192,
+      "fetched": 139,
       "matched": 0
     },
     "cv_ee": {
@@ -13806,7 +13816,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 111,
+      "fetched": 112,
       "matched": 0
     },
     "bulldogjob_pl": {
