@@ -6948,7 +6948,8 @@
     "moldovaemployer::efsecieprepararecomenzindepozitseciadrystrindustrial61": "2026-12-24T19:31:35.757Z",
     "moldovaemployer::casiernsaladecomeralbaiulia9magazinnou": "2026-12-24T19:31:35.757Z",
     "moldovaemployer::agentcomerzonacentru": "2026-12-24T20:01:42.649Z",
-    "moldovaemployer::controlorlapunctuldecontrolsitrecerefabrica": "2026-12-24T20:01:42.649Z"
+    "moldovaemployer::controlorlapunctuldecontrolsitrecerefabrica": "2026-12-24T20:01:42.649Z",
+    "playtech::qaengineer": "2026-12-24T21:19:28.113Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13899,16 +13900,17 @@
     "https://www.rabota.md/ru/locuri-de-munca/sef-sectie-preparare-comenzi-in-depozit-sectia-dry-str-industriala-61/146664": "2026-12-24T19:31:35.757Z",
     "https://www.rabota.md/ru/locuri-de-munca/casier-in-sala-de-comert-alba-iulia-9-magazin-nou/146240": "2026-12-24T19:31:35.757Z",
     "https://www.rabota.md/ru/locuri-de-munca/agent-comert-zona-centru/64485": "2026-12-24T20:01:42.649Z",
-    "https://www.rabota.md/ru/locuri-de-munca/controlor-la-punctul-de-control-si-trecere-fabrica/4416": "2026-12-24T20:01:42.649Z"
+    "https://www.rabota.md/ru/locuri-de-munca/controlor-la-punctul-de-control-si-trecere-fabrica/4416": "2026-12-24T20:01:42.649Z",
+    "https://ee.linkedin.com/jobs/view/qa-engineer-at-playtech-4501505040": "2026-12-24T21:19:28.113Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 42,
-  "lastRunAt": "2026-12-24T21:01:53.130Z",
+  "lastRunAt": "2026-12-24T21:19:28.116Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 49,
+      "fetched": 56,
       "matched": 0
     },
     "skillshot": {
