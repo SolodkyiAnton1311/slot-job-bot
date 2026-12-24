@@ -6903,7 +6903,9 @@
     "archesolutions::angulartechleadmf": "2026-12-24T14:01:47.202Z",
     "darizespzoo::seniorfullstackengineerpythonreactaiassisteddevelopment": "2026-12-24T14:01:47.202Z",
     "veritahr::clouddataengineerazure": "2026-12-24T14:01:47.202Z",
-    "dcgspzoo::softwaredevelopercazure": "2026-12-24T14:01:47.202Z"
+    "dcgspzoo::softwaredevelopercazure": "2026-12-24T14:01:47.202Z",
+    "ideamotive::analityktestwodwymagadowdroenia": "2026-12-24T14:31:47.414Z",
+    "moldovaemployer::baristavnztormagazinspecializatcentrudela500leinetzi": "2026-12-24T14:31:47.415Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13809,16 +13811,18 @@
     "https://nofluffjobs.com/job/angular-tech-lead-m-f-arche-solutions-remote": "2026-12-24T14:01:47.202Z",
     "https://nofluffjobs.com/job/senior-full-stack-engineer-python-react-ai-assisted-development-darize-remote": "2026-12-24T14:01:47.202Z",
     "https://nofluffjobs.com/job/cloud-data-engineer-azure-verita-hr-remote-2": "2026-12-24T14:01:47.202Z",
-    "https://nofluffjobs.com/job/software-developer-c-azure-dcg-warszawa": "2026-12-24T14:01:47.202Z"
+    "https://nofluffjobs.com/job/software-developer-c-azure-dcg-warszawa": "2026-12-24T14:01:47.202Z",
+    "https://nofluffjobs.com/job/analityk-testow-od-wymagan-do-wdrozenia-ideamotive-remote": "2026-12-24T14:31:47.414Z",
+    "https://www.rabota.md/ru/locuri-de-munca/barista-vanzator-magazin-specializat-centru-de-la-500-lei-net-zi/131031": "2026-12-24T14:31:47.415Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-24T14:01:47.203Z",
+  "lastRunAt": "2026-12-24T14:31:47.415Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 49,
+      "fetched": 47,
       "matched": 0
     },
     "skillshot": {
@@ -13842,7 +13846,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 150,
+      "fetched": 202,
       "matched": 0
     },
     "cv_ee": {
@@ -13870,7 +13874,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 110,
+      "fetched": 131,
       "matched": 0
     },
     "bulldogjob_pl": {
