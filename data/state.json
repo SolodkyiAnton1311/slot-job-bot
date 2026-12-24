@@ -6859,7 +6859,19 @@
     "redglobal::accountmanageritsapoutsourcing": "2026-12-24T11:31:51.981Z",
     "dcgspzoo::leadcloudarchitectcloudinfrastructureengineerleadcloudbuilder": "2026-12-24T11:31:51.981Z",
     "ideamotive::datamodeleranalitykhurtownidanychbankowo": "2026-12-24T11:31:51.981Z",
-    "ideamotive::seniorverificationengineerasic": "2026-12-24T11:31:51.981Z"
+    "ideamotive::seniorverificationengineerasic": "2026-12-24T11:31:51.981Z",
+    "greentubegroup::databasepostgresqldeveloper": "2026-12-24T12:01:46.141Z",
+    "jobimpulse::specjalistakadskadripac": "2026-12-24T12:01:46.143Z",
+    "eworkgroup::leadpythondeveloper": "2026-12-24T12:01:46.143Z",
+    "siipolska::controlmanagerleadtechnologycyberrisk": "2026-12-24T12:01:46.143Z",
+    "algotequeinnovationhub::seniorsolutionarchitectlogisticswarehousing": "2026-12-24T12:01:46.143Z",
+    "siipolska::seniorcontrolmanageraigovernance": "2026-12-24T12:01:46.143Z",
+    "grantthorntonglobaldeliverycenterpoland::assetmanagementanalystpoznahybrid": "2026-12-24T12:01:46.143Z",
+    "siipolska::clouddataengineerfmx": "2026-12-24T12:01:46.143Z",
+    "siipolska::seniorworkdayhcmconsultant": "2026-12-24T12:01:46.143Z",
+    "siipolska::aiengineeringtechnicalleadwithmscopilot": "2026-12-24T12:01:46.143Z",
+    "moldovaemployer::сварщикmigmag135германия": "2026-12-24T12:01:46.144Z",
+    "maltaemployer::roomattendanthousekeeping": "2026-12-24T12:01:46.144Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13721,16 +13733,28 @@
     "https://nofluffjobs.com/job/account-manager-it-sap-outsourcing-red-global-warszawa": "2026-12-24T11:31:51.981Z",
     "https://nofluffjobs.com/job/lead-cloud-architect-cloud-infrastructure-engineer-lead-cloud-builder-dcg-remote": "2026-12-24T11:31:51.981Z",
     "https://nofluffjobs.com/job/data-modeler-analityk-hurtowni-danych-bankowosc-ideamotive-warszawa": "2026-12-24T11:31:51.981Z",
-    "https://nofluffjobs.com/job/senior-verification-engineer-asic-ideamotive-warszawa": "2026-12-24T11:31:51.981Z"
+    "https://nofluffjobs.com/job/senior-verification-engineer-asic-ideamotive-warszawa": "2026-12-24T11:31:51.981Z",
+    "https://rs.linkedin.com/jobs/view/database-postgresql-developer-at-greentube-group-4502681542": "2026-12-24T12:01:46.141Z",
+    "https://nofluffjobs.com/job/specjalista-ka-ds-kadr-i-plac-job-impulse-poznan": "2026-12-24T12:01:46.143Z",
+    "https://nofluffjobs.com/job/lead-python-developer-ework-group-remote": "2026-12-24T12:01:46.143Z",
+    "https://nofluffjobs.com/job/control-manager-lead-technology-cyber-risk-sii-polska-remote": "2026-12-24T12:01:46.143Z",
+    "https://nofluffjobs.com/job/senior-solution-architect-logistics-warehousing-algoteque-innovation-hub-remote": "2026-12-24T12:01:46.143Z",
+    "https://nofluffjobs.com/job/senior-control-manager-ai-governance-sii-polska-remote": "2026-12-24T12:01:46.143Z",
+    "https://nofluffjobs.com/job/asset-management-analyst-poznan-hybrid-grant-thornton-global-delivery-center-poland-poznan": "2026-12-24T12:01:46.143Z",
+    "https://nofluffjobs.com/job/cloud-data-engineer-f-m-x-sii-polska-remote-1": "2026-12-24T12:01:46.143Z",
+    "https://nofluffjobs.com/job/senior-workday-hcm-consultant-sii-polska-remote": "2026-12-24T12:01:46.143Z",
+    "https://nofluffjobs.com/job/ai-engineering-technical-lead-with-ms-copilot-sii-polska-remote": "2026-12-24T12:01:46.143Z",
+    "https://www.rabota.md/ru/locuri-de-munca/svarschik-mig-mag-135-germaniya/143304": "2026-12-24T12:01:46.144Z",
+    "https://jobsinmalta.com/job/skilled-work/room-attendant-housekeeping-103671": "2026-12-24T12:01:46.144Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-24T11:31:51.982Z",
+  "lastRunAt": "2026-12-24T12:01:46.144Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 46,
+      "fetched": 51,
       "matched": 0
     },
     "skillshot": {
@@ -13754,7 +13778,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 117,
+      "fetched": 192,
       "matched": 0
     },
     "cv_ee": {
@@ -13782,7 +13806,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 113,
+      "fetched": 111,
       "matched": 0
     },
     "bulldogjob_pl": {
