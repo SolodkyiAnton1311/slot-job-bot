@@ -6938,7 +6938,8 @@
     "sisugroup::campaignsleadgaming": "2026-12-24T17:31:41.213Z",
     "xm::godeveloper": "2026-12-24T17:31:41.214Z",
     "fanduel::productmanager": "2026-12-24T17:31:41.214Z",
-    "moldovaemployer::casiercentru": "2026-12-24T18:01:48.711Z"
+    "moldovaemployer::casiercentru": "2026-12-24T18:01:48.711Z",
+    "djinnicompany::robloxstudiominecraftandwebdevelopmentspecialistunityoptionalenglishspeaking": "2026-12-24T18:31:37.870Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13879,16 +13880,17 @@
     "https://ee.linkedin.com/jobs/view/campaigns-lead-gaming-at-sisu-group-4495459250": "2026-12-24T17:31:41.213Z",
     "https://ee.linkedin.com/jobs/view/go-developer-at-xm-4503500443": "2026-12-24T17:31:41.214Z",
     "https://www.linkedin.com/jobs/view/product-manager-at-fanduel-4494559922": "2026-12-24T17:31:41.214Z",
-    "https://www.rabota.md/ru/locuri-de-munca/casier-a-centru/63612": "2026-12-24T18:01:48.711Z"
+    "https://www.rabota.md/ru/locuri-de-munca/casier-a-centru/63612": "2026-12-24T18:01:48.711Z",
+    "https://djinni.co/jobs/863668-roblox-studio-minecraft-and-web-development-s/": "2026-12-24T18:31:37.870Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
-  "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-24T18:01:48.712Z",
+  "totalAlertsSent": 42,
+  "lastRunAt": "2026-12-24T18:31:46.983Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 53,
+      "fetched": 58,
       "matched": 0
     },
     "skillshot": {
@@ -13900,8 +13902,8 @@
       "matched": 0
     },
     "djinni": {
-      "fetched": 148,
-      "matched": 0
+      "fetched": 149,
+      "matched": 1
     },
     "dou_ua": {
       "fetched": 36,
@@ -13940,7 +13942,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 115,
+      "fetched": 112,
       "matched": 0
     },
     "bulldogjob_pl": {
