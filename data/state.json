@@ -6921,7 +6921,8 @@
     "moldovaemployer::casieripentrumagazinnousatcorltenirnulrcani": "2026-12-24T15:01:54.895Z",
     "moldovaemployer::managerachiziiivnzrilimbaturc": "2026-12-24T15:31:56.939Z",
     "moldovaemployer::profesorprofesoardelimbaspaniol": "2026-12-24T15:31:56.939Z",
-    "moldovaemployer::profesorprofesoardelimbagerman": "2026-12-24T15:31:56.939Z"
+    "moldovaemployer::profesorprofesoardelimbagerman": "2026-12-24T15:31:56.939Z",
+    "riotgames::seniorsoftwareengineerleagueoflegends": "2026-12-24T15:44:09.906Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13845,16 +13846,17 @@
     "https://www.rabota.md/ru/locuri-de-munca/casieri-pentru-magazin-nou-sat-corlateni-r-nul-riscani/145445": "2026-12-24T15:01:54.895Z",
     "https://www.rabota.md/ru/locuri-de-munca/manager-achizitii-vanzari-limba-turca/72083": "2026-12-24T15:31:56.939Z",
     "https://www.rabota.md/ru/locuri-de-munca/profesor-profesoara-de-limba-spaniola/147399": "2026-12-24T15:31:56.939Z",
-    "https://www.rabota.md/ru/locuri-de-munca/profesor-profesoara-de-limba-germana/147398": "2026-12-24T15:31:56.939Z"
+    "https://www.rabota.md/ru/locuri-de-munca/profesor-profesoara-de-limba-germana/147398": "2026-12-24T15:31:56.939Z",
+    "https://ie.linkedin.com/jobs/view/senior-software-engineer-league-of-legends-at-riot-games-4502021910": "2026-12-24T15:44:09.906Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-24T15:31:56.940Z",
+  "lastRunAt": "2026-12-24T15:44:09.908Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 50,
+      "fetched": 40,
       "matched": 0
     },
     "skillshot": {
@@ -13878,7 +13880,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 170,
+      "fetched": 219,
       "matched": 0
     },
     "cv_ee": {
