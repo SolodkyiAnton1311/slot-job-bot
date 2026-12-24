@@ -6896,7 +6896,14 @@
     "upvanta::analitykdwh": "2026-12-24T13:31:42.893Z",
     "antal::seniorandroiddeveloperkmp": "2026-12-24T13:31:42.893Z",
     "siipolska::seniorprojectmanagerwithswift": "2026-12-24T13:31:42.893Z",
-    "moldovaemployer::agentcomercial": "2026-12-24T13:31:42.894Z"
+    "moldovaemployer::agentcomercial": "2026-12-24T13:31:42.894Z",
+    "ideamotive::testeroprogramowaniasystemyitdlaenergetyki": "2026-12-24T14:01:47.201Z",
+    "siipolska::seniorsaptaxtechnologyconsultant": "2026-12-24T14:01:47.201Z",
+    "makeitrightspzoo::enterprisearchitect": "2026-12-24T14:01:47.201Z",
+    "archesolutions::angulartechleadmf": "2026-12-24T14:01:47.202Z",
+    "darizespzoo::seniorfullstackengineerpythonreactaiassisteddevelopment": "2026-12-24T14:01:47.202Z",
+    "veritahr::clouddataengineerazure": "2026-12-24T14:01:47.202Z",
+    "dcgspzoo::softwaredevelopercazure": "2026-12-24T14:01:47.202Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13795,16 +13802,23 @@
     "https://nofluffjobs.com/job/analityk-dwh-upvanta-remote": "2026-12-24T13:31:42.893Z",
     "https://nofluffjobs.com/job/senior-android-developer-kmp-antal-warszawa-1": "2026-12-24T13:31:42.893Z",
     "https://nofluffjobs.com/job/senior-project-manager-with-swift-sii-polska-poznan": "2026-12-24T13:31:42.893Z",
-    "https://www.rabota.md/ru/locuri-de-munca/agent-comercial/33739": "2026-12-24T13:31:42.894Z"
+    "https://www.rabota.md/ru/locuri-de-munca/agent-comercial/33739": "2026-12-24T13:31:42.894Z",
+    "https://nofluffjobs.com/job/tester-oprogramowania-systemy-it-dla-energetyki-ideamotive-remote": "2026-12-24T14:01:47.201Z",
+    "https://nofluffjobs.com/job/senior-sap-tax-technology-consultant-sii-polska-warszawa": "2026-12-24T14:01:47.201Z",
+    "https://nofluffjobs.com/job/enterprise-architect-makeitright-warszawa": "2026-12-24T14:01:47.201Z",
+    "https://nofluffjobs.com/job/angular-tech-lead-m-f-arche-solutions-remote": "2026-12-24T14:01:47.202Z",
+    "https://nofluffjobs.com/job/senior-full-stack-engineer-python-react-ai-assisted-development-darize-remote": "2026-12-24T14:01:47.202Z",
+    "https://nofluffjobs.com/job/cloud-data-engineer-azure-verita-hr-remote-2": "2026-12-24T14:01:47.202Z",
+    "https://nofluffjobs.com/job/software-developer-c-azure-dcg-warszawa": "2026-12-24T14:01:47.202Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-24T13:31:42.894Z",
+  "lastRunAt": "2026-12-24T14:01:47.203Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 58,
+      "fetched": 49,
       "matched": 0
     },
     "skillshot": {
@@ -13828,7 +13842,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 154,
+      "fetched": 150,
       "matched": 0
     },
     "cv_ee": {
@@ -13856,7 +13870,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 110,
       "matched": 0
     },
     "bulldogjob_pl": {
