@@ -6852,7 +6852,14 @@
     "eworkgroup::seniornetdeveloper": "2026-12-24T10:31:46.185Z",
     "moldovaemployer::operatoroperatoarecallcentru": "2026-12-24T10:31:46.186Z",
     "doueuemployer::rngtechnicalsupportengineerl2": "2026-12-24T11:02:00.480Z",
-    "moldovaemployer::specialistlatopestate": "2026-12-24T11:02:00.481Z"
+    "moldovaemployer::specialistlatopestate": "2026-12-24T11:02:00.481Z",
+    "ideamotive::analitykdwhdlaetldeveloperwidatamodelerw": "2026-12-24T11:31:51.980Z",
+    "mindboxspzoo::seniordataqualitymanagementanalyst": "2026-12-24T11:31:51.981Z",
+    "mindpalspzoo::frontenddeveloperreact": "2026-12-24T11:31:51.981Z",
+    "redglobal::accountmanageritsapoutsourcing": "2026-12-24T11:31:51.981Z",
+    "dcgspzoo::leadcloudarchitectcloudinfrastructureengineerleadcloudbuilder": "2026-12-24T11:31:51.981Z",
+    "ideamotive::datamodeleranalitykhurtownidanychbankowo": "2026-12-24T11:31:51.981Z",
+    "ideamotive::seniorverificationengineerasic": "2026-12-24T11:31:51.981Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13707,16 +13714,23 @@
     "https://nofluffjobs.com/job/senior-net-developer-ework-group-wroclaw-3": "2026-12-24T10:31:46.185Z",
     "https://www.rabota.md/ru/locuri-de-munca/operator-operatoare-call-centru/145423": "2026-12-24T10:31:46.186Z",
     "https://dou.eu/jobs/17981097642f3b": "2026-12-24T11:02:00.480Z",
-    "https://www.rabota.md/ru/locuri-de-munca/specialist-la-top-estate/121364": "2026-12-24T11:02:00.481Z"
+    "https://www.rabota.md/ru/locuri-de-munca/specialist-la-top-estate/121364": "2026-12-24T11:02:00.481Z",
+    "https://nofluffjobs.com/job/analityk-dwh-dla-etl-developerow-i-data-modelerow-ideamotive-warszawa": "2026-12-24T11:31:51.980Z",
+    "https://nofluffjobs.com/job/senior-data-quality-management-analyst-mindbox-krakow": "2026-12-24T11:31:51.981Z",
+    "https://nofluffjobs.com/job/frontend-developer-react-mindpal-gliwice-2": "2026-12-24T11:31:51.981Z",
+    "https://nofluffjobs.com/job/account-manager-it-sap-outsourcing-red-global-warszawa": "2026-12-24T11:31:51.981Z",
+    "https://nofluffjobs.com/job/lead-cloud-architect-cloud-infrastructure-engineer-lead-cloud-builder-dcg-remote": "2026-12-24T11:31:51.981Z",
+    "https://nofluffjobs.com/job/data-modeler-analityk-hurtowni-danych-bankowosc-ideamotive-warszawa": "2026-12-24T11:31:51.981Z",
+    "https://nofluffjobs.com/job/senior-verification-engineer-asic-ideamotive-warszawa": "2026-12-24T11:31:51.981Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-24T11:02:00.481Z",
+  "lastRunAt": "2026-12-24T11:31:51.982Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 60,
+      "fetched": 46,
       "matched": 0
     },
     "skillshot": {
@@ -13728,7 +13742,7 @@
       "matched": 0
     },
     "djinni": {
-      "fetched": 150,
+      "fetched": 148,
       "matched": 0
     },
     "dou_ua": {
@@ -13740,7 +13754,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 128,
+      "fetched": 117,
       "matched": 0
     },
     "cv_ee": {
@@ -13768,7 +13782,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 107,
+      "fetched": 113,
       "matched": 0
     },
     "bulldogjob_pl": {
