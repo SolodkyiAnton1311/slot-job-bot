@@ -6937,7 +6937,8 @@
     "moldovaemployer::oferexpeditorcategbc": "2026-12-24T16:31:46.894Z",
     "sisugroup::campaignsleadgaming": "2026-12-24T17:31:41.213Z",
     "xm::godeveloper": "2026-12-24T17:31:41.214Z",
-    "fanduel::productmanager": "2026-12-24T17:31:41.214Z"
+    "fanduel::productmanager": "2026-12-24T17:31:41.214Z",
+    "moldovaemployer::casiercentru": "2026-12-24T18:01:48.711Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13877,16 +13878,17 @@
     "https://www.rabota.md/ru/locuri-de-munca/sofer-expeditor-categ-b-c/42946": "2026-12-24T16:31:46.894Z",
     "https://ee.linkedin.com/jobs/view/campaigns-lead-gaming-at-sisu-group-4495459250": "2026-12-24T17:31:41.213Z",
     "https://ee.linkedin.com/jobs/view/go-developer-at-xm-4503500443": "2026-12-24T17:31:41.214Z",
-    "https://www.linkedin.com/jobs/view/product-manager-at-fanduel-4494559922": "2026-12-24T17:31:41.214Z"
+    "https://www.linkedin.com/jobs/view/product-manager-at-fanduel-4494559922": "2026-12-24T17:31:41.214Z",
+    "https://www.rabota.md/ru/locuri-de-munca/casier-a-centru/63612": "2026-12-24T18:01:48.711Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-24T17:31:41.216Z",
+  "lastRunAt": "2026-12-24T18:01:48.712Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 47,
+      "fetched": 53,
       "matched": 0
     },
     "skillshot": {
@@ -13938,7 +13940,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 115,
       "matched": 0
     },
     "bulldogjob_pl": {
