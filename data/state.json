@@ -6943,7 +6943,10 @@
     "itconnect::senioritprojectmanagerforaiplatform": "2026-12-24T19:02:11.411Z",
     "itconnect::senioritprojectmanager": "2026-12-24T19:02:11.411Z",
     "itconnect::testcoordinator": "2026-12-24T19:02:11.411Z",
-    "moldovaemployer::механикэлектрик": "2026-12-24T19:02:11.412Z"
+    "moldovaemployer::механикэлектрик": "2026-12-24T19:02:11.412Z",
+    "moldovaemployer::manipulantdemrfurisectciocanaircani": "2026-12-24T19:31:35.757Z",
+    "moldovaemployer::efsecieprepararecomenzindepozitseciadrystrindustrial61": "2026-12-24T19:31:35.757Z",
+    "moldovaemployer::casiernsaladecomeralbaiulia9magazinnou": "2026-12-24T19:31:35.757Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13889,16 +13892,19 @@
     "https://nofluffjobs.com/job/senior-it-project-manager-for-ai-platform-itconnect-gdansk": "2026-12-24T19:02:11.411Z",
     "https://nofluffjobs.com/job/senior-it-project-manager-itconnect-gdansk": "2026-12-24T19:02:11.411Z",
     "https://nofluffjobs.com/job/test-coordinator-itconnect-gdansk": "2026-12-24T19:02:11.411Z",
-    "https://www.rabota.md/ru/locuri-de-munca/mehanik-elektrik/147417": "2026-12-24T19:02:11.412Z"
+    "https://www.rabota.md/ru/locuri-de-munca/mehanik-elektrik/147417": "2026-12-24T19:02:11.412Z",
+    "https://www.rabota.md/ru/locuri-de-munca/manipulant-de-marfuri-sect-ciocana-si-riscani/146660": "2026-12-24T19:31:35.757Z",
+    "https://www.rabota.md/ru/locuri-de-munca/sef-sectie-preparare-comenzi-in-depozit-sectia-dry-str-industriala-61/146664": "2026-12-24T19:31:35.757Z",
+    "https://www.rabota.md/ru/locuri-de-munca/casier-in-sala-de-comert-alba-iulia-9-magazin-nou/146240": "2026-12-24T19:31:35.757Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 42,
-  "lastRunAt": "2026-12-24T19:02:11.412Z",
+  "lastRunAt": "2026-12-24T19:31:35.758Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 47,
+      "fetched": 55,
       "matched": 0
     },
     "skillshot": {
@@ -13950,7 +13956,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 97,
+      "fetched": 114,
       "matched": 0
     },
     "bulldogjob_pl": {
