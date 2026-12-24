@@ -6805,7 +6805,10 @@
     "maltaemployer::tatellifestylegroupfrontofhouseteam": "2026-12-24T00:02:11.203Z",
     "gameloftukraine::gamedesignersenior": "2026-12-24T00:31:40.413Z",
     "maltaemployer::humanresourcesclerk": "2026-12-24T01:01:49.076Z",
-    "maltaemployer::headofficenetsuitespecialist": "2026-12-24T02:01:51.319Z"
+    "maltaemployer::headofficenetsuitespecialist": "2026-12-24T02:01:51.319Z",
+    "moldovaemployer::ajutorefproduceremobiltapiat": "2026-12-24T05:02:00.384Z",
+    "moldovaemployer::cadrutehnicpsichiinudecebalfm": "2026-12-24T05:02:00.384Z",
+    "maltaemployer::salesassociate": "2026-12-24T05:02:00.384Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13613,16 +13616,19 @@
     "https://jobsinmalta.com/job/hospitality-leisure/tatel-lifestyle-group-front-of-house-team-103662": "2026-12-24T00:02:11.203Z",
     "https://ua.linkedin.com/jobs/view/game-designer-senior-at-gameloft-ukraine-4505962679": "2026-12-24T00:31:40.413Z",
     "https://jobsinmalta.com/job/administrative/human-resources-clerk-103658": "2026-12-24T01:01:49.076Z",
-    "https://jobsinmalta.com/job/technical-project-management/head-office-netsuite-specialist-102811": "2026-12-24T02:01:51.319Z"
+    "https://jobsinmalta.com/job/technical-project-management/head-office-netsuite-specialist-102811": "2026-12-24T02:01:51.319Z",
+    "https://www.rabota.md/ru/locuri-de-munca/ajutor-sef-producere-mobila-tapitata/130935": "2026-12-24T05:02:00.384Z",
+    "https://www.rabota.md/ru/locuri-de-munca/cadru-tehnic-psi-chisinau-decebal-f-m/142174": "2026-12-24T05:02:00.384Z",
+    "https://jobsinmalta.com/job/sales-business-development/sales-associate-83882": "2026-12-24T05:02:00.384Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-24T04:31:52.622Z",
+  "lastRunAt": "2026-12-24T05:02:00.384Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 45,
+      "fetched": 41,
       "matched": 0
     },
     "skillshot": {
@@ -13674,7 +13680,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 114,
+      "fetched": 115,
       "matched": 0
     },
     "bulldogjob_pl": {
