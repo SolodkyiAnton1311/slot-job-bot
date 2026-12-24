@@ -6918,7 +6918,10 @@
     "moldovaemployer::casiernmagazinnouosmunceti162a": "2026-12-24T15:01:54.895Z",
     "moldovaemployer::managermagazinnouorsngerei": "2026-12-24T15:01:54.895Z",
     "moldovaemployer::casieripentrumagazinnouorsngerei": "2026-12-24T15:01:54.895Z",
-    "moldovaemployer::casieripentrumagazinnousatcorltenirnulrcani": "2026-12-24T15:01:54.895Z"
+    "moldovaemployer::casieripentrumagazinnousatcorltenirnulrcani": "2026-12-24T15:01:54.895Z",
+    "moldovaemployer::managerachiziiivnzrilimbaturc": "2026-12-24T15:31:56.939Z",
+    "moldovaemployer::profesorprofesoardelimbaspaniol": "2026-12-24T15:31:56.939Z",
+    "moldovaemployer::profesorprofesoardelimbagerman": "2026-12-24T15:31:56.939Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13839,16 +13842,19 @@
     "https://www.rabota.md/ru/locuri-de-munca/casiera-in-magazin-nou-sos-muncesti-162-a/146213": "2026-12-24T15:01:54.895Z",
     "https://www.rabota.md/ru/locuri-de-munca/manager-magazin-nou-or-singerei/145230": "2026-12-24T15:01:54.895Z",
     "https://www.rabota.md/ru/locuri-de-munca/casieri-pentru-magazin-nou-or-singerei/145181": "2026-12-24T15:01:54.895Z",
-    "https://www.rabota.md/ru/locuri-de-munca/casieri-pentru-magazin-nou-sat-corlateni-r-nul-riscani/145445": "2026-12-24T15:01:54.895Z"
+    "https://www.rabota.md/ru/locuri-de-munca/casieri-pentru-magazin-nou-sat-corlateni-r-nul-riscani/145445": "2026-12-24T15:01:54.895Z",
+    "https://www.rabota.md/ru/locuri-de-munca/manager-achizitii-vanzari-limba-turca/72083": "2026-12-24T15:31:56.939Z",
+    "https://www.rabota.md/ru/locuri-de-munca/profesor-profesoara-de-limba-spaniola/147399": "2026-12-24T15:31:56.939Z",
+    "https://www.rabota.md/ru/locuri-de-munca/profesor-profesoara-de-limba-germana/147398": "2026-12-24T15:31:56.939Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-24T15:01:54.895Z",
+  "lastRunAt": "2026-12-24T15:31:56.940Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 46,
+      "fetched": 50,
       "matched": 0
     },
     "skillshot": {
@@ -13872,7 +13878,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 119,
+      "fetched": 170,
       "matched": 0
     },
     "cv_ee": {
@@ -13900,7 +13906,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 101,
+      "fetched": 114,
       "matched": 0
     },
     "bulldogjob_pl": {
