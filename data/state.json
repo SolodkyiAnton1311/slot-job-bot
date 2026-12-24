@@ -6881,7 +6881,22 @@
     "datariselabspzoo::seniorpowerbideveloper": "2026-12-24T13:02:14.679Z",
     "appstronauts::seniorjavadevelopertechmentor": "2026-12-24T13:02:14.679Z",
     "upvanta::seniorclouddataplatformarchitect": "2026-12-24T13:02:14.679Z",
-    "scalo::productmanagermobileapplications": "2026-12-24T13:02:14.679Z"
+    "scalo::productmanagermobileapplications": "2026-12-24T13:02:14.679Z",
+    "scopely::seniorgamesoftwareengineermonopolygo": "2026-12-24T13:31:42.891Z",
+    "triband::seniorgameprogrammermultiplayer": "2026-12-24T13:31:42.892Z",
+    "djinnicompany::mediabuyingigaminglatam": "2026-12-24T13:31:42.892Z",
+    "antal::keyaccountmanagerkm": "2026-12-24T13:31:42.893Z",
+    "archesolutions::seniorawsplatformengineermf": "2026-12-24T13:31:42.893Z",
+    "antal::sapficoconsultantenglishdutch": "2026-12-24T13:31:42.893Z",
+    "upvanta::dwhdeveloper": "2026-12-24T13:31:42.893Z",
+    "replypolska::juniorsolutionsconsultant": "2026-12-24T13:31:42.893Z",
+    "upvanta::productionsupportleadazurecloudoperationssre": "2026-12-24T13:31:42.893Z",
+    "connectis::phpdeveloper": "2026-12-24T13:31:42.893Z",
+    "soprasteriapoland::enterprisearchitectcloudsovereignty": "2026-12-24T13:31:42.893Z",
+    "upvanta::analitykdwh": "2026-12-24T13:31:42.893Z",
+    "antal::seniorandroiddeveloperkmp": "2026-12-24T13:31:42.893Z",
+    "siipolska::seniorprojectmanagerwithswift": "2026-12-24T13:31:42.893Z",
+    "moldovaemployer::agentcomercial": "2026-12-24T13:31:42.894Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13765,16 +13780,31 @@
     "https://nofluffjobs.com/job/senior-power-bi-developer-datariselab-remote": "2026-12-24T13:02:14.679Z",
     "https://nofluffjobs.com/job/senior-java-developer-tech-mentor-appstronauts-remote": "2026-12-24T13:02:14.679Z",
     "https://nofluffjobs.com/job/senior-cloud-data-platform-architect-upvanta-remote": "2026-12-24T13:02:14.679Z",
-    "https://nofluffjobs.com/job/product-manager-mobile-applications-scalo-remote": "2026-12-24T13:02:14.679Z"
+    "https://nofluffjobs.com/job/product-manager-mobile-applications-scalo-remote": "2026-12-24T13:02:14.679Z",
+    "https://es.linkedin.com/jobs/view/senior-game-software-engineer-%E2%80%94-monopoly-go%21-at-scopely-4481274424": "2026-12-24T13:31:42.891Z",
+    "https://dk.linkedin.com/jobs/view/senior-game-programmer-multiplayer-at-triband-4471744093": "2026-12-24T13:31:42.892Z",
+    "https://djinni.co/jobs/863649-media-buying-igaming-latam/": "2026-12-24T13:31:42.892Z",
+    "https://nofluffjobs.com/job/key-account-manager-k-m-antal-nadarzyn": "2026-12-24T13:31:42.893Z",
+    "https://nofluffjobs.com/job/senior-aws-platform-engineer-m-f-arche-solutions-remote": "2026-12-24T13:31:42.893Z",
+    "https://nofluffjobs.com/job/sap-fi-co-consultant-english-dutch-antal-remote": "2026-12-24T13:31:42.893Z",
+    "https://nofluffjobs.com/job/dwh-developer-upvanta-remote": "2026-12-24T13:31:42.893Z",
+    "https://nofluffjobs.com/job/junior-solutions-consultant-reply-polska-katowice": "2026-12-24T13:31:42.893Z",
+    "https://nofluffjobs.com/job/production-support-lead-azure-cloud-operations-sre-upvanta-remote": "2026-12-24T13:31:42.893Z",
+    "https://nofluffjobs.com/job/php-developer-connectis--gdansk-1": "2026-12-24T13:31:42.893Z",
+    "https://nofluffjobs.com/job/enterprise-architect-cloud-sovereignty-sopra-steria-poland-katowice": "2026-12-24T13:31:42.893Z",
+    "https://nofluffjobs.com/job/analityk-dwh-upvanta-remote": "2026-12-24T13:31:42.893Z",
+    "https://nofluffjobs.com/job/senior-android-developer-kmp-antal-warszawa-1": "2026-12-24T13:31:42.893Z",
+    "https://nofluffjobs.com/job/senior-project-manager-with-swift-sii-polska-poznan": "2026-12-24T13:31:42.893Z",
+    "https://www.rabota.md/ru/locuri-de-munca/agent-comercial/33739": "2026-12-24T13:31:42.894Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-24T13:02:14.680Z",
+  "lastRunAt": "2026-12-24T13:31:42.894Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 51,
+      "fetched": 58,
       "matched": 0
     },
     "skillshot": {
@@ -13798,7 +13828,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 248,
+      "fetched": 154,
       "matched": 0
     },
     "cv_ee": {
@@ -13826,7 +13856,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 114,
+      "fetched": 116,
       "matched": 0
     },
     "bulldogjob_pl": {
