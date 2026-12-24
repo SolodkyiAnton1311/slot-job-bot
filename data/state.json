@@ -6798,7 +6798,11 @@
     "devire::dataplatformengineerwithapachedruid": "2026-12-23T23:02:04.802Z",
     "scalo::businessanalystfinancialmarkets": "2026-12-23T23:02:04.802Z",
     "goodidteamdoo::seniord365fofinancefunctionalconsultant": "2026-12-23T23:02:04.802Z",
-    "devire::itsupportspecialistl2": "2026-12-23T23:31:54.017Z"
+    "devire::itsupportspecialistl2": "2026-12-23T23:31:54.017Z",
+    "veritahr::seniorbackendengineerpythoncloud": "2026-12-24T00:02:11.202Z",
+    "veritahr::seniorbackendengineergonodejs": "2026-12-24T00:02:11.202Z",
+    "veritahr::seniorpythonengineer": "2026-12-24T00:02:11.202Z",
+    "maltaemployer::tatellifestylegroupfrontofhouseteam": "2026-12-24T00:02:11.203Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13599,16 +13603,20 @@
     "https://nofluffjobs.com/job/data-platform-engineer-with-apache-druid--devire-remote": "2026-12-23T23:02:04.802Z",
     "https://nofluffjobs.com/job/business-analyst-financial-markets-scalo-warszawa": "2026-12-23T23:02:04.802Z",
     "https://www.helloworld.rs/posao/Senior-D365FO-Finance-Functional-Consultant/goodID-team-d.o.o/771315": "2026-12-23T23:02:04.802Z",
-    "https://nofluffjobs.com/job/it-support-specialist-l2-devire-duchnice-1": "2026-12-23T23:31:54.017Z"
+    "https://nofluffjobs.com/job/it-support-specialist-l2-devire-duchnice-1": "2026-12-23T23:31:54.017Z",
+    "https://nofluffjobs.com/job/senior-backend-engineer-python-cloud-verita-hr-krakow": "2026-12-24T00:02:11.202Z",
+    "https://nofluffjobs.com/job/senior-backend-engineer-go-node-js-verita-hr-krakow": "2026-12-24T00:02:11.202Z",
+    "https://nofluffjobs.com/job/senior-python-engineer-verita-hr-krakow": "2026-12-24T00:02:11.202Z",
+    "https://jobsinmalta.com/job/hospitality-leisure/tatel-lifestyle-group-front-of-house-team-103662": "2026-12-24T00:02:11.203Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-23T23:31:54.018Z",
+  "lastRunAt": "2026-12-24T00:02:11.203Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 60,
+      "fetched": 56,
       "matched": 0
     },
     "skillshot": {
@@ -13632,15 +13640,15 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 100,
+      "fetched": 68,
       "matched": 0
     },
     "cv_ee": {
-      "fetched": 16,
+      "fetched": 14,
       "matched": 0
     },
     "cv_lv": {
-      "fetched": 20,
+      "fetched": 19,
       "matched": 0
     },
     "cv_lt": {
