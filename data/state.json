@@ -6830,7 +6830,9 @@
     "itconnect::senioradvisoreucyberresilienceact": "2026-12-24T09:01:58.785Z",
     "itconnect::dataarchitectazuredatabricks": "2026-12-24T09:01:58.785Z",
     "itconnect::networksecuritygovernancespecialist": "2026-12-24T09:01:58.785Z",
-    "pwoseedoo::itsupportspecialist": "2026-12-24T09:01:58.785Z"
+    "pwoseedoo::itsupportspecialist": "2026-12-24T09:01:58.785Z",
+    "edgeonesolutionsspzoo::senioranalitykitsystemowybranabankowaobszarkredytowy": "2026-12-24T09:31:47.538Z",
+    "edgeonesolutionsspzoo::senioranalitykbiznesowosystemowybranabankowaobszarleasingowy": "2026-12-24T09:31:47.538Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13663,16 +13665,18 @@
     "https://nofluffjobs.com/job/senior-advisor-eu-cyber-resilience-act-itconnect-gdansk": "2026-12-24T09:01:58.785Z",
     "https://nofluffjobs.com/job/data-architect-azure-databricks-itconnect-wroclaw": "2026-12-24T09:01:58.785Z",
     "https://nofluffjobs.com/job/network-security-governance-specialist-itconnect-warszawa": "2026-12-24T09:01:58.785Z",
-    "https://www.helloworld.rs/posao/IT-Support-Specialist/PWO-SEE-d.o.o/772537": "2026-12-24T09:01:58.785Z"
+    "https://www.helloworld.rs/posao/IT-Support-Specialist/PWO-SEE-d.o.o/772537": "2026-12-24T09:01:58.785Z",
+    "https://nofluffjobs.com/job/senior-analityk-it-systemowy-branza-bankowa-obszar-kredytowy-edge-one-solutions-warszawa": "2026-12-24T09:31:47.538Z",
+    "https://nofluffjobs.com/job/senior-analityk-biznesowo-systemowy-branza-bankowa-obszar-leasingowy-edge-one-solutions-krakow": "2026-12-24T09:31:47.538Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-24T09:01:58.786Z",
+  "lastRunAt": "2026-12-24T09:31:47.539Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 47,
+      "fetched": 58,
       "matched": 0
     },
     "skillshot": {
@@ -13696,7 +13700,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 124,
+      "fetched": 56,
       "matched": 0
     },
     "cv_ee": {
@@ -13724,7 +13728,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 112,
+      "fetched": 116,
       "matched": 0
     },
     "bulldogjob_pl": {
