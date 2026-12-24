@@ -6808,7 +6808,10 @@
     "maltaemployer::headofficenetsuitespecialist": "2026-12-24T02:01:51.319Z",
     "moldovaemployer::ajutorefproduceremobiltapiat": "2026-12-24T05:02:00.384Z",
     "moldovaemployer::cadrutehnicpsichiinudecebalfm": "2026-12-24T05:02:00.384Z",
-    "maltaemployer::salesassociate": "2026-12-24T05:02:00.384Z"
+    "maltaemployer::salesassociate": "2026-12-24T05:02:00.384Z",
+    "moldovaemployer::juniorqaautomationengineerpythonwithonboardingingermanyfollowedbeemploymentinchisinau": "2026-12-24T06:31:49.928Z",
+    "moldovaemployer::deutschsprechendermitarbeiterinenglishspeakingemployee": "2026-12-24T06:31:49.928Z",
+    "moldovaemployer::juniorembeddedengineerccwithonboardingingermanyfollowedbyemploymentinchisinau": "2026-12-24T06:31:49.928Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13619,16 +13622,19 @@
     "https://jobsinmalta.com/job/technical-project-management/head-office-netsuite-specialist-102811": "2026-12-24T02:01:51.319Z",
     "https://www.rabota.md/ru/locuri-de-munca/ajutor-sef-producere-mobila-tapitata/130935": "2026-12-24T05:02:00.384Z",
     "https://www.rabota.md/ru/locuri-de-munca/cadru-tehnic-psi-chisinau-decebal-f-m/142174": "2026-12-24T05:02:00.384Z",
-    "https://jobsinmalta.com/job/sales-business-development/sales-associate-83882": "2026-12-24T05:02:00.384Z"
+    "https://jobsinmalta.com/job/sales-business-development/sales-associate-83882": "2026-12-24T05:02:00.384Z",
+    "https://www.rabota.md/ru/locuri-de-munca/junior-qa-automation-engineer-python-with-onboarding-in-germany-followed-be-employment-in-chisinau/134922": "2026-12-24T06:31:49.928Z",
+    "https://www.rabota.md/ru/locuri-de-munca/deutschsprechender-mitarbeiter-in-english-speaking-employee/140571": "2026-12-24T06:31:49.928Z",
+    "https://www.rabota.md/ru/locuri-de-munca/junior-embedded-engineer-c-c-with-onboarding-in-germany-followed-by-employment-in-chisinau/144243": "2026-12-24T06:31:49.928Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-24T06:02:18.362Z",
+  "lastRunAt": "2026-12-24T06:31:49.928Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 48,
+      "fetched": 53,
       "matched": 0
     },
     "skillshot": {
@@ -13644,7 +13650,7 @@
       "matched": 0
     },
     "dou_ua": {
-      "fetched": 0,
+      "fetched": 36,
       "matched": 0
     },
     "dou_eu": {
@@ -13680,7 +13686,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 103,
+      "fetched": 109,
       "matched": 0
     },
     "bulldogjob_pl": {
