@@ -6939,7 +6939,11 @@
     "xm::godeveloper": "2026-12-24T17:31:41.214Z",
     "fanduel::productmanager": "2026-12-24T17:31:41.214Z",
     "moldovaemployer::casiercentru": "2026-12-24T18:01:48.711Z",
-    "djinnicompany::robloxstudiominecraftandwebdevelopmentspecialistunityoptionalenglishspeaking": "2026-12-24T18:31:37.870Z"
+    "djinnicompany::robloxstudiominecraftandwebdevelopmentspecialistunityoptionalenglishspeaking": "2026-12-24T18:31:37.870Z",
+    "itconnect::senioritprojectmanagerforaiplatform": "2026-12-24T19:02:11.411Z",
+    "itconnect::senioritprojectmanager": "2026-12-24T19:02:11.411Z",
+    "itconnect::testcoordinator": "2026-12-24T19:02:11.411Z",
+    "moldovaemployer::механикэлектрик": "2026-12-24T19:02:11.412Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13881,16 +13885,20 @@
     "https://ee.linkedin.com/jobs/view/go-developer-at-xm-4503500443": "2026-12-24T17:31:41.214Z",
     "https://www.linkedin.com/jobs/view/product-manager-at-fanduel-4494559922": "2026-12-24T17:31:41.214Z",
     "https://www.rabota.md/ru/locuri-de-munca/casier-a-centru/63612": "2026-12-24T18:01:48.711Z",
-    "https://djinni.co/jobs/863668-roblox-studio-minecraft-and-web-development-s/": "2026-12-24T18:31:37.870Z"
+    "https://djinni.co/jobs/863668-roblox-studio-minecraft-and-web-development-s/": "2026-12-24T18:31:37.870Z",
+    "https://nofluffjobs.com/job/senior-it-project-manager-for-ai-platform-itconnect-gdansk": "2026-12-24T19:02:11.411Z",
+    "https://nofluffjobs.com/job/senior-it-project-manager-itconnect-gdansk": "2026-12-24T19:02:11.411Z",
+    "https://nofluffjobs.com/job/test-coordinator-itconnect-gdansk": "2026-12-24T19:02:11.411Z",
+    "https://www.rabota.md/ru/locuri-de-munca/mehanik-elektrik/147417": "2026-12-24T19:02:11.412Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 42,
-  "lastRunAt": "2026-12-24T18:31:46.983Z",
+  "lastRunAt": "2026-12-24T19:02:11.412Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 58,
+      "fetched": 47,
       "matched": 0
     },
     "skillshot": {
@@ -13903,10 +13911,10 @@
     },
     "djinni": {
       "fetched": 149,
-      "matched": 1
+      "matched": 0
     },
     "dou_ua": {
-      "fetched": 36,
+      "fetched": 35,
       "matched": 0
     },
     "dou_eu": {
@@ -13914,7 +13922,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 200,
+      "fetched": 75,
       "matched": 0
     },
     "cv_ee": {
@@ -13942,7 +13950,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 112,
+      "fetched": 97,
       "matched": 0
     },
     "bulldogjob_pl": {
