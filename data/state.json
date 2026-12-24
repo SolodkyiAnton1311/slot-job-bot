@@ -6818,7 +6818,12 @@
     "moldovaemployer::operatorintroducereiprelucraredatelor": "2026-12-24T07:31:45.740Z",
     "moldovaemployer::vnztorconsultantseciasculedezugravitifixare": "2026-12-24T07:31:45.740Z",
     "moldovaemployer::inginerdeproces": "2026-12-24T08:01:51.059Z",
-    "moldovaemployer::менеджерпопродажамдвери": "2026-12-24T08:01:51.059Z"
+    "moldovaemployer::менеджерпопродажамдвери": "2026-12-24T08:01:51.059Z",
+    "asana::leadsalesforcedevelopercxsystems": "2026-12-24T08:31:51.678Z",
+    "moldovaemployer::jurisconsult": "2026-12-24T08:31:51.678Z",
+    "moldovaemployer::vnztorconsultantseciamarfurideuzcasnic": "2026-12-24T08:31:51.678Z",
+    "moldovaemployer::ofierdecreditechiinu": "2026-12-24T08:31:51.678Z",
+    "bulldogjobemployer::seniornetdevwithazuredevops": "2026-12-24T08:31:51.678Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13639,16 +13644,21 @@
     "https://www.rabota.md/ru/locuri-de-munca/operator-introducere-si-prelucrare-datelor/101957": "2026-12-24T07:31:45.740Z",
     "https://www.rabota.md/ru/locuri-de-munca/vanzator-consultant-sectia-scule-de-zugravit-si-fixare/64165": "2026-12-24T07:31:45.740Z",
     "https://www.rabota.md/ru/locuri-de-munca/inginer-de-proces/147419": "2026-12-24T08:01:51.059Z",
-    "https://www.rabota.md/ru/locuri-de-munca/menedzher-po-prodazham-dveri/145865": "2026-12-24T08:01:51.059Z"
+    "https://www.rabota.md/ru/locuri-de-munca/menedzher-po-prodazham-dveri/145865": "2026-12-24T08:01:51.059Z",
+    "https://nofluffjobs.com/job/lead-salesforce-developer-cx-systems-asana-warszawa": "2026-12-24T08:31:51.678Z",
+    "https://www.rabota.md/ru/locuri-de-munca/jurisconsult/91222": "2026-12-24T08:31:51.678Z",
+    "https://www.rabota.md/ru/locuri-de-munca/vanzator-consultant-sectia-marfuri-de-uz-casnic/114627": "2026-12-24T08:31:51.678Z",
+    "https://www.rabota.md/ru/locuri-de-munca/ofiter-de-credite-chisinau/118252": "2026-12-24T08:31:51.678Z",
+    "https://bulldogjob.pl/companies/jobs/286284-senior-net-dev-with-azure-devops-krakow-luxoft-dxc": "2026-12-24T08:31:51.678Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-24T08:01:51.060Z",
+  "lastRunAt": "2026-12-24T08:31:51.679Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 46,
+      "fetched": 57,
       "matched": 0
     },
     "skillshot": {
@@ -13700,11 +13710,11 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 106,
+      "fetched": 113,
       "matched": 0
     },
     "bulldogjob_pl": {
-      "fetched": 28,
+      "fetched": 29,
       "matched": 0
     },
     "jobsinmalta_mt": {
@@ -13716,7 +13726,7 @@
       "matched": 0
     },
     "cvbankas_lt": {
-      "fetched": 0,
+      "fetched": 16,
       "matched": 0
     },
     "cvkeskus_ee": {
