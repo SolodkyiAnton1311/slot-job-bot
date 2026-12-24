@@ -6844,7 +6844,13 @@
     "moldovaemployer::financialcontrollerchisinau": "2026-12-24T10:01:48.548Z",
     "moldovaemployer::financemanagerchiefaccountantchisinau": "2026-12-24T10:01:48.549Z",
     "moldovaemployer::водителькурьерсличнымтранспортом": "2026-12-24T10:01:48.549Z",
-    "moldovaemployer::курьерссобственнымтранспортом": "2026-12-24T10:01:48.549Z"
+    "moldovaemployer::курьерссобственнымтранспортом": "2026-12-24T10:01:48.549Z",
+    "veritahr::databaseadministrator": "2026-12-24T10:31:46.184Z",
+    "fujitsutechnologysolutionsspzoo::networkenterprisecybersecurityengineeringandarchitectureservicesteammanager": "2026-12-24T10:31:46.185Z",
+    "nexa::backenddeveloperads": "2026-12-24T10:31:46.185Z",
+    "neontri::cryptographysecurityspecialistkm": "2026-12-24T10:31:46.185Z",
+    "eworkgroup::seniornetdeveloper": "2026-12-24T10:31:46.185Z",
+    "moldovaemployer::operatoroperatoarecallcentru": "2026-12-24T10:31:46.186Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13691,16 +13697,22 @@
     "https://www.rabota.md/ru/locuri-de-munca/financial-controller-chisinau/147137": "2026-12-24T10:01:48.548Z",
     "https://www.rabota.md/ru/locuri-de-munca/finance-manager-chief-accountant-chisinau/147252": "2026-12-24T10:01:48.549Z",
     "https://www.rabota.md/ru/locuri-de-munca/voditel-kurer-s-lichnym-transportom/110011": "2026-12-24T10:01:48.549Z",
-    "https://www.rabota.md/ru/locuri-de-munca/kurer-s-sobstvennym-transportom/130923": "2026-12-24T10:01:48.549Z"
+    "https://www.rabota.md/ru/locuri-de-munca/kurer-s-sobstvennym-transportom/130923": "2026-12-24T10:01:48.549Z",
+    "https://nofluffjobs.com/job/database-administrator-verita-hr-krakow": "2026-12-24T10:31:46.184Z",
+    "https://nofluffjobs.com/job/network-enterprise-cybersecurity-engineering-and-architecture-services-team-manager-fujitsu-technology-solutions-remote": "2026-12-24T10:31:46.185Z",
+    "https://nofluffjobs.com/job/backend-developer-ads-nexa-remote": "2026-12-24T10:31:46.185Z",
+    "https://nofluffjobs.com/job/cryptography-security-specialist-k-m-neontri-remote": "2026-12-24T10:31:46.185Z",
+    "https://nofluffjobs.com/job/senior-net-developer-ework-group-wroclaw-3": "2026-12-24T10:31:46.185Z",
+    "https://www.rabota.md/ru/locuri-de-munca/operator-operatoare-call-centru/145423": "2026-12-24T10:31:46.186Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-24T10:01:48.549Z",
+  "lastRunAt": "2026-12-24T10:31:46.186Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 57,
+      "fetched": 47,
       "matched": 0
     },
     "skillshot": {
@@ -13724,7 +13736,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 119,
+      "fetched": 165,
       "matched": 0
     },
     "cv_ee": {
