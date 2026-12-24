@@ -13907,10 +13907,10 @@
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 42,
-  "lastRunAt": "2026-12-24T21:19:28.116Z",
+  "lastRunAt": "2026-12-24T21:31:57.325Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 56,
+      "fetched": 57,
       "matched": 0
     },
     "skillshot": {
@@ -13962,7 +13962,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 107,
+      "fetched": 110,
       "matched": 0
     },
     "bulldogjob_pl": {
