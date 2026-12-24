@@ -6850,7 +6850,9 @@
     "nexa::backenddeveloperads": "2026-12-24T10:31:46.185Z",
     "neontri::cryptographysecurityspecialistkm": "2026-12-24T10:31:46.185Z",
     "eworkgroup::seniornetdeveloper": "2026-12-24T10:31:46.185Z",
-    "moldovaemployer::operatoroperatoarecallcentru": "2026-12-24T10:31:46.186Z"
+    "moldovaemployer::operatoroperatoarecallcentru": "2026-12-24T10:31:46.186Z",
+    "doueuemployer::rngtechnicalsupportengineerl2": "2026-12-24T11:02:00.480Z",
+    "moldovaemployer::specialistlatopestate": "2026-12-24T11:02:00.481Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13703,16 +13705,18 @@
     "https://nofluffjobs.com/job/backend-developer-ads-nexa-remote": "2026-12-24T10:31:46.185Z",
     "https://nofluffjobs.com/job/cryptography-security-specialist-k-m-neontri-remote": "2026-12-24T10:31:46.185Z",
     "https://nofluffjobs.com/job/senior-net-developer-ework-group-wroclaw-3": "2026-12-24T10:31:46.185Z",
-    "https://www.rabota.md/ru/locuri-de-munca/operator-operatoare-call-centru/145423": "2026-12-24T10:31:46.186Z"
+    "https://www.rabota.md/ru/locuri-de-munca/operator-operatoare-call-centru/145423": "2026-12-24T10:31:46.186Z",
+    "https://dou.eu/jobs/17981097642f3b": "2026-12-24T11:02:00.480Z",
+    "https://www.rabota.md/ru/locuri-de-munca/specialist-la-top-estate/121364": "2026-12-24T11:02:00.481Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-24T10:31:46.186Z",
+  "lastRunAt": "2026-12-24T11:02:00.481Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 47,
+      "fetched": 60,
       "matched": 0
     },
     "skillshot": {
@@ -13736,7 +13740,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 165,
+      "fetched": 128,
       "matched": 0
     },
     "cv_ee": {
@@ -13764,7 +13768,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 113,
+      "fetched": 107,
       "matched": 0
     },
     "bulldogjob_pl": {
