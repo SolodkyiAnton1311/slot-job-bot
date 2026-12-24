@@ -6832,7 +6832,19 @@
     "itconnect::networksecuritygovernancespecialist": "2026-12-24T09:01:58.785Z",
     "pwoseedoo::itsupportspecialist": "2026-12-24T09:01:58.785Z",
     "edgeonesolutionsspzoo::senioranalitykitsystemowybranabankowaobszarkredytowy": "2026-12-24T09:31:47.538Z",
-    "edgeonesolutionsspzoo::senioranalitykbiznesowosystemowybranabankowaobszarleasingowy": "2026-12-24T09:31:47.538Z"
+    "edgeonesolutionsspzoo::senioranalitykbiznesowosystemowybranabankowaobszarleasingowy": "2026-12-24T09:31:47.538Z",
+    "b2bnetwork::devopshadoopengineerkmx": "2026-12-24T10:01:48.548Z",
+    "beesafe::devopsengineerinynierinynierkadevops": "2026-12-24T10:01:48.548Z",
+    "hr_ge::507915": "2026-12-24T10:01:48.548Z",
+    "hr_ge::507916": "2026-12-24T10:01:48.548Z",
+    "hr_ge::507917": "2026-12-24T10:01:48.548Z",
+    "moldovaemployer::keyaccountmanagerпоработесvadпартнёрамивмолдовеchisinau": "2026-12-24T10:01:48.548Z",
+    "moldovaemployer::salesmanagernewbusinessacquisitionchiinu": "2026-12-24T10:01:48.548Z",
+    "moldovaemployer::b2bmarketingsalesdevelopmentspecialistchiinu": "2026-12-24T10:01:48.548Z",
+    "moldovaemployer::financialcontrollerchisinau": "2026-12-24T10:01:48.548Z",
+    "moldovaemployer::financemanagerchiefaccountantchisinau": "2026-12-24T10:01:48.549Z",
+    "moldovaemployer::водителькурьерсличнымтранспортом": "2026-12-24T10:01:48.549Z",
+    "moldovaemployer::курьерссобственнымтранспортом": "2026-12-24T10:01:48.549Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13667,16 +13679,28 @@
     "https://nofluffjobs.com/job/network-security-governance-specialist-itconnect-warszawa": "2026-12-24T09:01:58.785Z",
     "https://www.helloworld.rs/posao/IT-Support-Specialist/PWO-SEE-d.o.o/772537": "2026-12-24T09:01:58.785Z",
     "https://nofluffjobs.com/job/senior-analityk-it-systemowy-branza-bankowa-obszar-kredytowy-edge-one-solutions-warszawa": "2026-12-24T09:31:47.538Z",
-    "https://nofluffjobs.com/job/senior-analityk-biznesowo-systemowy-branza-bankowa-obszar-leasingowy-edge-one-solutions-krakow": "2026-12-24T09:31:47.538Z"
+    "https://nofluffjobs.com/job/senior-analityk-biznesowo-systemowy-branza-bankowa-obszar-leasingowy-edge-one-solutions-krakow": "2026-12-24T09:31:47.538Z",
+    "https://nofluffjobs.com/job/devops-hadoop-engineer-k-m-x-b2bnetwork-remote": "2026-12-24T10:01:48.548Z",
+    "https://nofluffjobs.com/job/devops-engineer-inzynier-inzynierka-devops-beesafe-warszawa-1": "2026-12-24T10:01:48.548Z",
+    "https://www.hr.ge/announcement/507915/mimtani": "2026-12-24T10:01:48.548Z",
+    "https://www.hr.ge/announcement/507916/satamasho-aparatebis-teknikosi": "2026-12-24T10:01:48.548Z",
+    "https://www.hr.ge/announcement/507917/sazogadoebrivi-tavsheqris-adgilebis-damlagebeli": "2026-12-24T10:01:48.548Z",
+    "https://www.rabota.md/ru/locuri-de-munca/key-account-manager-po-rabote-s-vad-partnerami-v-moldove-chisinau/144283": "2026-12-24T10:01:48.548Z",
+    "https://www.rabota.md/ru/locuri-de-munca/sales-manager-new-business-acquisition-chisinau/145507": "2026-12-24T10:01:48.548Z",
+    "https://www.rabota.md/ru/locuri-de-munca/b2b-marketing-sales-development-specialist-chisinau/145514": "2026-12-24T10:01:48.548Z",
+    "https://www.rabota.md/ru/locuri-de-munca/financial-controller-chisinau/147137": "2026-12-24T10:01:48.548Z",
+    "https://www.rabota.md/ru/locuri-de-munca/finance-manager-chief-accountant-chisinau/147252": "2026-12-24T10:01:48.549Z",
+    "https://www.rabota.md/ru/locuri-de-munca/voditel-kurer-s-lichnym-transportom/110011": "2026-12-24T10:01:48.549Z",
+    "https://www.rabota.md/ru/locuri-de-munca/kurer-s-sobstvennym-transportom/130923": "2026-12-24T10:01:48.549Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-24T09:31:47.539Z",
+  "lastRunAt": "2026-12-24T10:01:48.549Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 58,
+      "fetched": 57,
       "matched": 0
     },
     "skillshot": {
@@ -13700,7 +13724,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 56,
+      "fetched": 119,
       "matched": 0
     },
     "cv_ee": {
@@ -13724,11 +13748,11 @@
       "matched": 0
     },
     "hr_ge": {
-      "fetched": 39,
+      "fetched": 41,
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 113,
       "matched": 0
     },
     "bulldogjob_pl": {
