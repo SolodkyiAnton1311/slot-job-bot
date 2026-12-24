@@ -6823,7 +6823,14 @@
     "moldovaemployer::jurisconsult": "2026-12-24T08:31:51.678Z",
     "moldovaemployer::vnztorconsultantseciamarfurideuzcasnic": "2026-12-24T08:31:51.678Z",
     "moldovaemployer::ofierdecreditechiinu": "2026-12-24T08:31:51.678Z",
-    "bulldogjobemployer::seniornetdevwithazuredevops": "2026-12-24T08:31:51.678Z"
+    "bulldogjobemployer::seniornetdevwithazuredevops": "2026-12-24T08:31:51.678Z",
+    "netlandcomputersspzoo::regulargenaideveloperwithclaudecode": "2026-12-24T09:01:58.784Z",
+    "itconnect::solutionsarchitect": "2026-12-24T09:01:58.785Z",
+    "itconnect::programmemanagereucyberresilienceact": "2026-12-24T09:01:58.785Z",
+    "itconnect::senioradvisoreucyberresilienceact": "2026-12-24T09:01:58.785Z",
+    "itconnect::dataarchitectazuredatabricks": "2026-12-24T09:01:58.785Z",
+    "itconnect::networksecuritygovernancespecialist": "2026-12-24T09:01:58.785Z",
+    "pwoseedoo::itsupportspecialist": "2026-12-24T09:01:58.785Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13649,16 +13656,23 @@
     "https://www.rabota.md/ru/locuri-de-munca/jurisconsult/91222": "2026-12-24T08:31:51.678Z",
     "https://www.rabota.md/ru/locuri-de-munca/vanzator-consultant-sectia-marfuri-de-uz-casnic/114627": "2026-12-24T08:31:51.678Z",
     "https://www.rabota.md/ru/locuri-de-munca/ofiter-de-credite-chisinau/118252": "2026-12-24T08:31:51.678Z",
-    "https://bulldogjob.pl/companies/jobs/286284-senior-net-dev-with-azure-devops-krakow-luxoft-dxc": "2026-12-24T08:31:51.678Z"
+    "https://bulldogjob.pl/companies/jobs/286284-senior-net-dev-with-azure-devops-krakow-luxoft-dxc": "2026-12-24T08:31:51.678Z",
+    "https://nofluffjobs.com/job/regular-genai-developer-with-claude-code-netland-computers-remote": "2026-12-24T09:01:58.784Z",
+    "https://nofluffjobs.com/job/solutions-architect-itconnect-warszawa": "2026-12-24T09:01:58.785Z",
+    "https://nofluffjobs.com/job/programme-manager-eu-cyber-resilience-act-itconnect-gdansk": "2026-12-24T09:01:58.785Z",
+    "https://nofluffjobs.com/job/senior-advisor-eu-cyber-resilience-act-itconnect-gdansk": "2026-12-24T09:01:58.785Z",
+    "https://nofluffjobs.com/job/data-architect-azure-databricks-itconnect-wroclaw": "2026-12-24T09:01:58.785Z",
+    "https://nofluffjobs.com/job/network-security-governance-specialist-itconnect-warszawa": "2026-12-24T09:01:58.785Z",
+    "https://www.helloworld.rs/posao/IT-Support-Specialist/PWO-SEE-d.o.o/772537": "2026-12-24T09:01:58.785Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-24T08:31:51.679Z",
+  "lastRunAt": "2026-12-24T09:01:58.786Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 57,
+      "fetched": 47,
       "matched": 0
     },
     "skillshot": {
@@ -13670,7 +13684,7 @@
       "matched": 0
     },
     "djinni": {
-      "fetched": 151,
+      "fetched": 150,
       "matched": 0
     },
     "dou_ua": {
@@ -13682,7 +13696,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 210,
+      "fetched": 124,
       "matched": 0
     },
     "cv_ee": {
@@ -13710,7 +13724,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 113,
+      "fetched": 112,
       "matched": 0
     },
     "bulldogjob_pl": {
