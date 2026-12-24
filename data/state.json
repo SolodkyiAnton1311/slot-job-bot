@@ -6816,7 +6816,9 @@
     "maltaemployer::firewallnetworkseniorengineer": "2026-12-24T07:02:00.213Z",
     "moldovaemployer::b2bsalesmanagerdigitaladvertising": "2026-12-24T07:31:45.740Z",
     "moldovaemployer::operatorintroducereiprelucraredatelor": "2026-12-24T07:31:45.740Z",
-    "moldovaemployer::vnztorconsultantseciasculedezugravitifixare": "2026-12-24T07:31:45.740Z"
+    "moldovaemployer::vnztorconsultantseciasculedezugravitifixare": "2026-12-24T07:31:45.740Z",
+    "moldovaemployer::inginerdeproces": "2026-12-24T08:01:51.059Z",
+    "moldovaemployer::менеджерпопродажамдвери": "2026-12-24T08:01:51.059Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13635,13 +13637,15 @@
     "https://jobsinmalta.com/job/technical-infrastructure/firewall-network-senior-engineer-102807": "2026-12-24T07:02:00.213Z",
     "https://www.rabota.md/ru/locuri-de-munca/b2b-sales-manager-digital-advertising/146789": "2026-12-24T07:31:45.740Z",
     "https://www.rabota.md/ru/locuri-de-munca/operator-introducere-si-prelucrare-datelor/101957": "2026-12-24T07:31:45.740Z",
-    "https://www.rabota.md/ru/locuri-de-munca/vanzator-consultant-sectia-scule-de-zugravit-si-fixare/64165": "2026-12-24T07:31:45.740Z"
+    "https://www.rabota.md/ru/locuri-de-munca/vanzator-consultant-sectia-scule-de-zugravit-si-fixare/64165": "2026-12-24T07:31:45.740Z",
+    "https://www.rabota.md/ru/locuri-de-munca/inginer-de-proces/147419": "2026-12-24T08:01:51.059Z",
+    "https://www.rabota.md/ru/locuri-de-munca/menedzher-po-prodazham-dveri/145865": "2026-12-24T08:01:51.059Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-24T07:31:45.741Z",
+  "lastRunAt": "2026-12-24T08:01:51.060Z",
   "lastRunStats": {
     "linkedin": {
       "fetched": 46,
@@ -13668,7 +13672,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 164,
+      "fetched": 210,
       "matched": 0
     },
     "cv_ee": {
@@ -13696,7 +13700,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 106,
       "matched": 0
     },
     "bulldogjob_pl": {
@@ -13712,7 +13716,7 @@
       "matched": 0
     },
     "cvbankas_lt": {
-      "fetched": 16,
+      "fetched": 0,
       "matched": 0
     },
     "cvkeskus_ee": {
