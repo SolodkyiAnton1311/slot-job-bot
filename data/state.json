@@ -6811,7 +6811,9 @@
     "maltaemployer::salesassociate": "2026-12-24T05:02:00.384Z",
     "moldovaemployer::juniorqaautomationengineerpythonwithonboardingingermanyfollowedbeemploymentinchisinau": "2026-12-24T06:31:49.928Z",
     "moldovaemployer::deutschsprechendermitarbeiterinenglishspeakingemployee": "2026-12-24T06:31:49.928Z",
-    "moldovaemployer::juniorembeddedengineerccwithonboardingingermanyfollowedbyemploymentinchisinau": "2026-12-24T06:31:49.928Z"
+    "moldovaemployer::juniorembeddedengineerccwithonboardingingermanyfollowedbyemploymentinchisinau": "2026-12-24T06:31:49.928Z",
+    "moldovaemployer::бухгалтергчадырлунга": "2026-12-24T07:02:00.212Z",
+    "maltaemployer::firewallnetworkseniorengineer": "2026-12-24T07:02:00.213Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13625,16 +13627,18 @@
     "https://jobsinmalta.com/job/sales-business-development/sales-associate-83882": "2026-12-24T05:02:00.384Z",
     "https://www.rabota.md/ru/locuri-de-munca/junior-qa-automation-engineer-python-with-onboarding-in-germany-followed-be-employment-in-chisinau/134922": "2026-12-24T06:31:49.928Z",
     "https://www.rabota.md/ru/locuri-de-munca/deutschsprechender-mitarbeiter-in-english-speaking-employee/140571": "2026-12-24T06:31:49.928Z",
-    "https://www.rabota.md/ru/locuri-de-munca/junior-embedded-engineer-c-c-with-onboarding-in-germany-followed-by-employment-in-chisinau/144243": "2026-12-24T06:31:49.928Z"
+    "https://www.rabota.md/ru/locuri-de-munca/junior-embedded-engineer-c-c-with-onboarding-in-germany-followed-by-employment-in-chisinau/144243": "2026-12-24T06:31:49.928Z",
+    "https://www.rabota.md/ru/locuri-de-munca/buhgalter-g-chadyr-lunga/98109": "2026-12-24T07:02:00.212Z",
+    "https://jobsinmalta.com/job/technical-infrastructure/firewall-network-senior-engineer-102807": "2026-12-24T07:02:00.213Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-24T06:31:49.928Z",
+  "lastRunAt": "2026-12-24T07:02:00.213Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 53,
+      "fetched": 51,
       "matched": 0
     },
     "skillshot": {
@@ -13658,7 +13662,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 68,
+      "fetched": 148,
       "matched": 0
     },
     "cv_ee": {
@@ -13686,7 +13690,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 109,
+      "fetched": 116,
       "matched": 0
     },
     "bulldogjob_pl": {
