@@ -6922,7 +6922,17 @@
     "moldovaemployer::managerachiziiivnzrilimbaturc": "2026-12-24T15:31:56.939Z",
     "moldovaemployer::profesorprofesoardelimbaspaniol": "2026-12-24T15:31:56.939Z",
     "moldovaemployer::profesorprofesoardelimbagerman": "2026-12-24T15:31:56.939Z",
-    "riotgames::seniorsoftwareengineerleagueoflegends": "2026-12-24T15:44:09.906Z"
+    "riotgames::seniorsoftwareengineerleagueoflegends": "2026-12-24T15:44:09.906Z",
+    "moldovaemployer::промышленныйэлектрикбельгия": "2026-12-24T16:02:00.929Z",
+    "moldovaemployer::electricalsupervisorsitesupervisorпромышленныепроектывевропе": "2026-12-24T16:02:00.929Z",
+    "moldovaemployer::электромонтажникпромышленныепроектывбельгии": "2026-12-24T16:02:00.929Z",
+    "moldovaemployer::сварщикmigmag135бельгия": "2026-12-24T16:02:00.930Z",
+    "moldovaemployer::операторчпуcncmazakгермания": "2026-12-24T16:02:00.930Z",
+    "moldovaemployer::монтажникметаллоконструкцийбельгия": "2026-12-24T16:02:00.930Z",
+    "moldovaemployer::сварщиктрубtigmmaиталия": "2026-12-24T16:02:00.930Z",
+    "moldovaemployer::бригадирэлектромонтажниковбельгия": "2026-12-24T16:02:00.930Z",
+    "moldovaemployer::oferipentrucurseneuropa": "2026-12-24T16:02:00.930Z",
+    "moldovaemployer::b2bменеджерпоразвитиюклиентов": "2026-12-24T16:02:00.930Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13847,16 +13857,26 @@
     "https://www.rabota.md/ru/locuri-de-munca/manager-achizitii-vanzari-limba-turca/72083": "2026-12-24T15:31:56.939Z",
     "https://www.rabota.md/ru/locuri-de-munca/profesor-profesoara-de-limba-spaniola/147399": "2026-12-24T15:31:56.939Z",
     "https://www.rabota.md/ru/locuri-de-munca/profesor-profesoara-de-limba-germana/147398": "2026-12-24T15:31:56.939Z",
-    "https://ie.linkedin.com/jobs/view/senior-software-engineer-league-of-legends-at-riot-games-4502021910": "2026-12-24T15:44:09.906Z"
+    "https://ie.linkedin.com/jobs/view/senior-software-engineer-league-of-legends-at-riot-games-4502021910": "2026-12-24T15:44:09.906Z",
+    "https://www.rabota.md/ru/locuri-de-munca/promyshlennyy-elektrik-belgiya/145724": "2026-12-24T16:02:00.929Z",
+    "https://www.rabota.md/ru/locuri-de-munca/electrical-supervisor-site-supervisor-promyshlennye-proekty-v-evrope/145716": "2026-12-24T16:02:00.929Z",
+    "https://www.rabota.md/ru/locuri-de-munca/elektromontazhnik-promyshlennye-proekty-v-belgii/145723": "2026-12-24T16:02:00.929Z",
+    "https://www.rabota.md/ru/locuri-de-munca/svarschik-mig-mag-135-belgiya/145717": "2026-12-24T16:02:00.930Z",
+    "https://www.rabota.md/ru/locuri-de-munca/operator-chpu-cnc-mazak-germaniya/145720": "2026-12-24T16:02:00.930Z",
+    "https://www.rabota.md/ru/locuri-de-munca/montazhnik-metallokonstrukciy-belgiya/145719": "2026-12-24T16:02:00.930Z",
+    "https://www.rabota.md/ru/locuri-de-munca/svarschik-trub-tig-mma-italiya/145721": "2026-12-24T16:02:00.930Z",
+    "https://www.rabota.md/ru/locuri-de-munca/brigadir-elektromontazhnikov-belgiya/145722": "2026-12-24T16:02:00.930Z",
+    "https://www.rabota.md/ru/locuri-de-munca/soferi-pentru-curse-in-europa/141987": "2026-12-24T16:02:00.930Z",
+    "https://www.rabota.md/ru/locuri-de-munca/b2b-menedzher-po-razvitiyu-klientov/142818": "2026-12-24T16:02:00.930Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 41,
-  "lastRunAt": "2026-12-24T15:44:09.908Z",
+  "lastRunAt": "2026-12-24T16:02:00.931Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 40,
+      "fetched": 37,
       "matched": 0
     },
     "skillshot": {
@@ -13908,7 +13928,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 114,
+      "fetched": 113,
       "matched": 0
     },
     "bulldogjob_pl": {
