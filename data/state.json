@@ -6949,7 +6949,9 @@
     "moldovaemployer::casiernsaladecomeralbaiulia9magazinnou": "2026-12-24T19:31:35.757Z",
     "moldovaemployer::agentcomerzonacentru": "2026-12-24T20:01:42.649Z",
     "moldovaemployer::controlorlapunctuldecontrolsitrecerefabrica": "2026-12-24T20:01:42.649Z",
-    "playtech::qaengineer": "2026-12-24T21:19:28.113Z"
+    "playtech::qaengineer": "2026-12-24T21:19:28.113Z",
+    "vexynta::seniorunitydeveloper": "2026-12-24T23:01:47.707Z",
+    "rubypointllc::softwareengineercsystemsproduct": "2026-12-24T23:01:47.708Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13901,17 +13903,19 @@
     "https://www.rabota.md/ru/locuri-de-munca/casier-in-sala-de-comert-alba-iulia-9-magazin-nou/146240": "2026-12-24T19:31:35.757Z",
     "https://www.rabota.md/ru/locuri-de-munca/agent-comert-zona-centru/64485": "2026-12-24T20:01:42.649Z",
     "https://www.rabota.md/ru/locuri-de-munca/controlor-la-punctul-de-control-si-trecere-fabrica/4416": "2026-12-24T20:01:42.649Z",
-    "https://ee.linkedin.com/jobs/view/qa-engineer-at-playtech-4501505040": "2026-12-24T21:19:28.113Z"
+    "https://ee.linkedin.com/jobs/view/qa-engineer-at-playtech-4501505040": "2026-12-24T21:19:28.113Z",
+    "https://it.linkedin.com/jobs/view/senior-unity-developer-at-vexynta-4506111371": "2026-12-24T23:01:47.707Z",
+    "https://www.helloworld.rs/posao/Software-Engineer-cplusplus-Systems-Product/Rubypoint-LLC/768714": "2026-12-24T23:01:47.708Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
-  "totalAlertsSent": 42,
-  "lastRunAt": "2026-12-24T22:31:57.667Z",
+  "totalAlertsSent": 43,
+  "lastRunAt": "2026-12-24T23:01:54.868Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 58,
-      "matched": 0
+      "fetched": 50,
+      "matched": 1
     },
     "skillshot": {
       "fetched": 30,
@@ -13974,7 +13978,7 @@
       "matched": 0
     },
     "grs_cy_mt": {
-      "fetched": 235,
+      "fetched": 232,
       "matched": 0
     },
     "cvbankas_lt": {
