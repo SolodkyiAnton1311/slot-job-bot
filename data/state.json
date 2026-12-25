@@ -7028,7 +7028,8 @@
     "moldovaemployer::buctarfastfooddela800lei": "2026-12-25T15:45:04.719Z",
     "moldovaemployer::кассирвресторанбыстрогопитания": "2026-12-25T15:45:04.719Z",
     "moldovaemployer::buctarfastfoodtelecentru": "2026-12-25T15:45:04.719Z",
-    "moldovaemployer::торговыйпредставительпопродажамкосметикидляволоссевер": "2026-12-25T15:45:04.719Z"
+    "moldovaemployer::торговыйпредставительпопродажамкосметикидляволоссевер": "2026-12-25T15:45:04.719Z",
+    "moldovaemployer::cofetarcuexperien": "2026-12-25T16:02:02.124Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14059,16 +14060,17 @@
     "https://www.rabota.md/ru/locuri-de-munca/bucatar-fast-food-de-la-800-lei/140067": "2026-12-25T15:45:04.719Z",
     "https://www.rabota.md/ru/locuri-de-munca/kassir-v-restoran-bystrogo-pitaniya/123081": "2026-12-25T15:45:04.719Z",
     "https://www.rabota.md/ru/locuri-de-munca/bucatar-fast-food-telecentru/146941": "2026-12-25T15:45:04.719Z",
-    "https://www.rabota.md/ru/locuri-de-munca/torgovyy-predstavitel-po-prodazham-kosmetiki-dlya-volos-sever/138434": "2026-12-25T15:45:04.719Z"
+    "https://www.rabota.md/ru/locuri-de-munca/torgovyy-predstavitel-po-prodazham-kosmetiki-dlya-volos-sever/138434": "2026-12-25T15:45:04.719Z",
+    "https://www.rabota.md/ru/locuri-de-munca/cofetar-cu-experienta/142288": "2026-12-25T16:02:02.124Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 43,
-  "lastRunAt": "2026-12-25T15:45:04.720Z",
+  "lastRunAt": "2026-12-25T16:02:02.126Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 41,
+      "fetched": 47,
       "matched": 0
     },
     "skillshot": {
@@ -14092,7 +14094,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 159,
+      "fetched": 172,
       "matched": 0
     },
     "cv_ee": {
@@ -14120,7 +14122,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 114,
+      "fetched": 116,
       "matched": 0
     },
     "bulldogjob_pl": {
