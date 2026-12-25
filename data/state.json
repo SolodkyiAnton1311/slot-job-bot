@@ -6951,7 +6951,8 @@
     "moldovaemployer::controlorlapunctuldecontrolsitrecerefabrica": "2026-12-24T20:01:42.649Z",
     "playtech::qaengineer": "2026-12-24T21:19:28.113Z",
     "vexynta::seniorunitydeveloper": "2026-12-24T23:01:47.707Z",
-    "rubypointllc::softwareengineercsystemsproduct": "2026-12-24T23:01:47.708Z"
+    "rubypointllc::softwareengineercsystemsproduct": "2026-12-24T23:01:47.708Z",
+    "moldovaemployer::специалистпопроизводствуирозливуэлектролитадляавтомобильныхаккумуляторов": "2026-12-25T04:02:21.599Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13905,16 +13906,17 @@
     "https://www.rabota.md/ru/locuri-de-munca/controlor-la-punctul-de-control-si-trecere-fabrica/4416": "2026-12-24T20:01:42.649Z",
     "https://ee.linkedin.com/jobs/view/qa-engineer-at-playtech-4501505040": "2026-12-24T21:19:28.113Z",
     "https://it.linkedin.com/jobs/view/senior-unity-developer-at-vexynta-4506111371": "2026-12-24T23:01:47.707Z",
-    "https://www.helloworld.rs/posao/Software-Engineer-cplusplus-Systems-Product/Rubypoint-LLC/768714": "2026-12-24T23:01:47.708Z"
+    "https://www.helloworld.rs/posao/Software-Engineer-cplusplus-Systems-Product/Rubypoint-LLC/768714": "2026-12-24T23:01:47.708Z",
+    "https://www.rabota.md/ru/locuri-de-munca/specialist-po-proizvodstvu-i-rozlivu-elektrolita-dlya-avtomobilnyh-akkumulyatorov/147426": "2026-12-25T04:02:21.599Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 43,
-  "lastRunAt": "2026-12-25T03:31:29.938Z",
+  "lastRunAt": "2026-12-25T04:02:21.599Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 49,
+      "fetched": 40,
       "matched": 0
     },
     "skillshot": {
@@ -13966,7 +13968,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 110,
+      "fetched": 111,
       "matched": 0
     },
     "bulldogjob_pl": {
