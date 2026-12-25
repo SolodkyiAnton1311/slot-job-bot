@@ -6971,7 +6971,9 @@
     "moldovaemployer::agentvanzariapartamentecaseterenuri": "2026-12-25T06:02:16.731Z",
     "staffamemployer::auditor": "2026-12-25T07:01:56.075Z",
     "moldovaemployer::tehnicianreeledecalculatoareisisteme": "2026-12-25T07:01:56.075Z",
-    "atlantajournalconstitution::srmobileengineer": "2026-12-25T08:31:52.742Z"
+    "atlantajournalconstitution::srmobileengineer": "2026-12-25T08:31:52.742Z",
+    "hr_ge::508178": "2026-12-25T09:31:42.067Z",
+    "hr_ge::508177": "2026-12-25T09:31:42.067Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13945,13 +13947,15 @@
     "https://www.rabota.md/ru/locuri-de-munca/agent-vanzari-apartamente-case-terenuri/91662": "2026-12-25T06:02:16.731Z",
     "https://staff.am/en/jobs/audit/auditor-226": "2026-12-25T07:01:56.075Z",
     "https://www.rabota.md/ru/locuri-de-munca/tehnician-retele-de-calculatoare-si-sisteme/146937": "2026-12-25T07:01:56.075Z",
-    "https://www.linkedin.com/jobs/view/sr-mobile-engineer-at-atlanta-journal-constitution-4481747859": "2026-12-25T08:31:52.742Z"
+    "https://www.linkedin.com/jobs/view/sr-mobile-engineer-at-atlanta-journal-constitution-4481747859": "2026-12-25T08:31:52.742Z",
+    "https://www.hr.ge/announcement/508178/belboi": "2026-12-25T09:31:42.067Z",
+    "https://www.hr.ge/announcement/508177/trening-dileri": "2026-12-25T09:31:42.067Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 43,
-  "lastRunAt": "2026-12-25T09:01:59.720Z",
+  "lastRunAt": "2026-12-25T09:31:42.068Z",
   "lastRunStats": {
     "linkedin": {
       "fetched": 55,
@@ -13978,7 +13982,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 84,
+      "fetched": 100,
       "matched": 0
     },
     "cv_ee": {
@@ -14006,7 +14010,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 112,
+      "fetched": 114,
       "matched": 0
     },
     "bulldogjob_pl": {
