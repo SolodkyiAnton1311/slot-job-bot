@@ -6986,7 +6986,14 @@
     "djinnicompany::facebookfarmerigaming": "2026-12-25T10:31:42.101Z",
     "moldovaemployer::buctartucanocoffee": "2026-12-25T10:31:42.102Z",
     "moldovaemployer::продавецконсультантяловеныvinzatorconsultantialoveni": "2026-12-25T10:31:42.102Z",
-    "moldovaemployer::продавецконсультантставченыvinzatorconsultantstauceni": "2026-12-25T10:31:42.102Z"
+    "moldovaemployer::продавецконсультантставченыvinzatorconsultantstauceni": "2026-12-25T10:31:42.102Z",
+    "mindboxspzoo::finopscloudengineer": "2026-12-25T11:01:59.445Z",
+    "mindboxspzoo::leadsmecryptography": "2026-12-25T11:01:59.445Z",
+    "mindboxspzoo::administratorwindowstransformacja": "2026-12-25T11:01:59.445Z",
+    "mindboxspzoo::analitykanalityczkabiznesowyaamlkyc": "2026-12-25T11:01:59.445Z",
+    "mindboxspzoo::vulnerabilityremediationengineer": "2026-12-25T11:01:59.445Z",
+    "veevasystems::associateconsultantentryleveltechnologyconsultingremote": "2026-12-25T11:01:59.446Z",
+    "siipolska::seniorwindowsaudioengineerfmx": "2026-12-25T11:01:59.446Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13975,16 +13982,23 @@
     "https://djinni.co/jobs/863672-facebook-farmer-igaming/": "2026-12-25T10:31:42.101Z",
     "https://www.rabota.md/ru/locuri-de-munca/bucatar-tucano-coffee/140847": "2026-12-25T10:31:42.102Z",
     "https://www.rabota.md/ru/locuri-de-munca/prodavec-konsultant-yaloveny-vinzator-consultant-ialoveni/145539": "2026-12-25T10:31:42.102Z",
-    "https://www.rabota.md/ru/locuri-de-munca/prodavec-konsultant-stavcheny-vinzator-consultant-stauceni/132223": "2026-12-25T10:31:42.102Z"
+    "https://www.rabota.md/ru/locuri-de-munca/prodavec-konsultant-stavcheny-vinzator-consultant-stauceni/132223": "2026-12-25T10:31:42.102Z",
+    "https://nofluffjobs.com/job/finops-cloud-engineer-mindbox-krakow": "2026-12-25T11:01:59.445Z",
+    "https://nofluffjobs.com/job/lead-sme-cryptography-mindbox-krakow-2": "2026-12-25T11:01:59.445Z",
+    "https://nofluffjobs.com/job/administrator-windows-transformacja-mindbox-warszawa": "2026-12-25T11:01:59.445Z",
+    "https://nofluffjobs.com/job/analityk-analityczka-biznesowy-a-aml-kyc-mindbox-wroclaw": "2026-12-25T11:01:59.445Z",
+    "https://nofluffjobs.com/job/vulnerability-remediation-engineer-mindbox-krakow": "2026-12-25T11:01:59.445Z",
+    "https://nofluffjobs.com/job/associate-consultant-entry-level-technology-consulting-remote-veeva-systems-1": "2026-12-25T11:01:59.446Z",
+    "https://nofluffjobs.com/job/senior-windows-audio-engineer-f-m-x-sii-polska-wroclaw-1": "2026-12-25T11:01:59.446Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 43,
-  "lastRunAt": "2026-12-25T10:31:42.103Z",
+  "lastRunAt": "2026-12-25T11:01:59.447Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 57,
+      "fetched": 50,
       "matched": 0
     },
     "skillshot": {
@@ -14008,7 +14022,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 95,
+      "fetched": 72,
       "matched": 0
     },
     "cv_ee": {
@@ -14036,7 +14050,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 113,
+      "fetched": 106,
       "matched": 0
     },
     "bulldogjob_pl": {
