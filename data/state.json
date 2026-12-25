@@ -14089,10 +14089,10 @@
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-25T19:31:44.509Z",
+  "lastRunAt": "2026-12-25T20:01:52.637Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 51,
+      "fetched": 52,
       "matched": 0
     },
     "skillshot": {
@@ -14116,7 +14116,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 148,
+      "fetched": 132,
       "matched": 0
     },
     "cv_ee": {
@@ -14132,7 +14132,7 @@
       "matched": 0
     },
     "staff_am": {
-      "fetched": 69,
+      "fetched": 66,
       "matched": 0
     },
     "helloworld_rs": {
@@ -14140,11 +14140,11 @@
       "matched": 0
     },
     "hr_ge": {
-      "fetched": 41,
+      "fetched": 39,
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 113,
+      "fetched": 114,
       "matched": 0
     },
     "bulldogjob_pl": {
