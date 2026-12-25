@@ -6981,7 +6981,12 @@
     "moldovaemployer::aparatistlaprelucrareacerealelor": "2026-12-25T10:01:55.296Z",
     "moldovaemployer::laborantculturicerealiere": "2026-12-25T10:01:55.296Z",
     "moldovaemployer::paznicagentdesecuritate": "2026-12-25T10:01:55.296Z",
-    "moldovaemployer::dispatchfreightbroker": "2026-12-25T10:01:55.297Z"
+    "moldovaemployer::dispatchfreightbroker": "2026-12-25T10:01:55.297Z",
+    "djinnicompany::bookkeepperigaming": "2026-12-25T10:31:42.100Z",
+    "djinnicompany::facebookfarmerigaming": "2026-12-25T10:31:42.101Z",
+    "moldovaemployer::buctartucanocoffee": "2026-12-25T10:31:42.102Z",
+    "moldovaemployer::продавецконсультантяловеныvinzatorconsultantialoveni": "2026-12-25T10:31:42.102Z",
+    "moldovaemployer::продавецконсультантставченыvinzatorconsultantstauceni": "2026-12-25T10:31:42.102Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13965,16 +13970,21 @@
     "https://www.rabota.md/ru/locuri-de-munca/aparatist-la-prelucrarea-cerealelor/139399": "2026-12-25T10:01:55.296Z",
     "https://www.rabota.md/ru/locuri-de-munca/laborant-culturi-cerealiere/137111": "2026-12-25T10:01:55.296Z",
     "https://www.rabota.md/ru/locuri-de-munca/paznic-agent-de-securitate/137110": "2026-12-25T10:01:55.296Z",
-    "https://www.rabota.md/ru/locuri-de-munca/dispatch-freight-broker/109180": "2026-12-25T10:01:55.297Z"
+    "https://www.rabota.md/ru/locuri-de-munca/dispatch-freight-broker/109180": "2026-12-25T10:01:55.297Z",
+    "https://djinni.co/jobs/863673-bookkeepper-igaming/": "2026-12-25T10:31:42.100Z",
+    "https://djinni.co/jobs/863672-facebook-farmer-igaming/": "2026-12-25T10:31:42.101Z",
+    "https://www.rabota.md/ru/locuri-de-munca/bucatar-tucano-coffee/140847": "2026-12-25T10:31:42.102Z",
+    "https://www.rabota.md/ru/locuri-de-munca/prodavec-konsultant-yaloveny-vinzator-consultant-ialoveni/145539": "2026-12-25T10:31:42.102Z",
+    "https://www.rabota.md/ru/locuri-de-munca/prodavec-konsultant-stavcheny-vinzator-consultant-stauceni/132223": "2026-12-25T10:31:42.102Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 43,
-  "lastRunAt": "2026-12-25T10:01:55.297Z",
+  "lastRunAt": "2026-12-25T10:31:42.103Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 60,
+      "fetched": 57,
       "matched": 0
     },
     "skillshot": {
@@ -13986,7 +13996,7 @@
       "matched": 0
     },
     "djinni": {
-      "fetched": 149,
+      "fetched": 150,
       "matched": 0
     },
     "dou_ua": {
@@ -13998,7 +14008,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 125,
+      "fetched": 95,
       "matched": 0
     },
     "cv_ee": {
@@ -14026,7 +14036,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 112,
+      "fetched": 113,
       "matched": 0
     },
     "bulldogjob_pl": {
