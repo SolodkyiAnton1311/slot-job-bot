@@ -6968,7 +6968,9 @@
     "moldovaemployer::managerspatiilocativesicomerciale": "2026-12-25T06:02:16.731Z",
     "moldovaemployer::agentimobiliarnceptordela20000mdl": "2026-12-25T06:02:16.731Z",
     "moldovaemployer::energetician": "2026-12-25T06:02:16.731Z",
-    "moldovaemployer::agentvanzariapartamentecaseterenuri": "2026-12-25T06:02:16.731Z"
+    "moldovaemployer::agentvanzariapartamentecaseterenuri": "2026-12-25T06:02:16.731Z",
+    "staffamemployer::auditor": "2026-12-25T07:01:56.075Z",
+    "moldovaemployer::tehnicianreeledecalculatoareisisteme": "2026-12-25T07:01:56.075Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13939,16 +13941,18 @@
     "https://www.rabota.md/ru/locuri-de-munca/manager-spatii-locative-si-comerciale/91817": "2026-12-25T06:02:16.731Z",
     "https://www.rabota.md/ru/locuri-de-munca/agent-imobiliar-incepator-de-la-20-000-mdl/91660": "2026-12-25T06:02:16.731Z",
     "https://www.rabota.md/ru/locuri-de-munca/energetician/138594": "2026-12-25T06:02:16.731Z",
-    "https://www.rabota.md/ru/locuri-de-munca/agent-vanzari-apartamente-case-terenuri/91662": "2026-12-25T06:02:16.731Z"
+    "https://www.rabota.md/ru/locuri-de-munca/agent-vanzari-apartamente-case-terenuri/91662": "2026-12-25T06:02:16.731Z",
+    "https://staff.am/en/jobs/audit/auditor-226": "2026-12-25T07:01:56.075Z",
+    "https://www.rabota.md/ru/locuri-de-munca/tehnician-retele-de-calculatoare-si-sisteme/146937": "2026-12-25T07:01:56.075Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 43,
-  "lastRunAt": "2026-12-25T06:31:46.414Z",
+  "lastRunAt": "2026-12-25T07:01:56.075Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 47,
+      "fetched": 49,
       "matched": 0
     },
     "skillshot": {
