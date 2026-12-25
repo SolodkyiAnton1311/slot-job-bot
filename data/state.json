@@ -7029,7 +7029,10 @@
     "moldovaemployer::кассирвресторанбыстрогопитания": "2026-12-25T15:45:04.719Z",
     "moldovaemployer::buctarfastfoodtelecentru": "2026-12-25T15:45:04.719Z",
     "moldovaemployer::торговыйпредставительпопродажамкосметикидляволоссевер": "2026-12-25T15:45:04.719Z",
-    "moldovaemployer::cofetarcuexperien": "2026-12-25T16:02:02.124Z"
+    "moldovaemployer::cofetarcuexperien": "2026-12-25T16:02:02.124Z",
+    "greentubegroup::seniorbackenddeveloper": "2026-12-25T16:32:02.555Z",
+    "moldovaemployer::asistentasistentmanagerbrandfashionretail": "2026-12-25T16:32:02.556Z",
+    "moldovaemployer::funcionarnevidenamaterialeloribunurilordepozitar": "2026-12-25T16:32:02.556Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14061,16 +14064,19 @@
     "https://www.rabota.md/ru/locuri-de-munca/kassir-v-restoran-bystrogo-pitaniya/123081": "2026-12-25T15:45:04.719Z",
     "https://www.rabota.md/ru/locuri-de-munca/bucatar-fast-food-telecentru/146941": "2026-12-25T15:45:04.719Z",
     "https://www.rabota.md/ru/locuri-de-munca/torgovyy-predstavitel-po-prodazham-kosmetiki-dlya-volos-sever/138434": "2026-12-25T15:45:04.719Z",
-    "https://www.rabota.md/ru/locuri-de-munca/cofetar-cu-experienta/142288": "2026-12-25T16:02:02.124Z"
+    "https://www.rabota.md/ru/locuri-de-munca/cofetar-cu-experienta/142288": "2026-12-25T16:02:02.124Z",
+    "https://rs.linkedin.com/jobs/view/senior-backend-developer-at-greentube-group-4502679209": "2026-12-25T16:32:02.555Z",
+    "https://www.rabota.md/ru/locuri-de-munca/asistent-asistenta-manager-brand-fashion-retail/127997": "2026-12-25T16:32:02.556Z",
+    "https://www.rabota.md/ru/locuri-de-munca/functionar-in-evidenta-materialelor-si-bunurilor-depozitar/122889": "2026-12-25T16:32:02.556Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 43,
-  "lastRunAt": "2026-12-25T16:02:02.126Z",
+  "lastRunAt": "2026-12-25T16:32:02.557Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 47,
+      "fetched": 44,
       "matched": 0
     },
     "skillshot": {
@@ -14094,7 +14100,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 172,
+      "fetched": 136,
       "matched": 0
     },
     "cv_ee": {
@@ -14122,7 +14128,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 110,
       "matched": 0
     },
     "bulldogjob_pl": {
