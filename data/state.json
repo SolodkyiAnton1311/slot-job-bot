@@ -13911,10 +13911,10 @@
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 43,
-  "lastRunAt": "2026-12-25T02:01:56.705Z",
+  "lastRunAt": "2026-12-25T02:31:45.740Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 57,
+      "fetched": 60,
       "matched": 0
     },
     "skillshot": {
