@@ -7032,7 +7032,8 @@
     "moldovaemployer::cofetarcuexperien": "2026-12-25T16:02:02.124Z",
     "greentubegroup::seniorbackenddeveloper": "2026-12-25T16:32:02.555Z",
     "moldovaemployer::asistentasistentmanagerbrandfashionretail": "2026-12-25T16:32:02.556Z",
-    "moldovaemployer::funcionarnevidenamaterialeloribunurilordepozitar": "2026-12-25T16:32:02.556Z"
+    "moldovaemployer::funcionarnevidenamaterialeloribunurilordepozitar": "2026-12-25T16:32:02.556Z",
+    "ingamejobemployer::seniorunitydeveloper": "2026-12-25T17:01:52.462Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14067,16 +14068,17 @@
     "https://www.rabota.md/ru/locuri-de-munca/cofetar-cu-experienta/142288": "2026-12-25T16:02:02.124Z",
     "https://rs.linkedin.com/jobs/view/senior-backend-developer-at-greentube-group-4502679209": "2026-12-25T16:32:02.555Z",
     "https://www.rabota.md/ru/locuri-de-munca/asistent-asistenta-manager-brand-fashion-retail/127997": "2026-12-25T16:32:02.556Z",
-    "https://www.rabota.md/ru/locuri-de-munca/functionar-in-evidenta-materialelor-si-bunurilor-depozitar/122889": "2026-12-25T16:32:02.556Z"
+    "https://www.rabota.md/ru/locuri-de-munca/functionar-in-evidenta-materialelor-si-bunurilor-depozitar/122889": "2026-12-25T16:32:02.556Z",
+    "https://ingamejob.com/en/job/senior-unity-developer-256": "2026-12-25T17:01:52.462Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
-  "totalAlertsSent": 43,
-  "lastRunAt": "2026-12-25T16:32:02.557Z",
+  "totalAlertsSent": 44,
+  "lastRunAt": "2026-12-25T17:02:02.847Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 44,
+      "fetched": 57,
       "matched": 0
     },
     "skillshot": {
@@ -14085,7 +14087,7 @@
     },
     "ingamejob": {
       "fetched": 37,
-      "matched": 0
+      "matched": 1
     },
     "djinni": {
       "fetched": 149,
@@ -14100,7 +14102,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 136,
+      "fetched": 118,
       "matched": 0
     },
     "cv_ee": {
@@ -14128,7 +14130,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 110,
+      "fetched": 113,
       "matched": 0
     },
     "bulldogjob_pl": {
