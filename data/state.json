@@ -7035,7 +7035,11 @@
     "moldovaemployer::funcionarnevidenamaterialeloribunurilordepozitar": "2026-12-25T16:32:02.556Z",
     "ingamejobemployer::seniorunitydeveloper": "2026-12-25T17:01:52.462Z",
     "moldovaemployer::laborantlaborant": "2026-12-25T17:32:05.600Z",
-    "moldovaemployer::ofercurierlivrareacomenziloronline": "2026-12-25T17:32:05.601Z"
+    "moldovaemployer::ofercurierlivrareacomenziloronline": "2026-12-25T17:32:05.601Z",
+    "xsolla::seniorsoftwareengineerpaymentscreditcardalternativepayments": "2026-12-25T18:31:50.641Z",
+    "moldovaemployer::montatorasamblormobilstreni": "2026-12-25T18:31:50.643Z",
+    "moldovaemployer::managervnzripesocialmedia": "2026-12-25T18:31:50.643Z",
+    "moldovaemployer::casierconsultantlamagazin": "2026-12-25T18:31:50.643Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14073,16 +14077,20 @@
     "https://www.rabota.md/ru/locuri-de-munca/functionar-in-evidenta-materialelor-si-bunurilor-depozitar/122889": "2026-12-25T16:32:02.556Z",
     "https://ingamejob.com/en/job/senior-unity-developer-256": "2026-12-25T17:01:52.462Z",
     "https://www.rabota.md/ru/locuri-de-munca/laborant-laboranta/147437": "2026-12-25T17:32:05.600Z",
-    "https://www.rabota.md/ru/locuri-de-munca/sofer-curier-livrarea-comenzilor-online/147435": "2026-12-25T17:32:05.601Z"
+    "https://www.rabota.md/ru/locuri-de-munca/sofer-curier-livrarea-comenzilor-online/147435": "2026-12-25T17:32:05.601Z",
+    "https://rs.linkedin.com/jobs/view/senior-software-engineer-%E2%80%93-payments-credit-card-alternative-payments-at-xsolla-4395079092": "2026-12-25T18:31:50.641Z",
+    "https://www.rabota.md/ru/locuri-de-munca/montator-asamblor-mobila-straseni/116420": "2026-12-25T18:31:50.643Z",
+    "https://www.rabota.md/ru/locuri-de-munca/manager-vanzari-pe-social-media/112937": "2026-12-25T18:31:50.643Z",
+    "https://www.rabota.md/ru/locuri-de-munca/casier-consultant-la-magazin/118935": "2026-12-25T18:31:50.643Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-25T18:02:02.126Z",
+  "lastRunAt": "2026-12-25T18:31:50.643Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 55,
+      "fetched": 57,
       "matched": 0
     },
     "skillshot": {
@@ -14134,7 +14142,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 115,
       "matched": 0
     },
     "bulldogjob_pl": {
