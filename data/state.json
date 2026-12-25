@@ -6973,7 +6973,15 @@
     "moldovaemployer::tehnicianreeledecalculatoareisisteme": "2026-12-25T07:01:56.075Z",
     "atlantajournalconstitution::srmobileengineer": "2026-12-25T08:31:52.742Z",
     "hr_ge::508178": "2026-12-25T09:31:42.067Z",
-    "hr_ge::508177": "2026-12-25T09:31:42.067Z"
+    "hr_ge::508177": "2026-12-25T09:31:42.067Z",
+    "devire::modszyserwisanttelefonwmk": "2026-12-25T10:01:55.296Z",
+    "moldovaemployer::salesmanagerfreightbroker": "2026-12-25T10:01:55.296Z",
+    "moldovaemployer::callcenteroperatorenglish": "2026-12-25T10:01:55.296Z",
+    "moldovaemployer::customerservicerepresentative": "2026-12-25T10:01:55.296Z",
+    "moldovaemployer::aparatistlaprelucrareacerealelor": "2026-12-25T10:01:55.296Z",
+    "moldovaemployer::laborantculturicerealiere": "2026-12-25T10:01:55.296Z",
+    "moldovaemployer::paznicagentdesecuritate": "2026-12-25T10:01:55.296Z",
+    "moldovaemployer::dispatchfreightbroker": "2026-12-25T10:01:55.297Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13949,16 +13957,24 @@
     "https://www.rabota.md/ru/locuri-de-munca/tehnician-retele-de-calculatoare-si-sisteme/146937": "2026-12-25T07:01:56.075Z",
     "https://www.linkedin.com/jobs/view/sr-mobile-engineer-at-atlanta-journal-constitution-4481747859": "2026-12-25T08:31:52.742Z",
     "https://www.hr.ge/announcement/508178/belboi": "2026-12-25T09:31:42.067Z",
-    "https://www.hr.ge/announcement/508177/trening-dileri": "2026-12-25T09:31:42.067Z"
+    "https://www.hr.ge/announcement/508177/trening-dileri": "2026-12-25T09:31:42.067Z",
+    "https://nofluffjobs.com/job/mlodszy-serwisant-telefonow-m-k-devire-warszawa": "2026-12-25T10:01:55.296Z",
+    "https://www.rabota.md/ru/locuri-de-munca/sales-manager-freight-broker/109952": "2026-12-25T10:01:55.296Z",
+    "https://www.rabota.md/ru/locuri-de-munca/call-center-operator-english/109955": "2026-12-25T10:01:55.296Z",
+    "https://www.rabota.md/ru/locuri-de-munca/customer-service-representative/109951": "2026-12-25T10:01:55.296Z",
+    "https://www.rabota.md/ru/locuri-de-munca/aparatist-la-prelucrarea-cerealelor/139399": "2026-12-25T10:01:55.296Z",
+    "https://www.rabota.md/ru/locuri-de-munca/laborant-culturi-cerealiere/137111": "2026-12-25T10:01:55.296Z",
+    "https://www.rabota.md/ru/locuri-de-munca/paznic-agent-de-securitate/137110": "2026-12-25T10:01:55.296Z",
+    "https://www.rabota.md/ru/locuri-de-munca/dispatch-freight-broker/109180": "2026-12-25T10:01:55.297Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 43,
-  "lastRunAt": "2026-12-25T09:31:42.068Z",
+  "lastRunAt": "2026-12-25T10:01:55.297Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 55,
+      "fetched": 60,
       "matched": 0
     },
     "skillshot": {
@@ -13982,7 +13998,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 100,
+      "fetched": 125,
       "matched": 0
     },
     "cv_ee": {
@@ -14010,7 +14026,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 114,
+      "fetched": 112,
       "matched": 0
     },
     "bulldogjob_pl": {
