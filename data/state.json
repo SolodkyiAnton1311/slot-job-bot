@@ -7033,7 +7033,9 @@
     "greentubegroup::seniorbackenddeveloper": "2026-12-25T16:32:02.555Z",
     "moldovaemployer::asistentasistentmanagerbrandfashionretail": "2026-12-25T16:32:02.556Z",
     "moldovaemployer::funcionarnevidenamaterialeloribunurilordepozitar": "2026-12-25T16:32:02.556Z",
-    "ingamejobemployer::seniorunitydeveloper": "2026-12-25T17:01:52.462Z"
+    "ingamejobemployer::seniorunitydeveloper": "2026-12-25T17:01:52.462Z",
+    "moldovaemployer::laborantlaborant": "2026-12-25T17:32:05.600Z",
+    "moldovaemployer::ofercurierlivrareacomenziloronline": "2026-12-25T17:32:05.601Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14069,16 +14071,18 @@
     "https://rs.linkedin.com/jobs/view/senior-backend-developer-at-greentube-group-4502679209": "2026-12-25T16:32:02.555Z",
     "https://www.rabota.md/ru/locuri-de-munca/asistent-asistenta-manager-brand-fashion-retail/127997": "2026-12-25T16:32:02.556Z",
     "https://www.rabota.md/ru/locuri-de-munca/functionar-in-evidenta-materialelor-si-bunurilor-depozitar/122889": "2026-12-25T16:32:02.556Z",
-    "https://ingamejob.com/en/job/senior-unity-developer-256": "2026-12-25T17:01:52.462Z"
+    "https://ingamejob.com/en/job/senior-unity-developer-256": "2026-12-25T17:01:52.462Z",
+    "https://www.rabota.md/ru/locuri-de-munca/laborant-laboranta/147437": "2026-12-25T17:32:05.600Z",
+    "https://www.rabota.md/ru/locuri-de-munca/sofer-curier-livrarea-comenzilor-online/147435": "2026-12-25T17:32:05.601Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-25T17:02:02.847Z",
+  "lastRunAt": "2026-12-25T17:32:05.602Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 57,
+      "fetched": 50,
       "matched": 0
     },
     "skillshot": {
@@ -14087,7 +14091,7 @@
     },
     "ingamejob": {
       "fetched": 37,
-      "matched": 1
+      "matched": 0
     },
     "djinni": {
       "fetched": 149,
@@ -14130,7 +14134,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 113,
+      "fetched": 116,
       "matched": 0
     },
     "bulldogjob_pl": {
