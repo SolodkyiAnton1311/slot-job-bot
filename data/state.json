@@ -7011,7 +7011,14 @@
     "edgeonesolutionsspzoo::productsecurityengineerapplicationsecuritysast": "2026-12-25T13:32:00.893Z",
     "moldovaemployer::specialistrecrutaresiadaptareincalarasi": "2026-12-25T13:32:00.893Z",
     "archesolutions::sapkonsultantkasdmm": "2026-12-25T14:01:47.017Z",
-    "masterborn::middlebackenddeveloperpython": "2026-12-25T14:01:47.018Z"
+    "masterborn::middlebackenddeveloperpython": "2026-12-25T14:01:47.018Z",
+    "devire::genaiagentengineermarketing": "2026-12-25T15:01:58.516Z",
+    "devire::aidataengineer": "2026-12-25T15:01:58.516Z",
+    "devire::seniorfrontenddeveloper": "2026-12-25T15:01:58.516Z",
+    "devire::seniorcrmbusinessanalyst": "2026-12-25T15:01:58.516Z",
+    "margo::expertpythondeveloper": "2026-12-25T15:01:58.516Z",
+    "moldovaemployer::managerdeproiectfmcg": "2026-12-25T15:01:58.517Z",
+    "moldovaemployer::casierbotanica": "2026-12-25T15:01:58.517Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14025,16 +14032,23 @@
     "https://nofluffjobs.com/job/product-security-engineer-application-security-sast-edge-one-solutions-remote": "2026-12-25T13:32:00.893Z",
     "https://www.rabota.md/ru/locuri-de-munca/specialist-recrutare-si-adaptare-in-calarasi/129381": "2026-12-25T13:32:00.893Z",
     "https://nofluffjobs.com/job/sap-konsultant-ka-sd-mm-arche-solutions-warszawa": "2026-12-25T14:01:47.017Z",
-    "https://nofluffjobs.com/job/middle-backend-developer-python-masterborn-remote-1": "2026-12-25T14:01:47.018Z"
+    "https://nofluffjobs.com/job/middle-backend-developer-python-masterborn-remote-1": "2026-12-25T14:01:47.018Z",
+    "https://nofluffjobs.com/job/gen-ai-agent-engineer-marketing-devire-warszawa": "2026-12-25T15:01:58.516Z",
+    "https://nofluffjobs.com/job/ai-data-engineer-devire-warszawa": "2026-12-25T15:01:58.516Z",
+    "https://nofluffjobs.com/job/senior-frontend-developer-devire-warszawa-6": "2026-12-25T15:01:58.516Z",
+    "https://nofluffjobs.com/job/senior-crm-business-analyst-devire-warszawa": "2026-12-25T15:01:58.516Z",
+    "https://nofluffjobs.com/job/expert-python-developer-margo-warszawa": "2026-12-25T15:01:58.516Z",
+    "https://www.rabota.md/ru/locuri-de-munca/manager-de-proiect-fmcg/145392": "2026-12-25T15:01:58.517Z",
+    "https://www.rabota.md/ru/locuri-de-munca/casier-a-botanica/131974": "2026-12-25T15:01:58.517Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 43,
-  "lastRunAt": "2026-12-25T14:31:49.484Z",
+  "lastRunAt": "2026-12-25T15:01:58.519Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 58,
+      "fetched": 42,
       "matched": 0
     },
     "skillshot": {
@@ -14058,7 +14072,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 191,
+      "fetched": 52,
       "matched": 0
     },
     "cv_ee": {
@@ -14086,7 +14100,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 112,
+      "fetched": 103,
       "matched": 0
     },
     "bulldogjob_pl": {
