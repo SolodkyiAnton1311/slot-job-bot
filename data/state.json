@@ -7039,7 +7039,8 @@
     "xsolla::seniorsoftwareengineerpaymentscreditcardalternativepayments": "2026-12-25T18:31:50.641Z",
     "moldovaemployer::montatorasamblormobilstreni": "2026-12-25T18:31:50.643Z",
     "moldovaemployer::managervnzripesocialmedia": "2026-12-25T18:31:50.643Z",
-    "moldovaemployer::casierconsultantlamagazin": "2026-12-25T18:31:50.643Z"
+    "moldovaemployer::casierconsultantlamagazin": "2026-12-25T18:31:50.643Z",
+    "moldovaemployer::категорийныйменеджер": "2026-12-25T19:01:50.419Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14081,16 +14082,17 @@
     "https://rs.linkedin.com/jobs/view/senior-software-engineer-%E2%80%93-payments-credit-card-alternative-payments-at-xsolla-4395079092": "2026-12-25T18:31:50.641Z",
     "https://www.rabota.md/ru/locuri-de-munca/montator-asamblor-mobila-straseni/116420": "2026-12-25T18:31:50.643Z",
     "https://www.rabota.md/ru/locuri-de-munca/manager-vanzari-pe-social-media/112937": "2026-12-25T18:31:50.643Z",
-    "https://www.rabota.md/ru/locuri-de-munca/casier-consultant-la-magazin/118935": "2026-12-25T18:31:50.643Z"
+    "https://www.rabota.md/ru/locuri-de-munca/casier-consultant-la-magazin/118935": "2026-12-25T18:31:50.643Z",
+    "https://www.rabota.md/ru/locuri-de-munca/kategoriynyy-menedzher/139214": "2026-12-25T19:01:50.419Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-25T18:31:50.643Z",
+  "lastRunAt": "2026-12-25T19:01:50.419Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 57,
+      "fetched": 51,
       "matched": 0
     },
     "skillshot": {
@@ -14142,7 +14144,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 115,
+      "fetched": 98,
       "matched": 0
     },
     "bulldogjob_pl": {
