@@ -7044,7 +7044,9 @@
     "triband::leadgameprogrammer": "2026-12-25T20:31:43.482Z",
     "supabase::cloudplatformengineer": "2026-12-25T23:01:55.125Z",
     "resend::platformengineer": "2026-12-25T23:01:55.125Z",
-    "xsolla::securityengineeremailmessaginganddomainsecuritymidlevelsenior": "2026-12-25T23:01:55.125Z"
+    "xsolla::securityengineeremailmessaginganddomainsecuritymidlevelsenior": "2026-12-25T23:01:55.125Z",
+    "mindboxspzoo::seniorsoftwareengineerjava": "2026-12-25T23:31:49.676Z",
+    "supabase::platformengineercompute": "2026-12-25T23:31:49.676Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14091,16 +14093,18 @@
     "https://dk.linkedin.com/jobs/view/lead-game-programmer-at-triband-4474096771": "2026-12-25T20:31:43.482Z",
     "https://www.helloworld.rs/posao/Cloud-Platform-Engineer/Supabase/772698": "2026-12-25T23:01:55.125Z",
     "https://www.helloworld.rs/posao/Platform-Engineer/Resend/772697": "2026-12-25T23:01:55.125Z",
-    "https://www.helloworld.rs/posao/Security-Engineer-Email-Messaging-and-Domain-Security-Mid-level-Senior/Xsolla/772695": "2026-12-25T23:01:55.125Z"
+    "https://www.helloworld.rs/posao/Security-Engineer-Email-Messaging-and-Domain-Security-Mid-level-Senior/Xsolla/772695": "2026-12-25T23:01:55.125Z",
+    "https://nofluffjobs.com/job/senior-software-engineer-java-mindbox-krakow-2": "2026-12-25T23:31:49.676Z",
+    "https://www.helloworld.rs/posao/Platform-Engineer-Compute/Supabase/772693": "2026-12-25T23:31:49.676Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-25T23:01:55.126Z",
+  "lastRunAt": "2026-12-25T23:31:49.677Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 49,
+      "fetched": 50,
       "matched": 0
     },
     "skillshot": {
@@ -14124,7 +14128,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 135,
+      "fetched": 71,
       "matched": 0
     },
     "cv_ee": {
@@ -14160,7 +14164,7 @@
       "matched": 0
     },
     "jobsinmalta_mt": {
-      "fetched": 36,
+      "fetched": 20,
       "matched": 0
     },
     "grs_cy_mt": {
