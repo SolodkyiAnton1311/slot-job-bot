@@ -6995,7 +6995,13 @@
     "veevasystems::associateconsultantentryleveltechnologyconsultingremote": "2026-12-25T11:01:59.446Z",
     "siipolska::seniorwindowsaudioengineerfmx": "2026-12-25T11:01:59.446Z",
     "itspartner::seniorsoftwareengineer": "2026-12-25T11:31:44.386Z",
-    "xsolla::staffsoftwareengineeridentityaccessmanagement": "2026-12-25T11:31:44.388Z"
+    "xsolla::staffsoftwareengineeridentityaccessmanagement": "2026-12-25T11:31:44.388Z",
+    "linkgroup::architectplatformengineeringandazurearchitecture": "2026-12-25T12:02:16.138Z",
+    "transitiontechnologiespsc::treneraiaicoachoperacjeit": "2026-12-25T12:02:16.138Z",
+    "edgeonesolutionsspzoo::seniorfullstackdevelopergreenfieldai": "2026-12-25T12:02:16.138Z",
+    "ritscenter::ekspertkonsultantsaps4hana": "2026-12-25T12:02:16.138Z",
+    "apilia::fullstackdeveloperjavaangularmfd": "2026-12-25T12:02:16.138Z",
+    "otpbankasrbija::devopsinenjer": "2026-12-25T12:02:16.139Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13993,16 +13999,22 @@
     "https://nofluffjobs.com/job/associate-consultant-entry-level-technology-consulting-remote-veeva-systems-1": "2026-12-25T11:01:59.446Z",
     "https://nofluffjobs.com/job/senior-windows-audio-engineer-f-m-x-sii-polska-wroclaw-1": "2026-12-25T11:01:59.446Z",
     "https://kz.linkedin.com/jobs/view/senior-software-engineer-at-its-partner-4505234190": "2026-12-25T11:31:44.386Z",
-    "https://www.helloworld.rs/posao/Staff-Software-Engineer-Identity-Access-Management/Xsolla/772531": "2026-12-25T11:31:44.388Z"
+    "https://www.helloworld.rs/posao/Staff-Software-Engineer-Identity-Access-Management/Xsolla/772531": "2026-12-25T11:31:44.388Z",
+    "https://nofluffjobs.com/job/architect-platform-engineering-and-azure-architecture-link-group-remote": "2026-12-25T12:02:16.138Z",
+    "https://nofluffjobs.com/job/trener-ai-ai-coach-operacje-it-transition-technologies-psc-warszawa": "2026-12-25T12:02:16.138Z",
+    "https://nofluffjobs.com/job/senior-fullstack-developer-greenfield-ai-edge-one-solutions-krakow": "2026-12-25T12:02:16.138Z",
+    "https://nofluffjobs.com/job/ekspert-konsultant-sap-s-4hana-rits-center-warszawa": "2026-12-25T12:02:16.138Z",
+    "https://nofluffjobs.com/job/full-stack-developer-java-angular-m-f-d-apilia-poznan": "2026-12-25T12:02:16.138Z",
+    "https://www.helloworld.rs/posao/DevOps-inzenjer/OTP-banka-Srbija/772668": "2026-12-25T12:02:16.139Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 43,
-  "lastRunAt": "2026-12-25T11:31:44.389Z",
+  "lastRunAt": "2026-12-25T12:02:16.139Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 47,
+      "fetched": 41,
       "matched": 0
     },
     "skillshot": {
@@ -14026,7 +14038,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 90,
+      "fetched": 173,
       "matched": 0
     },
     "cv_ee": {
@@ -14054,7 +14066,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 113,
+      "fetched": 110,
       "matched": 0
     },
     "bulldogjob_pl": {
