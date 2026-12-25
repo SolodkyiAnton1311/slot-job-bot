@@ -6970,7 +6970,8 @@
     "moldovaemployer::energetician": "2026-12-25T06:02:16.731Z",
     "moldovaemployer::agentvanzariapartamentecaseterenuri": "2026-12-25T06:02:16.731Z",
     "staffamemployer::auditor": "2026-12-25T07:01:56.075Z",
-    "moldovaemployer::tehnicianreeledecalculatoareisisteme": "2026-12-25T07:01:56.075Z"
+    "moldovaemployer::tehnicianreeledecalculatoareisisteme": "2026-12-25T07:01:56.075Z",
+    "atlantajournalconstitution::srmobileengineer": "2026-12-25T08:31:52.742Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -13943,16 +13944,17 @@
     "https://www.rabota.md/ru/locuri-de-munca/energetician/138594": "2026-12-25T06:02:16.731Z",
     "https://www.rabota.md/ru/locuri-de-munca/agent-vanzari-apartamente-case-terenuri/91662": "2026-12-25T06:02:16.731Z",
     "https://staff.am/en/jobs/audit/auditor-226": "2026-12-25T07:01:56.075Z",
-    "https://www.rabota.md/ru/locuri-de-munca/tehnician-retele-de-calculatoare-si-sisteme/146937": "2026-12-25T07:01:56.075Z"
+    "https://www.rabota.md/ru/locuri-de-munca/tehnician-retele-de-calculatoare-si-sisteme/146937": "2026-12-25T07:01:56.075Z",
+    "https://www.linkedin.com/jobs/view/sr-mobile-engineer-at-atlanta-journal-constitution-4481747859": "2026-12-25T08:31:52.742Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 43,
-  "lastRunAt": "2026-12-25T08:02:23.235Z",
+  "lastRunAt": "2026-12-25T08:31:52.745Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 45,
+      "fetched": 49,
       "matched": 0
     },
     "skillshot": {
@@ -13976,7 +13978,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 133,
+      "fetched": 85,
       "matched": 0
     },
     "cv_ee": {
@@ -14004,7 +14006,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 106,
+      "fetched": 110,
       "matched": 0
     },
     "bulldogjob_pl": {
