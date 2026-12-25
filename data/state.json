@@ -7009,7 +7009,9 @@
     "edgeonesolutionsspzoo::pythonperformancetunerailabbranafinansowa": "2026-12-25T13:32:00.892Z",
     "edgeonesolutionsspzoo::seniorjavadeveloper": "2026-12-25T13:32:00.892Z",
     "edgeonesolutionsspzoo::productsecurityengineerapplicationsecuritysast": "2026-12-25T13:32:00.893Z",
-    "moldovaemployer::specialistrecrutaresiadaptareincalarasi": "2026-12-25T13:32:00.893Z"
+    "moldovaemployer::specialistrecrutaresiadaptareincalarasi": "2026-12-25T13:32:00.893Z",
+    "archesolutions::sapkonsultantkasdmm": "2026-12-25T14:01:47.017Z",
+    "masterborn::middlebackenddeveloperpython": "2026-12-25T14:01:47.018Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14021,16 +14023,18 @@
     "https://nofluffjobs.com/job/python-performance-tuner-ai-lab-branza-finansowa-edge-one-solutions-remote": "2026-12-25T13:32:00.892Z",
     "https://nofluffjobs.com/job/senior-java-developer-edge-one-solutions-remote": "2026-12-25T13:32:00.892Z",
     "https://nofluffjobs.com/job/product-security-engineer-application-security-sast-edge-one-solutions-remote": "2026-12-25T13:32:00.893Z",
-    "https://www.rabota.md/ru/locuri-de-munca/specialist-recrutare-si-adaptare-in-calarasi/129381": "2026-12-25T13:32:00.893Z"
+    "https://www.rabota.md/ru/locuri-de-munca/specialist-recrutare-si-adaptare-in-calarasi/129381": "2026-12-25T13:32:00.893Z",
+    "https://nofluffjobs.com/job/sap-konsultant-ka-sd-mm-arche-solutions-warszawa": "2026-12-25T14:01:47.017Z",
+    "https://nofluffjobs.com/job/middle-backend-developer-python-masterborn-remote-1": "2026-12-25T14:01:47.018Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 43,
-  "lastRunAt": "2026-12-25T13:32:00.894Z",
+  "lastRunAt": "2026-12-25T14:01:47.019Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 58,
+      "fetched": 51,
       "matched": 0
     },
     "skillshot": {
@@ -14042,7 +14046,7 @@
       "matched": 0
     },
     "djinni": {
-      "fetched": 150,
+      "fetched": 149,
       "matched": 0
     },
     "dou_ua": {
@@ -14054,7 +14058,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 172,
+      "fetched": 132,
       "matched": 0
     },
     "cv_ee": {
@@ -14082,7 +14086,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 115,
       "matched": 0
     },
     "bulldogjob_pl": {
