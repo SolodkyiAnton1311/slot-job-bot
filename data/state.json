@@ -7041,7 +7041,10 @@
     "moldovaemployer::managervnzripesocialmedia": "2026-12-25T18:31:50.643Z",
     "moldovaemployer::casierconsultantlamagazin": "2026-12-25T18:31:50.643Z",
     "moldovaemployer::категорийныйменеджер": "2026-12-25T19:01:50.419Z",
-    "triband::leadgameprogrammer": "2026-12-25T20:31:43.482Z"
+    "triband::leadgameprogrammer": "2026-12-25T20:31:43.482Z",
+    "supabase::cloudplatformengineer": "2026-12-25T23:01:55.125Z",
+    "resend::platformengineer": "2026-12-25T23:01:55.125Z",
+    "xsolla::securityengineeremailmessaginganddomainsecuritymidlevelsenior": "2026-12-25T23:01:55.125Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14085,16 +14088,19 @@
     "https://www.rabota.md/ru/locuri-de-munca/manager-vanzari-pe-social-media/112937": "2026-12-25T18:31:50.643Z",
     "https://www.rabota.md/ru/locuri-de-munca/casier-consultant-la-magazin/118935": "2026-12-25T18:31:50.643Z",
     "https://www.rabota.md/ru/locuri-de-munca/kategoriynyy-menedzher/139214": "2026-12-25T19:01:50.419Z",
-    "https://dk.linkedin.com/jobs/view/lead-game-programmer-at-triband-4474096771": "2026-12-25T20:31:43.482Z"
+    "https://dk.linkedin.com/jobs/view/lead-game-programmer-at-triband-4474096771": "2026-12-25T20:31:43.482Z",
+    "https://www.helloworld.rs/posao/Cloud-Platform-Engineer/Supabase/772698": "2026-12-25T23:01:55.125Z",
+    "https://www.helloworld.rs/posao/Platform-Engineer/Resend/772697": "2026-12-25T23:01:55.125Z",
+    "https://www.helloworld.rs/posao/Security-Engineer-Email-Messaging-and-Domain-Security-Mid-level-Senior/Xsolla/772695": "2026-12-25T23:01:55.125Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-25T22:31:44.041Z",
+  "lastRunAt": "2026-12-25T23:01:55.126Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 57,
+      "fetched": 49,
       "matched": 0
     },
     "skillshot": {
@@ -14154,11 +14160,11 @@
       "matched": 0
     },
     "jobsinmalta_mt": {
-      "fetched": 20,
+      "fetched": 36,
       "matched": 0
     },
     "grs_cy_mt": {
-      "fetched": 232,
+      "fetched": 231,
       "matched": 0
     },
     "cvbankas_lt": {
