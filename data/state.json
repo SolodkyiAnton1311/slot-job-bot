@@ -7005,7 +7005,11 @@
     "bluebinary::specjalistadsobsugiklientazmiany247": "2026-12-25T13:02:06.052Z",
     "scalo::seniortestanalyst": "2026-12-25T13:02:06.052Z",
     "devire::ekspertarchitektitfjvjm": "2026-12-25T13:02:06.052Z",
-    "flixse::seniordatascientistmarketingmeasurementcausalinferencemfd": "2026-12-25T13:02:06.052Z"
+    "flixse::seniordatascientistmarketingmeasurementcausalinferencemfd": "2026-12-25T13:02:06.052Z",
+    "edgeonesolutionsspzoo::pythonperformancetunerailabbranafinansowa": "2026-12-25T13:32:00.892Z",
+    "edgeonesolutionsspzoo::seniorjavadeveloper": "2026-12-25T13:32:00.892Z",
+    "edgeonesolutionsspzoo::productsecurityengineerapplicationsecuritysast": "2026-12-25T13:32:00.893Z",
+    "moldovaemployer::specialistrecrutaresiadaptareincalarasi": "2026-12-25T13:32:00.893Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14013,16 +14017,20 @@
     "https://nofluffjobs.com/job/specjalista-ds-obslugi-klienta-zmiany-24-7-bluebinary-remote": "2026-12-25T13:02:06.052Z",
     "https://nofluffjobs.com/job/senior-test-analyst-scalo-warszawa-1": "2026-12-25T13:02:06.052Z",
     "https://nofluffjobs.com/job/ekspert-architekt-it-fjvjm-devire-remote": "2026-12-25T13:02:06.052Z",
-    "https://nofluffjobs.com/job/senior-data-scientist-marketing-measurement-causal-inference-m-f-d-flix-se-warszawa": "2026-12-25T13:02:06.052Z"
+    "https://nofluffjobs.com/job/senior-data-scientist-marketing-measurement-causal-inference-m-f-d-flix-se-warszawa": "2026-12-25T13:02:06.052Z",
+    "https://nofluffjobs.com/job/python-performance-tuner-ai-lab-branza-finansowa-edge-one-solutions-remote": "2026-12-25T13:32:00.892Z",
+    "https://nofluffjobs.com/job/senior-java-developer-edge-one-solutions-remote": "2026-12-25T13:32:00.892Z",
+    "https://nofluffjobs.com/job/product-security-engineer-application-security-sast-edge-one-solutions-remote": "2026-12-25T13:32:00.893Z",
+    "https://www.rabota.md/ru/locuri-de-munca/specialist-recrutare-si-adaptare-in-calarasi/129381": "2026-12-25T13:32:00.893Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 43,
-  "lastRunAt": "2026-12-25T13:02:06.053Z",
+  "lastRunAt": "2026-12-25T13:32:00.894Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 41,
+      "fetched": 58,
       "matched": 0
     },
     "skillshot": {
@@ -14046,7 +14054,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 124,
+      "fetched": 172,
       "matched": 0
     },
     "cv_ee": {
@@ -14074,7 +14082,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 113,
+      "fetched": 116,
       "matched": 0
     },
     "bulldogjob_pl": {
