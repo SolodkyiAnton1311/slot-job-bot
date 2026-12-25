@@ -7001,7 +7001,11 @@
     "edgeonesolutionsspzoo::seniorfullstackdevelopergreenfieldai": "2026-12-25T12:02:16.138Z",
     "ritscenter::ekspertkonsultantsaps4hana": "2026-12-25T12:02:16.138Z",
     "apilia::fullstackdeveloperjavaangularmfd": "2026-12-25T12:02:16.138Z",
-    "otpbankasrbija::devopsinenjer": "2026-12-25T12:02:16.139Z"
+    "otpbankasrbija::devopsinenjer": "2026-12-25T12:02:16.139Z",
+    "bluebinary::specjalistadsobsugiklientazmiany247": "2026-12-25T13:02:06.052Z",
+    "scalo::seniortestanalyst": "2026-12-25T13:02:06.052Z",
+    "devire::ekspertarchitektitfjvjm": "2026-12-25T13:02:06.052Z",
+    "flixse::seniordatascientistmarketingmeasurementcausalinferencemfd": "2026-12-25T13:02:06.052Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14005,16 +14009,20 @@
     "https://nofluffjobs.com/job/senior-fullstack-developer-greenfield-ai-edge-one-solutions-krakow": "2026-12-25T12:02:16.138Z",
     "https://nofluffjobs.com/job/ekspert-konsultant-sap-s-4hana-rits-center-warszawa": "2026-12-25T12:02:16.138Z",
     "https://nofluffjobs.com/job/full-stack-developer-java-angular-m-f-d-apilia-poznan": "2026-12-25T12:02:16.138Z",
-    "https://www.helloworld.rs/posao/DevOps-inzenjer/OTP-banka-Srbija/772668": "2026-12-25T12:02:16.139Z"
+    "https://www.helloworld.rs/posao/DevOps-inzenjer/OTP-banka-Srbija/772668": "2026-12-25T12:02:16.139Z",
+    "https://nofluffjobs.com/job/specjalista-ds-obslugi-klienta-zmiany-24-7-bluebinary-remote": "2026-12-25T13:02:06.052Z",
+    "https://nofluffjobs.com/job/senior-test-analyst-scalo-warszawa-1": "2026-12-25T13:02:06.052Z",
+    "https://nofluffjobs.com/job/ekspert-architekt-it-fjvjm-devire-remote": "2026-12-25T13:02:06.052Z",
+    "https://nofluffjobs.com/job/senior-data-scientist-marketing-measurement-causal-inference-m-f-d-flix-se-warszawa": "2026-12-25T13:02:06.052Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 43,
-  "lastRunAt": "2026-12-25T12:32:00.090Z",
+  "lastRunAt": "2026-12-25T13:02:06.053Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 56,
+      "fetched": 41,
       "matched": 0
     },
     "skillshot": {
@@ -14038,7 +14046,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 118,
+      "fetched": 124,
       "matched": 0
     },
     "cv_ee": {
@@ -14066,7 +14074,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 112,
+      "fetched": 113,
       "matched": 0
     },
     "bulldogjob_pl": {
