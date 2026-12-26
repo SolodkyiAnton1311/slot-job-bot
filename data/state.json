@@ -7100,7 +7100,9 @@
     "moldovaemployer::hamalladepozitorchisinau": "2026-12-26T13:01:56.901Z",
     "moldovaemployer::managervinzaricentrusud": "2026-12-26T13:01:56.901Z",
     "moldovaemployer::hamalilaproducereormarculesti": "2026-12-26T13:01:56.901Z",
-    "moldovaemployer::contabilorchisinau": "2026-12-26T13:01:56.901Z"
+    "moldovaemployer::contabilorchisinau": "2026-12-26T13:01:56.901Z",
+    "fundacjasarigato::zdobdstypendiumtrwanabrdoprogramurelativitytechnologygrant": "2026-12-26T13:32:01.575Z",
+    "linkgroup::seniorqualityproductionsystemsspecialistlowcodeedms": "2026-12-26T13:32:01.576Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14203,16 +14205,18 @@
     "https://www.rabota.md/ru/locuri-de-munca/hamal-la-depozit-or-chisinau/137494": "2026-12-26T13:01:56.901Z",
     "https://www.rabota.md/ru/locuri-de-munca/manager-vinzari-centru-sud/116453": "2026-12-26T13:01:56.901Z",
     "https://www.rabota.md/ru/locuri-de-munca/hamali-la-producere-or-marculesti/137066": "2026-12-26T13:01:56.901Z",
-    "https://www.rabota.md/ru/locuri-de-munca/contabil-or-chisinau/146691": "2026-12-26T13:01:56.901Z"
+    "https://www.rabota.md/ru/locuri-de-munca/contabil-or-chisinau/146691": "2026-12-26T13:01:56.901Z",
+    "https://nofluffjobs.com/job/zdobadz-stypendium-trwa-nabor-do-programu-relativity-technology-grant--fundacja-sarigato-remote": "2026-12-26T13:32:01.575Z",
+    "https://nofluffjobs.com/job/senior-quality-production-systems-specialist-low-code-edms-link-group-remote": "2026-12-26T13:32:01.576Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-26T13:01:56.902Z",
+  "lastRunAt": "2026-12-26T13:32:01.577Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 48,
+      "fetched": 53,
       "matched": 0
     },
     "skillshot": {
@@ -14236,7 +14240,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 199,
+      "fetched": 211,
       "matched": 0
     },
     "cv_ee": {
@@ -14264,7 +14268,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 113,
+      "fetched": 115,
       "matched": 0
     },
     "bulldogjob_pl": {
