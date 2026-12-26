@@ -7148,7 +7148,10 @@
     "moldovaemployer::ambalatorprodusedepanificaiesgoianulnou": "2026-12-26T20:31:34.117Z",
     "maltaemployer::seniorprojectmanagersiteoperations": "2026-12-26T20:31:34.117Z",
     "over99::seniorfrontendengineer": "2026-12-26T21:01:51.399Z",
-    "maltaemployer::livemusiciansweddingsevents": "2026-12-26T21:31:35.171Z"
+    "maltaemployer::livemusiciansweddingsevents": "2026-12-26T21:31:35.171Z",
+    "maltaemployer::seniorimplementationconsultantfintech": "2026-12-26T23:31:39.198Z",
+    "maltaemployer::taxstrategycompliancespecialist": "2026-12-26T23:31:39.198Z",
+    "maltaemployer::softwaredevelopercaspnetcorewebapi": "2026-12-26T23:31:39.198Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14299,16 +14302,19 @@
     "https://www.rabota.md/ru/locuri-de-munca/ambalator-produse-de-panificatie-s-goianul-nou/120726": "2026-12-26T20:31:34.117Z",
     "https://jobsinmalta.com/job/project-management/senior-project-manager-site-operations-101943": "2026-12-26T20:31:34.117Z",
     "https://de.linkedin.com/jobs/view/senior-frontend-engineer-at-over99-4504614305": "2026-12-26T21:01:51.399Z",
-    "https://jobsinmalta.com/job/hospitality-leisure/live-musicians-weddings-events-103674": "2026-12-26T21:31:35.171Z"
+    "https://jobsinmalta.com/job/hospitality-leisure/live-musicians-weddings-events-103674": "2026-12-26T21:31:35.171Z",
+    "https://jobsinmalta.com/job/technical-infrastructure/senior-implementation-consultant-fintech-102896": "2026-12-26T23:31:39.198Z",
+    "https://jobsinmalta.com/job/accounting/tax-strategy-compliance-specialist-102852": "2026-12-26T23:31:39.198Z",
+    "https://jobsinmalta.com/job/software-development/software-developer-c-asp-net-core-web-api-102891": "2026-12-26T23:31:39.198Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-26T23:02:00.273Z",
+  "lastRunAt": "2026-12-26T23:31:39.199Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 51,
+      "fetched": 55,
       "matched": 0
     },
     "skillshot": {
@@ -14332,7 +14338,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 67,
+      "fetched": 55,
       "matched": 0
     },
     "cv_ee": {
