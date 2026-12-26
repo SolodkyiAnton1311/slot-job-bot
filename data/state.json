@@ -7067,7 +7067,13 @@
     "moldovaemployer::cursuridecrupiericuangajareulterioar": "2026-12-26T09:01:47.844Z",
     "moldovaemployer::hrspecialistontheusmarket": "2026-12-26T10:02:04.194Z",
     "moldovaemployer::managermagazinsculeni": "2026-12-26T10:02:04.194Z",
-    "moldovaemployer::recepionistmarfsmagdacesti": "2026-12-26T10:02:04.194Z"
+    "moldovaemployer::recepionistmarfsmagdacesti": "2026-12-26T10:02:04.194Z",
+    "upvanta::relexprojectmanagersupplychainretail": "2026-12-26T10:31:38.359Z",
+    "virtusa::aiqaautomationmobiletestengineer": "2026-12-26T10:31:38.359Z",
+    "neontri::seniorcryptographypkiarchitectkm": "2026-12-26T10:31:38.359Z",
+    "moldovaemployer::salesoperationsmanager": "2026-12-26T10:31:38.360Z",
+    "moldovaemployer::depozitarmagazinerorsngera": "2026-12-26T10:31:38.360Z",
+    "moldovaemployer::merchandisergamadeprodpepsivitmark": "2026-12-26T10:31:38.360Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14137,16 +14143,22 @@
     "https://www.rabota.md/ru/locuri-de-munca/cursuri-de-crupieri-cu-angajare-ulterioara/77965": "2026-12-26T09:01:47.844Z",
     "https://www.rabota.md/ru/locuri-de-munca/hr-specialist-on-the-us-market/133072": "2026-12-26T10:02:04.194Z",
     "https://www.rabota.md/ru/locuri-de-munca/manager-magazin-sculeni/38306": "2026-12-26T10:02:04.194Z",
-    "https://www.rabota.md/ru/locuri-de-munca/receptionist-marfa-s-magdacesti/96303": "2026-12-26T10:02:04.194Z"
+    "https://www.rabota.md/ru/locuri-de-munca/receptionist-marfa-s-magdacesti/96303": "2026-12-26T10:02:04.194Z",
+    "https://nofluffjobs.com/job/relex-project-manager-supply-chain-retail-upvanta-remote": "2026-12-26T10:31:38.359Z",
+    "https://nofluffjobs.com/job/ai-qa-automation-mobile-test-engineer-virtusa-krakow": "2026-12-26T10:31:38.359Z",
+    "https://nofluffjobs.com/job/senior-cryptography-pki-architect-k-m-neontri-remote": "2026-12-26T10:31:38.359Z",
+    "https://www.rabota.md/ru/locuri-de-munca/sales-operations-manager/146170": "2026-12-26T10:31:38.360Z",
+    "https://www.rabota.md/ru/locuri-de-munca/depozitar-magaziner-or-sangera/122546": "2026-12-26T10:31:38.360Z",
+    "https://www.rabota.md/ru/locuri-de-munca/merchandiser-gama-de-prod-pepsi-vitmark/113979": "2026-12-26T10:31:38.360Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-26T10:02:04.195Z",
+  "lastRunAt": "2026-12-26T10:31:38.360Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 50,
+      "fetched": 53,
       "matched": 0
     },
     "skillshot": {
@@ -14170,7 +14182,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 199,
+      "fetched": 150,
       "matched": 0
     },
     "cv_ee": {
@@ -14198,7 +14210,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 113,
+      "fetched": 108,
       "matched": 0
     },
     "bulldogjob_pl": {
