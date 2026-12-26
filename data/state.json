@@ -7104,7 +7104,16 @@
     "fundacjasarigato::zdobdstypendiumtrwanabrdoprogramurelativitytechnologygrant": "2026-12-26T13:32:01.575Z",
     "linkgroup::seniorqualityproductionsystemsspecialistlowcodeedms": "2026-12-26T13:32:01.576Z",
     "moldovaemployer::строителисварщикимонтажникиметаллическихконструкциймонтажникисэндвичпанелей": "2026-12-26T14:01:51.934Z",
-    "moldovaemployer::vnzatorconsultantmagazinorcauseniutilajepentrugospodarieinstrumenteelectrice": "2026-12-26T14:01:51.934Z"
+    "moldovaemployer::vnzatorconsultantmagazinorcauseniutilajepentrugospodarieinstrumenteelectrice": "2026-12-26T14:01:51.934Z",
+    "lingaro::powerplatformdeveloper": "2026-12-26T14:55:36.455Z",
+    "spyrosoft::fullstackdeveloperangularnet": "2026-12-26T14:55:36.455Z",
+    "ritscenter::seniorbusinessanalystproduktyinwestycyjnemifidii": "2026-12-26T14:55:36.455Z",
+    "scalo::seniorlinuxplatformengineer": "2026-12-26T14:55:36.455Z",
+    "scalo::dataengineerpythonpyspark": "2026-12-26T14:55:36.455Z",
+    "devire::aiapplieddatascientist": "2026-12-26T14:55:36.455Z",
+    "kahootpolandspkazograniczonodpowiedzialnoci::mobileqatester": "2026-12-26T14:55:36.455Z",
+    "moldovaemployer::посудомойщицаfm2человека": "2026-12-26T14:55:36.456Z",
+    "moldovaemployer::поварнагорячийцех": "2026-12-26T14:55:36.456Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14211,16 +14220,25 @@
     "https://nofluffjobs.com/job/zdobadz-stypendium-trwa-nabor-do-programu-relativity-technology-grant--fundacja-sarigato-remote": "2026-12-26T13:32:01.575Z",
     "https://nofluffjobs.com/job/senior-quality-production-systems-specialist-low-code-edms-link-group-remote": "2026-12-26T13:32:01.576Z",
     "https://www.rabota.md/ru/locuri-de-munca/stroiteli-svarschiki-montazhniki-metallicheskih-konstrukciy-montazhniki-sendvich-paneley/107951": "2026-12-26T14:01:51.934Z",
-    "https://www.rabota.md/ru/locuri-de-munca/vanzator-consultant-magazin-or-causeni-utilaje-pentru-gospodarie-instrumente-electrice/130990": "2026-12-26T14:01:51.934Z"
+    "https://www.rabota.md/ru/locuri-de-munca/vanzator-consultant-magazin-or-causeni-utilaje-pentru-gospodarie-instrumente-electrice/130990": "2026-12-26T14:01:51.934Z",
+    "https://nofluffjobs.com/job/power-platform-developer-lingaro-remote-4": "2026-12-26T14:55:36.455Z",
+    "https://nofluffjobs.com/job/fullstack-developer-angular-net-spyrosoft-wroclaw": "2026-12-26T14:55:36.455Z",
+    "https://nofluffjobs.com/job/senior-business-analyst-produkty-inwestycyjne-mifid-ii-rits-center-warszawa": "2026-12-26T14:55:36.455Z",
+    "https://nofluffjobs.com/job/senior-linux-platform-engineer-scalo-krakow": "2026-12-26T14:55:36.455Z",
+    "https://nofluffjobs.com/job/data-engineer-python-pyspark-scalo-gdynia-1": "2026-12-26T14:55:36.455Z",
+    "https://nofluffjobs.com/job/ai-applied-data-scientist-devire-warszawa": "2026-12-26T14:55:36.455Z",
+    "https://nofluffjobs.com/job/mobile-qa-tester-kahoot-poland-spolka-z-ograniczona-odpowiedzialnoscia-wroclaw": "2026-12-26T14:55:36.455Z",
+    "https://www.rabota.md/ru/locuri-de-munca/posudomoyschica-f-m-2-cheloveka/101988": "2026-12-26T14:55:36.456Z",
+    "https://www.rabota.md/ru/locuri-de-munca/povar-na-goryachiy-ceh/116722": "2026-12-26T14:55:36.456Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-26T14:31:48.566Z",
+  "lastRunAt": "2026-12-26T14:55:36.456Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 53,
+      "fetched": 58,
       "matched": 0
     },
     "skillshot": {
@@ -14244,7 +14262,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 270,
+      "fetched": 169,
       "matched": 0
     },
     "cv_ee": {
@@ -14272,7 +14290,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 114,
+      "fetched": 99,
       "matched": 0
     },
     "bulldogjob_pl": {
