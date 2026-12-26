@@ -7073,7 +7073,12 @@
     "neontri::seniorcryptographypkiarchitectkm": "2026-12-26T10:31:38.359Z",
     "moldovaemployer::salesoperationsmanager": "2026-12-26T10:31:38.360Z",
     "moldovaemployer::depozitarmagazinerorsngera": "2026-12-26T10:31:38.360Z",
-    "moldovaemployer::merchandisergamadeprodpepsivitmark": "2026-12-26T10:31:38.360Z"
+    "moldovaemployer::merchandisergamadeprodpepsivitmark": "2026-12-26T10:31:38.360Z",
+    "devire::aiplatformdeploymentengineer": "2026-12-26T11:02:02.227Z",
+    "falckdigitaltechnology::businessanalyst": "2026-12-26T11:02:02.227Z",
+    "moldovaemployer::buctaref": "2026-12-26T11:02:02.228Z",
+    "moldovaemployer::vnztorconsultantmagazinzoo": "2026-12-26T11:02:02.228Z",
+    "moldovaemployer::продавецконсультантвзоомагазинцентрботаникателецентр": "2026-12-26T11:02:02.228Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14149,16 +14154,21 @@
     "https://nofluffjobs.com/job/senior-cryptography-pki-architect-k-m-neontri-remote": "2026-12-26T10:31:38.359Z",
     "https://www.rabota.md/ru/locuri-de-munca/sales-operations-manager/146170": "2026-12-26T10:31:38.360Z",
     "https://www.rabota.md/ru/locuri-de-munca/depozitar-magaziner-or-sangera/122546": "2026-12-26T10:31:38.360Z",
-    "https://www.rabota.md/ru/locuri-de-munca/merchandiser-gama-de-prod-pepsi-vitmark/113979": "2026-12-26T10:31:38.360Z"
+    "https://www.rabota.md/ru/locuri-de-munca/merchandiser-gama-de-prod-pepsi-vitmark/113979": "2026-12-26T10:31:38.360Z",
+    "https://nofluffjobs.com/job/ai-platform-deployment-engineer-devire-warszawa": "2026-12-26T11:02:02.227Z",
+    "https://nofluffjobs.com/job/business-analyst-falck-digital-technology-warszawa": "2026-12-26T11:02:02.227Z",
+    "https://www.rabota.md/ru/locuri-de-munca/bucatar-sef/123596": "2026-12-26T11:02:02.228Z",
+    "https://www.rabota.md/ru/locuri-de-munca/vanzator-consultant-magazin-zoo/70072": "2026-12-26T11:02:02.228Z",
+    "https://www.rabota.md/ru/locuri-de-munca/prodavec-konsultant-v-zoomagazin-centr-botanika-telecentr/69997": "2026-12-26T11:02:02.228Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-26T10:31:38.360Z",
+  "lastRunAt": "2026-12-26T11:02:02.228Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 53,
+      "fetched": 48,
       "matched": 0
     },
     "skillshot": {
@@ -14182,7 +14192,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 150,
+      "fetched": 79,
       "matched": 0
     },
     "cv_ee": {
@@ -14210,7 +14220,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 108,
+      "fetched": 104,
       "matched": 0
     },
     "bulldogjob_pl": {
