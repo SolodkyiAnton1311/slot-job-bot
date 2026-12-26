@@ -7046,7 +7046,8 @@
     "resend::platformengineer": "2026-12-25T23:01:55.125Z",
     "xsolla::securityengineeremailmessaginganddomainsecuritymidlevelsenior": "2026-12-25T23:01:55.125Z",
     "mindboxspzoo::seniorsoftwareengineerjava": "2026-12-25T23:31:49.676Z",
-    "supabase::platformengineercompute": "2026-12-25T23:31:49.676Z"
+    "supabase::platformengineercompute": "2026-12-25T23:31:49.676Z",
+    "etsdidacticgmbh::vrxrunityentwicklermwd": "2026-12-26T00:02:22.963Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14095,16 +14096,17 @@
     "https://www.helloworld.rs/posao/Platform-Engineer/Resend/772697": "2026-12-25T23:01:55.125Z",
     "https://www.helloworld.rs/posao/Security-Engineer-Email-Messaging-and-Domain-Security-Mid-level-Senior/Xsolla/772695": "2026-12-25T23:01:55.125Z",
     "https://nofluffjobs.com/job/senior-software-engineer-java-mindbox-krakow-2": "2026-12-25T23:31:49.676Z",
-    "https://www.helloworld.rs/posao/Platform-Engineer-Compute/Supabase/772693": "2026-12-25T23:31:49.676Z"
+    "https://www.helloworld.rs/posao/Platform-Engineer-Compute/Supabase/772693": "2026-12-25T23:31:49.676Z",
+    "https://de.linkedin.com/jobs/view/vr-xr-unity-entwickler-m-w-d-at-ets-didactic-gmbh-4506361849": "2026-12-26T00:02:22.963Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-25T23:31:49.677Z",
+  "lastRunAt": "2026-12-26T00:02:22.966Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 50,
+      "fetched": 52,
       "matched": 0
     },
     "skillshot": {
@@ -14128,15 +14130,15 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 71,
+      "fetched": 70,
       "matched": 0
     },
     "cv_ee": {
-      "fetched": 12,
+      "fetched": 11,
       "matched": 0
     },
     "cv_lv": {
-      "fetched": 19,
+      "fetched": 18,
       "matched": 0
     },
     "cv_lt": {
