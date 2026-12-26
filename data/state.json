@@ -7048,7 +7048,10 @@
     "mindboxspzoo::seniorsoftwareengineerjava": "2026-12-25T23:31:49.676Z",
     "supabase::platformengineercompute": "2026-12-25T23:31:49.676Z",
     "etsdidacticgmbh::vrxrunityentwicklermwd": "2026-12-26T00:02:22.963Z",
-    "moldovaemployer::casiernmagazinulenterororhei": "2026-12-26T06:31:47.171Z"
+    "moldovaemployer::casiernmagazinulenterororhei": "2026-12-26T06:31:47.171Z",
+    "moldovaemployer::consultantvnzriorangeoroldneti": "2026-12-26T07:31:39.363Z",
+    "moldovaemployer::consultantvnzriorangeoraneniinoi": "2026-12-26T07:31:39.363Z",
+    "moldovaemployer::consultantvnzriorangeorfleti": "2026-12-26T07:31:39.363Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14099,16 +14102,19 @@
     "https://nofluffjobs.com/job/senior-software-engineer-java-mindbox-krakow-2": "2026-12-25T23:31:49.676Z",
     "https://www.helloworld.rs/posao/Platform-Engineer-Compute/Supabase/772693": "2026-12-25T23:31:49.676Z",
     "https://de.linkedin.com/jobs/view/vr-xr-unity-entwickler-m-w-d-at-ets-didactic-gmbh-4506361849": "2026-12-26T00:02:22.963Z",
-    "https://www.rabota.md/ru/locuri-de-munca/casiera-in-magazinul-enter-or-orhei/147372": "2026-12-26T06:31:47.171Z"
+    "https://www.rabota.md/ru/locuri-de-munca/casiera-in-magazinul-enter-or-orhei/147372": "2026-12-26T06:31:47.171Z",
+    "https://www.rabota.md/ru/locuri-de-munca/consultant-a-vanzari-orange-or-soldanesti/144381": "2026-12-26T07:31:39.363Z",
+    "https://www.rabota.md/ru/locuri-de-munca/consultant-a-vanzari-orange-or-anenii-noi/137445": "2026-12-26T07:31:39.363Z",
+    "https://www.rabota.md/ru/locuri-de-munca/consultant-a-vanzari-orange-or-falesti/143342": "2026-12-26T07:31:39.363Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-26T07:01:51.601Z",
+  "lastRunAt": "2026-12-26T07:31:39.363Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 48,
+      "fetched": 52,
       "matched": 0
     },
     "skillshot": {
@@ -14132,7 +14138,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 132,
+      "fetched": 164,
       "matched": 0
     },
     "cv_ee": {
