@@ -7064,7 +7064,10 @@
     "moldovaemployer::chelneriechelneri": "2026-12-26T09:01:47.844Z",
     "moldovaemployer::sculptorfigurinepastadezahar": "2026-12-26T09:01:47.844Z",
     "moldovaemployer::крупьесопытомработы": "2026-12-26T09:01:47.844Z",
-    "moldovaemployer::cursuridecrupiericuangajareulterioar": "2026-12-26T09:01:47.844Z"
+    "moldovaemployer::cursuridecrupiericuangajareulterioar": "2026-12-26T09:01:47.844Z",
+    "moldovaemployer::hrspecialistontheusmarket": "2026-12-26T10:02:04.194Z",
+    "moldovaemployer::managermagazinsculeni": "2026-12-26T10:02:04.194Z",
+    "moldovaemployer::recepionistmarfsmagdacesti": "2026-12-26T10:02:04.194Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14131,13 +14134,16 @@
     "https://www.rabota.md/ru/locuri-de-munca/chelnerite-chelneri/51755": "2026-12-26T09:01:47.844Z",
     "https://www.rabota.md/ru/locuri-de-munca/sculptor-figurine-pasta-de-zahar/43961": "2026-12-26T09:01:47.844Z",
     "https://www.rabota.md/ru/locuri-de-munca/krupe-s-opytom-raboty/36674": "2026-12-26T09:01:47.844Z",
-    "https://www.rabota.md/ru/locuri-de-munca/cursuri-de-crupieri-cu-angajare-ulterioara/77965": "2026-12-26T09:01:47.844Z"
+    "https://www.rabota.md/ru/locuri-de-munca/cursuri-de-crupieri-cu-angajare-ulterioara/77965": "2026-12-26T09:01:47.844Z",
+    "https://www.rabota.md/ru/locuri-de-munca/hr-specialist-on-the-us-market/133072": "2026-12-26T10:02:04.194Z",
+    "https://www.rabota.md/ru/locuri-de-munca/manager-magazin-sculeni/38306": "2026-12-26T10:02:04.194Z",
+    "https://www.rabota.md/ru/locuri-de-munca/receptionist-marfa-s-magdacesti/96303": "2026-12-26T10:02:04.194Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-26T09:31:45.435Z",
+  "lastRunAt": "2026-12-26T10:02:04.195Z",
   "lastRunStats": {
     "linkedin": {
       "fetched": 50,
@@ -14164,7 +14170,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 77,
+      "fetched": 199,
       "matched": 0
     },
     "cv_ee": {
@@ -14192,7 +14198,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 113,
       "matched": 0
     },
     "bulldogjob_pl": {
