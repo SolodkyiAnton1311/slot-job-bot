@@ -7132,7 +7132,13 @@
     "maltaemployer::treasuryaccountantgroupofcompanies": "2026-12-26T18:31:45.369Z",
     "maltaemployer::maintenancetechnicianitalianspeaking": "2026-12-26T18:31:45.369Z",
     "maltaemployer::headofficeaccountgeneralist": "2026-12-26T18:31:45.369Z",
-    "maltaemployer::netdevelopererpsolutions": "2026-12-26T18:31:45.369Z"
+    "maltaemployer::netdevelopererpsolutions": "2026-12-26T18:31:45.369Z",
+    "moldovaemployer::vnztorconsultanttelefoanealodela15000leichiinu": "2026-12-26T19:26:52.108Z",
+    "moldovaemployer::vnztorconsultantalodela12000pnla15000leibli": "2026-12-26T19:26:52.108Z",
+    "moldovaemployer::vnztorconsultantdela15000leimagazinonlinealo": "2026-12-26T19:26:52.108Z",
+    "moldovaemployer::vnztorconsultantalodela15000leichiinu": "2026-12-26T19:26:52.108Z",
+    "maltaemployer::deputymaintenancemanager": "2026-12-26T19:26:52.108Z",
+    "maltaemployer::realestateassociatelawyer": "2026-12-26T19:26:52.108Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14267,16 +14273,22 @@
     "https://jobsinmalta.com/job/banking/treasury-accountant-group-of-companies-101915": "2026-12-26T18:31:45.369Z",
     "https://jobsinmalta.com/job/skilled-work/maintenance-technician-italian-speaking-102894": "2026-12-26T18:31:45.369Z",
     "https://jobsinmalta.com/job/accounting/head-office-account-generalist-102864": "2026-12-26T18:31:45.369Z",
-    "https://jobsinmalta.com/job/software-development/net-developer-erp-solutions-102890": "2026-12-26T18:31:45.369Z"
+    "https://jobsinmalta.com/job/software-development/net-developer-erp-solutions-102890": "2026-12-26T18:31:45.369Z",
+    "https://www.rabota.md/ru/locuri-de-munca/vanzator-consultant-telefoane-alo-de-la-15-000-lei-chisinau/51999": "2026-12-26T19:26:52.108Z",
+    "https://www.rabota.md/ru/locuri-de-munca/vanzator-consultant-alo-de-la-12-000-pana-la-15-000-lei-balti/103365": "2026-12-26T19:26:52.108Z",
+    "https://www.rabota.md/ru/locuri-de-munca/vanzator-consultant-de-la-15-000-lei-magazin-online-alo/145774": "2026-12-26T19:26:52.108Z",
+    "https://www.rabota.md/ru/locuri-de-munca/vanzator-consultant-alo-de-la-15-000-lei-chisinau/99052": "2026-12-26T19:26:52.108Z",
+    "https://jobsinmalta.com/job/engineering/deputy-maintenance-manager-101919": "2026-12-26T19:26:52.108Z",
+    "https://jobsinmalta.com/job/legal/real-estate-associate-lawyer-101908": "2026-12-26T19:26:52.108Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-26T19:02:14.431Z",
+  "lastRunAt": "2026-12-26T19:26:52.108Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 40,
+      "fetched": 51,
       "matched": 0
     },
     "skillshot": {
@@ -14328,7 +14340,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 89,
+      "fetched": 113,
       "matched": 0
     },
     "bulldogjob_pl": {
