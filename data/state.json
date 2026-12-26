@@ -7092,7 +7092,8 @@
     "moldovaemployer::технологпроектировщикмебелибазисмебельщик": "2026-12-26T11:31:44.004Z",
     "moldovaemployer::managervanzarimobila": "2026-12-26T11:31:44.004Z",
     "iteamly::seniornetsoftwareengineer": "2026-12-26T12:02:00.261Z",
-    "moldovaemployer::reprezentantvnzrib2bprodusefrzahr": "2026-12-26T12:02:00.262Z"
+    "moldovaemployer::reprezentantvnzrib2bprodusefrzahr": "2026-12-26T12:02:00.262Z",
+    "motorolasolutionssystemspolska::coupabusinesssystemsanalystprocuretopayp2p": "2026-12-26T12:31:41.331Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14187,16 +14188,17 @@
     "https://www.rabota.md/ru/locuri-de-munca/tehnolog-proektirovschik-mebeli-bazis-mebelschik/134170": "2026-12-26T11:31:44.004Z",
     "https://www.rabota.md/ru/locuri-de-munca/manager-vanzari-mobila/132840": "2026-12-26T11:31:44.004Z",
     "https://nofluffjobs.com/job/senior-net-software-engineer-iteamly-krakow-2": "2026-12-26T12:02:00.261Z",
-    "https://www.rabota.md/ru/locuri-de-munca/reprezentant-vanzari-b2b-produse-fara-zahar/143195": "2026-12-26T12:02:00.262Z"
+    "https://www.rabota.md/ru/locuri-de-munca/reprezentant-vanzari-b2b-produse-fara-zahar/143195": "2026-12-26T12:02:00.262Z",
+    "https://nofluffjobs.com/job/coupa-business-systems-analyst-procure-to-pay-p2p-motorola-solutions-systems-polska-krakow": "2026-12-26T12:31:41.331Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-26T12:02:00.263Z",
+  "lastRunAt": "2026-12-26T12:31:41.332Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 48,
+      "fetched": 49,
       "matched": 0
     },
     "skillshot": {
@@ -14208,7 +14210,7 @@
       "matched": 0
     },
     "djinni": {
-      "fetched": 147,
+      "fetched": 146,
       "matched": 0
     },
     "dou_ua": {
@@ -14220,7 +14222,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 176,
+      "fetched": 127,
       "matched": 0
     },
     "cv_ee": {
@@ -14248,7 +14250,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 113,
       "matched": 0
     },
     "bulldogjob_pl": {
