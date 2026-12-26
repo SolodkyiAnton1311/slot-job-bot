@@ -7116,7 +7116,10 @@
     "moldovaemployer::поварнагорячийцех": "2026-12-26T14:55:36.456Z",
     "ideamotive::embeddeddeveloperccstm32freertosmedtech": "2026-12-26T15:31:52.219Z",
     "ideamotive::firmwareengineerstm32urzdzeniemedycznenarynku": "2026-12-26T16:02:00.262Z",
-    "ideamotive::embeddedcdeveloperdetektywbugwwfirmwaremedycznym": "2026-12-26T16:02:00.262Z"
+    "ideamotive::embeddedcdeveloperdetektywbugwwfirmwaremedycznym": "2026-12-26T16:02:00.262Z",
+    "maltaemployer::payrollanalystfrenchpayroll": "2026-12-26T16:31:55.513Z",
+    "maltaemployer::flooringinstallercarpetingparquet": "2026-12-26T16:31:55.513Z",
+    "maltaemployer::medicaldoctor": "2026-12-26T16:31:55.513Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14235,16 +14238,19 @@
     "https://www.rabota.md/ru/locuri-de-munca/povar-na-goryachiy-ceh/116722": "2026-12-26T14:55:36.456Z",
     "https://nofluffjobs.com/job/embedded-developer-c-c-stm32-freertos-medtech-ideamotive-warszawa": "2026-12-26T15:31:52.219Z",
     "https://nofluffjobs.com/job/firmware-engineer-stm32-urzadzenie-medyczne-na-rynku-ideamotive-warszawa": "2026-12-26T16:02:00.262Z",
-    "https://nofluffjobs.com/job/embedded-c-developer-detektyw-bugow-w-firmware-medycznym-ideamotive-warszawa": "2026-12-26T16:02:00.262Z"
+    "https://nofluffjobs.com/job/embedded-c-developer-detektyw-bugow-w-firmware-medycznym-ideamotive-warszawa": "2026-12-26T16:02:00.262Z",
+    "https://jobsinmalta.com/job/human-resources/payroll-analyst-french-payroll-101897": "2026-12-26T16:31:55.513Z",
+    "https://jobsinmalta.com/job/skilled-work/flooring-installer-carpeting-parquet-101895": "2026-12-26T16:31:55.513Z",
+    "https://jobsinmalta.com/job/health-fitness/medical-doctor-101896": "2026-12-26T16:31:55.513Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-26T16:02:00.263Z",
+  "lastRunAt": "2026-12-26T16:31:55.514Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 48,
+      "fetched": 50,
       "matched": 0
     },
     "skillshot": {
@@ -14268,7 +14274,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 226,
+      "fetched": 209,
       "matched": 0
     },
     "cv_ee": {
@@ -14296,7 +14302,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 113,
+      "fetched": 112,
       "matched": 0
     },
     "bulldogjob_pl": {
