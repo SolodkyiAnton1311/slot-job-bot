@@ -7114,7 +7114,9 @@
     "kahootpolandspkazograniczonodpowiedzialnoci::mobileqatester": "2026-12-26T14:55:36.455Z",
     "moldovaemployer::посудомойщицаfm2человека": "2026-12-26T14:55:36.456Z",
     "moldovaemployer::поварнагорячийцех": "2026-12-26T14:55:36.456Z",
-    "ideamotive::embeddeddeveloperccstm32freertosmedtech": "2026-12-26T15:31:52.219Z"
+    "ideamotive::embeddeddeveloperccstm32freertosmedtech": "2026-12-26T15:31:52.219Z",
+    "ideamotive::firmwareengineerstm32urzdzeniemedycznenarynku": "2026-12-26T16:02:00.262Z",
+    "ideamotive::embeddedcdeveloperdetektywbugwwfirmwaremedycznym": "2026-12-26T16:02:00.262Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14231,16 +14233,18 @@
     "https://nofluffjobs.com/job/mobile-qa-tester-kahoot-poland-spolka-z-ograniczona-odpowiedzialnoscia-wroclaw": "2026-12-26T14:55:36.455Z",
     "https://www.rabota.md/ru/locuri-de-munca/posudomoyschica-f-m-2-cheloveka/101988": "2026-12-26T14:55:36.456Z",
     "https://www.rabota.md/ru/locuri-de-munca/povar-na-goryachiy-ceh/116722": "2026-12-26T14:55:36.456Z",
-    "https://nofluffjobs.com/job/embedded-developer-c-c-stm32-freertos-medtech-ideamotive-warszawa": "2026-12-26T15:31:52.219Z"
+    "https://nofluffjobs.com/job/embedded-developer-c-c-stm32-freertos-medtech-ideamotive-warszawa": "2026-12-26T15:31:52.219Z",
+    "https://nofluffjobs.com/job/firmware-engineer-stm32-urzadzenie-medyczne-na-rynku-ideamotive-warszawa": "2026-12-26T16:02:00.262Z",
+    "https://nofluffjobs.com/job/embedded-c-developer-detektyw-bugow-w-firmware-medycznym-ideamotive-warszawa": "2026-12-26T16:02:00.262Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-26T15:31:52.220Z",
+  "lastRunAt": "2026-12-26T16:02:00.263Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 57,
+      "fetched": 48,
       "matched": 0
     },
     "skillshot": {
@@ -14264,7 +14268,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 232,
+      "fetched": 226,
       "matched": 0
     },
     "cv_ee": {
@@ -14292,7 +14296,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 114,
+      "fetched": 113,
       "matched": 0
     },
     "bulldogjob_pl": {
