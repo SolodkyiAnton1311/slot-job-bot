@@ -14311,7 +14311,7 @@
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-26T23:31:39.199Z",
+  "lastRunAt": "2026-12-26T23:41:47.237Z",
   "lastRunStats": {
     "linkedin": {
       "fetched": 55,
