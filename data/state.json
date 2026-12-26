@@ -7102,7 +7102,9 @@
     "moldovaemployer::hamalilaproducereormarculesti": "2026-12-26T13:01:56.901Z",
     "moldovaemployer::contabilorchisinau": "2026-12-26T13:01:56.901Z",
     "fundacjasarigato::zdobdstypendiumtrwanabrdoprogramurelativitytechnologygrant": "2026-12-26T13:32:01.575Z",
-    "linkgroup::seniorqualityproductionsystemsspecialistlowcodeedms": "2026-12-26T13:32:01.576Z"
+    "linkgroup::seniorqualityproductionsystemsspecialistlowcodeedms": "2026-12-26T13:32:01.576Z",
+    "moldovaemployer::строителисварщикимонтажникиметаллическихконструкциймонтажникисэндвичпанелей": "2026-12-26T14:01:51.934Z",
+    "moldovaemployer::vnzatorconsultantmagazinorcauseniutilajepentrugospodarieinstrumenteelectrice": "2026-12-26T14:01:51.934Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14207,13 +14209,15 @@
     "https://www.rabota.md/ru/locuri-de-munca/hamali-la-producere-or-marculesti/137066": "2026-12-26T13:01:56.901Z",
     "https://www.rabota.md/ru/locuri-de-munca/contabil-or-chisinau/146691": "2026-12-26T13:01:56.901Z",
     "https://nofluffjobs.com/job/zdobadz-stypendium-trwa-nabor-do-programu-relativity-technology-grant--fundacja-sarigato-remote": "2026-12-26T13:32:01.575Z",
-    "https://nofluffjobs.com/job/senior-quality-production-systems-specialist-low-code-edms-link-group-remote": "2026-12-26T13:32:01.576Z"
+    "https://nofluffjobs.com/job/senior-quality-production-systems-specialist-low-code-edms-link-group-remote": "2026-12-26T13:32:01.576Z",
+    "https://www.rabota.md/ru/locuri-de-munca/stroiteli-svarschiki-montazhniki-metallicheskih-konstrukciy-montazhniki-sendvich-paneley/107951": "2026-12-26T14:01:51.934Z",
+    "https://www.rabota.md/ru/locuri-de-munca/vanzator-consultant-magazin-or-causeni-utilaje-pentru-gospodarie-instrumente-electrice/130990": "2026-12-26T14:01:51.934Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-26T13:32:01.577Z",
+  "lastRunAt": "2026-12-26T14:01:51.935Z",
   "lastRunStats": {
     "linkedin": {
       "fetched": 53,
@@ -14240,7 +14244,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 211,
+      "fetched": 135,
       "matched": 0
     },
     "cv_ee": {
@@ -14268,7 +14272,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 115,
+      "fetched": 112,
       "matched": 0
     },
     "bulldogjob_pl": {
