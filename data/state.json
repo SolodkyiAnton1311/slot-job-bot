@@ -7147,7 +7147,8 @@
     "moldovaemployer::ambalatorprodusedincarnesgoianulnou": "2026-12-26T20:31:34.117Z",
     "moldovaemployer::ambalatorprodusedepanificaiesgoianulnou": "2026-12-26T20:31:34.117Z",
     "maltaemployer::seniorprojectmanagersiteoperations": "2026-12-26T20:31:34.117Z",
-    "over99::seniorfrontendengineer": "2026-12-26T21:01:51.399Z"
+    "over99::seniorfrontendengineer": "2026-12-26T21:01:51.399Z",
+    "maltaemployer::livemusiciansweddingsevents": "2026-12-26T21:31:35.171Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14297,16 +14298,17 @@
     "https://www.rabota.md/ru/locuri-de-munca/ambalator-produse-din-carne-s-goianul-nou/120723": "2026-12-26T20:31:34.117Z",
     "https://www.rabota.md/ru/locuri-de-munca/ambalator-produse-de-panificatie-s-goianul-nou/120726": "2026-12-26T20:31:34.117Z",
     "https://jobsinmalta.com/job/project-management/senior-project-manager-site-operations-101943": "2026-12-26T20:31:34.117Z",
-    "https://de.linkedin.com/jobs/view/senior-frontend-engineer-at-over99-4504614305": "2026-12-26T21:01:51.399Z"
+    "https://de.linkedin.com/jobs/view/senior-frontend-engineer-at-over99-4504614305": "2026-12-26T21:01:51.399Z",
+    "https://jobsinmalta.com/job/hospitality-leisure/live-musicians-weddings-events-103674": "2026-12-26T21:31:35.171Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-26T21:01:51.401Z",
+  "lastRunAt": "2026-12-26T21:31:35.171Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 58,
+      "fetched": 44,
       "matched": 0
     },
     "skillshot": {
@@ -14358,7 +14360,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 107,
+      "fetched": 111,
       "matched": 0
     },
     "bulldogjob_pl": {
