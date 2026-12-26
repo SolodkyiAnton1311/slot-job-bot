@@ -7146,7 +7146,8 @@
     "moldovaemployer::backofficespecialisthvacsystems": "2026-12-26T20:02:08.361Z",
     "moldovaemployer::ambalatorprodusedincarnesgoianulnou": "2026-12-26T20:31:34.117Z",
     "moldovaemployer::ambalatorprodusedepanificaiesgoianulnou": "2026-12-26T20:31:34.117Z",
-    "maltaemployer::seniorprojectmanagersiteoperations": "2026-12-26T20:31:34.117Z"
+    "maltaemployer::seniorprojectmanagersiteoperations": "2026-12-26T20:31:34.117Z",
+    "over99::seniorfrontendengineer": "2026-12-26T21:01:51.399Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14295,16 +14296,17 @@
     "https://www.rabota.md/ru/locuri-de-munca/back-office-specialist-hvac-systems/133872": "2026-12-26T20:02:08.361Z",
     "https://www.rabota.md/ru/locuri-de-munca/ambalator-produse-din-carne-s-goianul-nou/120723": "2026-12-26T20:31:34.117Z",
     "https://www.rabota.md/ru/locuri-de-munca/ambalator-produse-de-panificatie-s-goianul-nou/120726": "2026-12-26T20:31:34.117Z",
-    "https://jobsinmalta.com/job/project-management/senior-project-manager-site-operations-101943": "2026-12-26T20:31:34.117Z"
+    "https://jobsinmalta.com/job/project-management/senior-project-manager-site-operations-101943": "2026-12-26T20:31:34.117Z",
+    "https://de.linkedin.com/jobs/view/senior-frontend-engineer-at-over99-4504614305": "2026-12-26T21:01:51.399Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-26T20:31:34.118Z",
+  "lastRunAt": "2026-12-26T21:01:51.401Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 53,
+      "fetched": 58,
       "matched": 0
     },
     "skillshot": {
@@ -14328,7 +14330,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 72,
+      "fetched": 69,
       "matched": 0
     },
     "cv_ee": {
@@ -14356,7 +14358,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 109,
+      "fetched": 107,
       "matched": 0
     },
     "bulldogjob_pl": {
