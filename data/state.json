@@ -7119,7 +7119,10 @@
     "ideamotive::embeddedcdeveloperdetektywbugwwfirmwaremedycznym": "2026-12-26T16:02:00.262Z",
     "maltaemployer::payrollanalystfrenchpayroll": "2026-12-26T16:31:55.513Z",
     "maltaemployer::flooringinstallercarpetingparquet": "2026-12-26T16:31:55.513Z",
-    "maltaemployer::medicaldoctor": "2026-12-26T16:31:55.513Z"
+    "maltaemployer::medicaldoctor": "2026-12-26T16:31:55.513Z",
+    "maltaemployer::eudigitalregulationspecialist": "2026-12-26T17:31:53.437Z",
+    "maltaemployer::humanresourcesexecutivemaltesespeaking": "2026-12-26T17:31:53.437Z",
+    "maltaemployer::headofstrategicgrowthoperationscarehomes": "2026-12-26T17:31:53.437Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14241,16 +14244,19 @@
     "https://nofluffjobs.com/job/embedded-c-developer-detektyw-bugow-w-firmware-medycznym-ideamotive-warszawa": "2026-12-26T16:02:00.262Z",
     "https://jobsinmalta.com/job/human-resources/payroll-analyst-french-payroll-101897": "2026-12-26T16:31:55.513Z",
     "https://jobsinmalta.com/job/skilled-work/flooring-installer-carpeting-parquet-101895": "2026-12-26T16:31:55.513Z",
-    "https://jobsinmalta.com/job/health-fitness/medical-doctor-101896": "2026-12-26T16:31:55.513Z"
+    "https://jobsinmalta.com/job/health-fitness/medical-doctor-101896": "2026-12-26T16:31:55.513Z",
+    "https://jobsinmalta.com/job/compliance/eu-digital-regulation-specialist-100656": "2026-12-26T17:31:53.437Z",
+    "https://jobsinmalta.com/job/human-resources/human-resources-executive-maltese-speaking-103111": "2026-12-26T17:31:53.437Z",
+    "https://jobsinmalta.com/job/general-management/head-of-strategic-growth-operations-care-homes-103672": "2026-12-26T17:31:53.437Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-26T17:02:06.214Z",
+  "lastRunAt": "2026-12-26T17:31:53.437Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 50,
+      "fetched": 55,
       "matched": 0
     },
     "skillshot": {
@@ -14274,7 +14280,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 155,
+      "fetched": 172,
       "matched": 0
     },
     "cv_ee": {
@@ -14302,7 +14308,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 111,
+      "fetched": 115,
       "matched": 0
     },
     "bulldogjob_pl": {
