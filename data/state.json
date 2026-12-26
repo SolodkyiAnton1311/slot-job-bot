@@ -7047,7 +7047,8 @@
     "xsolla::securityengineeremailmessaginganddomainsecuritymidlevelsenior": "2026-12-25T23:01:55.125Z",
     "mindboxspzoo::seniorsoftwareengineerjava": "2026-12-25T23:31:49.676Z",
     "supabase::platformengineercompute": "2026-12-25T23:31:49.676Z",
-    "etsdidacticgmbh::vrxrunityentwicklermwd": "2026-12-26T00:02:22.963Z"
+    "etsdidacticgmbh::vrxrunityentwicklermwd": "2026-12-26T00:02:22.963Z",
+    "moldovaemployer::casiernmagazinulenterororhei": "2026-12-26T06:31:47.171Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14097,16 +14098,17 @@
     "https://www.helloworld.rs/posao/Security-Engineer-Email-Messaging-and-Domain-Security-Mid-level-Senior/Xsolla/772695": "2026-12-25T23:01:55.125Z",
     "https://nofluffjobs.com/job/senior-software-engineer-java-mindbox-krakow-2": "2026-12-25T23:31:49.676Z",
     "https://www.helloworld.rs/posao/Platform-Engineer-Compute/Supabase/772693": "2026-12-25T23:31:49.676Z",
-    "https://de.linkedin.com/jobs/view/vr-xr-unity-entwickler-m-w-d-at-ets-didactic-gmbh-4506361849": "2026-12-26T00:02:22.963Z"
+    "https://de.linkedin.com/jobs/view/vr-xr-unity-entwickler-m-w-d-at-ets-didactic-gmbh-4506361849": "2026-12-26T00:02:22.963Z",
+    "https://www.rabota.md/ru/locuri-de-munca/casiera-in-magazinul-enter-or-orhei/147372": "2026-12-26T06:31:47.171Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-26T06:01:52.119Z",
+  "lastRunAt": "2026-12-26T06:31:47.172Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 48,
+      "fetched": 49,
       "matched": 0
     },
     "skillshot": {
@@ -14158,7 +14160,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 115,
+      "fetched": 111,
       "matched": 0
     },
     "bulldogjob_pl": {
