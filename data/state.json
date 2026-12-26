@@ -7093,7 +7093,14 @@
     "moldovaemployer::managervanzarimobila": "2026-12-26T11:31:44.004Z",
     "iteamly::seniornetsoftwareengineer": "2026-12-26T12:02:00.261Z",
     "moldovaemployer::reprezentantvnzrib2bprodusefrzahr": "2026-12-26T12:02:00.262Z",
-    "motorolasolutionssystemspolska::coupabusinesssystemsanalystprocuretopayp2p": "2026-12-26T12:31:41.331Z"
+    "motorolasolutionssystemspolska::coupabusinesssystemsanalystprocuretopayp2p": "2026-12-26T12:31:41.331Z",
+    "scalo::ccdeveloper": "2026-12-26T13:01:56.900Z",
+    "devire::seniorqaengineermk": "2026-12-26T13:01:56.900Z",
+    "devire::leadaiengineermk": "2026-12-26T13:01:56.901Z",
+    "moldovaemployer::hamalladepozitorchisinau": "2026-12-26T13:01:56.901Z",
+    "moldovaemployer::managervinzaricentrusud": "2026-12-26T13:01:56.901Z",
+    "moldovaemployer::hamalilaproducereormarculesti": "2026-12-26T13:01:56.901Z",
+    "moldovaemployer::contabilorchisinau": "2026-12-26T13:01:56.901Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14189,16 +14196,23 @@
     "https://www.rabota.md/ru/locuri-de-munca/manager-vanzari-mobila/132840": "2026-12-26T11:31:44.004Z",
     "https://nofluffjobs.com/job/senior-net-software-engineer-iteamly-krakow-2": "2026-12-26T12:02:00.261Z",
     "https://www.rabota.md/ru/locuri-de-munca/reprezentant-vanzari-b2b-produse-fara-zahar/143195": "2026-12-26T12:02:00.262Z",
-    "https://nofluffjobs.com/job/coupa-business-systems-analyst-procure-to-pay-p2p-motorola-solutions-systems-polska-krakow": "2026-12-26T12:31:41.331Z"
+    "https://nofluffjobs.com/job/coupa-business-systems-analyst-procure-to-pay-p2p-motorola-solutions-systems-polska-krakow": "2026-12-26T12:31:41.331Z",
+    "https://nofluffjobs.com/job/c-c-developer-scalo-krakow": "2026-12-26T13:01:56.900Z",
+    "https://nofluffjobs.com/job/senior-qa-engineer-m-k-devire-remote": "2026-12-26T13:01:56.900Z",
+    "https://nofluffjobs.com/job/lead-ai-engineer-m-k-devire-remote": "2026-12-26T13:01:56.901Z",
+    "https://www.rabota.md/ru/locuri-de-munca/hamal-la-depozit-or-chisinau/137494": "2026-12-26T13:01:56.901Z",
+    "https://www.rabota.md/ru/locuri-de-munca/manager-vinzari-centru-sud/116453": "2026-12-26T13:01:56.901Z",
+    "https://www.rabota.md/ru/locuri-de-munca/hamali-la-producere-or-marculesti/137066": "2026-12-26T13:01:56.901Z",
+    "https://www.rabota.md/ru/locuri-de-munca/contabil-or-chisinau/146691": "2026-12-26T13:01:56.901Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-26T12:31:41.332Z",
+  "lastRunAt": "2026-12-26T13:01:56.902Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 49,
+      "fetched": 48,
       "matched": 0
     },
     "skillshot": {
@@ -14210,7 +14224,7 @@
       "matched": 0
     },
     "djinni": {
-      "fetched": 146,
+      "fetched": 147,
       "matched": 0
     },
     "dou_ua": {
@@ -14222,7 +14236,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 127,
+      "fetched": 199,
       "matched": 0
     },
     "cv_ee": {
