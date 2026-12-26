@@ -7078,7 +7078,19 @@
     "falckdigitaltechnology::businessanalyst": "2026-12-26T11:02:02.227Z",
     "moldovaemployer::buctaref": "2026-12-26T11:02:02.228Z",
     "moldovaemployer::vnztorconsultantmagazinzoo": "2026-12-26T11:02:02.228Z",
-    "moldovaemployer::продавецконсультантвзоомагазинцентрботаникателецентр": "2026-12-26T11:02:02.228Z"
+    "moldovaemployer::продавецконсультантвзоомагазинцентрботаникателецентр": "2026-12-26T11:02:02.228Z",
+    "gftpoland::leadjavadeveloper": "2026-12-26T11:31:44.003Z",
+    "linkgroup::softwarepackagingadministratorsccmintune": "2026-12-26T11:31:44.003Z",
+    "gftpoland::teamleadjavaengineer": "2026-12-26T11:31:44.003Z",
+    "hsbctechnologypoland::principalengineeridentityandaccessmanagement": "2026-12-26T11:31:44.003Z",
+    "linkgroup::administratorsccmintunewithgerman": "2026-12-26T11:31:44.003Z",
+    "moldovaemployer::safetylogbookmonitoringspecialist": "2026-12-26T11:31:44.004Z",
+    "moldovaemployer::tehnologproiectantmobilierchiinustreni": "2026-12-26T11:31:44.004Z",
+    "moldovaemployer::logbookservicespecialist": "2026-12-26T11:31:44.004Z",
+    "moldovaemployer::logistlucrupentrustudeni": "2026-12-26T11:31:44.004Z",
+    "moldovaemployer::logbookservicespecialistnightshift": "2026-12-26T11:31:44.004Z",
+    "moldovaemployer::технологпроектировщикмебелибазисмебельщик": "2026-12-26T11:31:44.004Z",
+    "moldovaemployer::managervanzarimobila": "2026-12-26T11:31:44.004Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14159,16 +14171,28 @@
     "https://nofluffjobs.com/job/business-analyst-falck-digital-technology-warszawa": "2026-12-26T11:02:02.227Z",
     "https://www.rabota.md/ru/locuri-de-munca/bucatar-sef/123596": "2026-12-26T11:02:02.228Z",
     "https://www.rabota.md/ru/locuri-de-munca/vanzator-consultant-magazin-zoo/70072": "2026-12-26T11:02:02.228Z",
-    "https://www.rabota.md/ru/locuri-de-munca/prodavec-konsultant-v-zoomagazin-centr-botanika-telecentr/69997": "2026-12-26T11:02:02.228Z"
+    "https://www.rabota.md/ru/locuri-de-munca/prodavec-konsultant-v-zoomagazin-centr-botanika-telecentr/69997": "2026-12-26T11:02:02.228Z",
+    "https://nofluffjobs.com/job/lead-java-developer-gft-poland-warszawa": "2026-12-26T11:31:44.003Z",
+    "https://nofluffjobs.com/job/software-packaging-administrator-sccm-intune-link-group-remote": "2026-12-26T11:31:44.003Z",
+    "https://nofluffjobs.com/job/team-lead-java-engineer-gft-poland-warszawa": "2026-12-26T11:31:44.003Z",
+    "https://nofluffjobs.com/job/principal-engineer-identity-and-access-management-hsbc-technology-poland-londyn": "2026-12-26T11:31:44.003Z",
+    "https://nofluffjobs.com/job/administrator-sccm-intune-with-german-link-group-remote": "2026-12-26T11:31:44.003Z",
+    "https://www.rabota.md/ru/locuri-de-munca/safety-logbook-monitoring-specialist/130455": "2026-12-26T11:31:44.004Z",
+    "https://www.rabota.md/ru/locuri-de-munca/tehnolog-proiectant-mobilier-chisinau-straseni/134169": "2026-12-26T11:31:44.004Z",
+    "https://www.rabota.md/ru/locuri-de-munca/logbook-service-specialist/130456": "2026-12-26T11:31:44.004Z",
+    "https://www.rabota.md/ru/locuri-de-munca/logist-lucru-pentru-studenti/133277": "2026-12-26T11:31:44.004Z",
+    "https://www.rabota.md/ru/locuri-de-munca/logbook-service-specialist-night-shift/130454": "2026-12-26T11:31:44.004Z",
+    "https://www.rabota.md/ru/locuri-de-munca/tehnolog-proektirovschik-mebeli-bazis-mebelschik/134170": "2026-12-26T11:31:44.004Z",
+    "https://www.rabota.md/ru/locuri-de-munca/manager-vanzari-mobila/132840": "2026-12-26T11:31:44.004Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-26T11:02:02.228Z",
+  "lastRunAt": "2026-12-26T11:31:44.005Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 48,
+      "fetched": 50,
       "matched": 0
     },
     "skillshot": {
@@ -14192,7 +14216,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 79,
+      "fetched": 95,
       "matched": 0
     },
     "cv_ee": {
@@ -14220,7 +14244,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 104,
+      "fetched": 116,
       "matched": 0
     },
     "bulldogjob_pl": {
