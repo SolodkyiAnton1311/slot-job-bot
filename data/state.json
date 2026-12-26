@@ -14103,10 +14103,10 @@
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-26T01:01:48.904Z",
+  "lastRunAt": "2026-12-26T01:31:37.422Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 57,
+      "fetched": 55,
       "matched": 0
     },
     "skillshot": {
@@ -14118,7 +14118,7 @@
       "matched": 0
     },
     "djinni": {
-      "fetched": 149,
+      "fetched": 147,
       "matched": 0
     },
     "dou_ua": {
