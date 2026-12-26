@@ -7051,7 +7051,9 @@
     "moldovaemployer::casiernmagazinulenterororhei": "2026-12-26T06:31:47.171Z",
     "moldovaemployer::consultantvnzriorangeoroldneti": "2026-12-26T07:31:39.363Z",
     "moldovaemployer::consultantvnzriorangeoraneniinoi": "2026-12-26T07:31:39.363Z",
-    "moldovaemployer::consultantvnzriorangeorfleti": "2026-12-26T07:31:39.363Z"
+    "moldovaemployer::consultantvnzriorangeorfleti": "2026-12-26T07:31:39.363Z",
+    "hermeus::softwareengineeringinterncommandcontrolsummer2027": "2026-12-26T08:01:54.002Z",
+    "moldovaemployer::aiengineersoftwareengineer": "2026-12-26T08:01:54.004Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14105,16 +14107,18 @@
     "https://www.rabota.md/ru/locuri-de-munca/casiera-in-magazinul-enter-or-orhei/147372": "2026-12-26T06:31:47.171Z",
     "https://www.rabota.md/ru/locuri-de-munca/consultant-a-vanzari-orange-or-soldanesti/144381": "2026-12-26T07:31:39.363Z",
     "https://www.rabota.md/ru/locuri-de-munca/consultant-a-vanzari-orange-or-anenii-noi/137445": "2026-12-26T07:31:39.363Z",
-    "https://www.rabota.md/ru/locuri-de-munca/consultant-a-vanzari-orange-or-falesti/143342": "2026-12-26T07:31:39.363Z"
+    "https://www.rabota.md/ru/locuri-de-munca/consultant-a-vanzari-orange-or-falesti/143342": "2026-12-26T07:31:39.363Z",
+    "https://www.linkedin.com/jobs/view/software-engineering-intern-command-control-summer-2027-at-hermeus-4488302091": "2026-12-26T08:01:54.002Z",
+    "https://www.rabota.md/ru/locuri-de-munca/ai-engineer-software-engineer/144413": "2026-12-26T08:01:54.004Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-26T07:31:39.363Z",
+  "lastRunAt": "2026-12-26T08:01:54.004Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 52,
+      "fetched": 55,
       "matched": 0
     },
     "skillshot": {
@@ -14138,7 +14142,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 164,
+      "fetched": 230,
       "matched": 0
     },
     "cv_ee": {
@@ -14166,7 +14170,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 114,
+      "fetched": 105,
       "matched": 0
     },
     "bulldogjob_pl": {
