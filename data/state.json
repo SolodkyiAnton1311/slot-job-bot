@@ -7143,7 +7143,10 @@
     "moldovaemployer::reprezentantcomercialb2bторговыйпредставительb2b": "2026-12-26T20:02:08.361Z",
     "moldovaemployer::projectmanagersistemelordeventilatiesiclimatizareменеджерпроектаповентиляцииикондиционированию": "2026-12-26T20:02:08.361Z",
     "moldovaemployer::projectmanagersistemelordeincalzireменеджерпроектапосистемамотопления": "2026-12-26T20:02:08.361Z",
-    "moldovaemployer::backofficespecialisthvacsystems": "2026-12-26T20:02:08.361Z"
+    "moldovaemployer::backofficespecialisthvacsystems": "2026-12-26T20:02:08.361Z",
+    "moldovaemployer::ambalatorprodusedincarnesgoianulnou": "2026-12-26T20:31:34.117Z",
+    "moldovaemployer::ambalatorprodusedepanificaiesgoianulnou": "2026-12-26T20:31:34.117Z",
+    "maltaemployer::seniorprojectmanagersiteoperations": "2026-12-26T20:31:34.117Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14289,16 +14292,19 @@
     "https://www.rabota.md/ru/locuri-de-munca/reprezentant-comercial-b2b-torgovyy-predstavitel-b2b/143102": "2026-12-26T20:02:08.361Z",
     "https://www.rabota.md/ru/locuri-de-munca/project-manager-sistemelor-de-ventilatie-si-climatizare-menedzher-proekta-po-ventilyacii-i-kondicionirovaniyu/133688": "2026-12-26T20:02:08.361Z",
     "https://www.rabota.md/ru/locuri-de-munca/project-manager-sistemelor-de-incalzire-menedzher-proekta-po-sistemam-otopleniya/142120": "2026-12-26T20:02:08.361Z",
-    "https://www.rabota.md/ru/locuri-de-munca/back-office-specialist-hvac-systems/133872": "2026-12-26T20:02:08.361Z"
+    "https://www.rabota.md/ru/locuri-de-munca/back-office-specialist-hvac-systems/133872": "2026-12-26T20:02:08.361Z",
+    "https://www.rabota.md/ru/locuri-de-munca/ambalator-produse-din-carne-s-goianul-nou/120723": "2026-12-26T20:31:34.117Z",
+    "https://www.rabota.md/ru/locuri-de-munca/ambalator-produse-de-panificatie-s-goianul-nou/120726": "2026-12-26T20:31:34.117Z",
+    "https://jobsinmalta.com/job/project-management/senior-project-manager-site-operations-101943": "2026-12-26T20:31:34.117Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-26T20:02:08.362Z",
+  "lastRunAt": "2026-12-26T20:31:34.118Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 44,
+      "fetched": 53,
       "matched": 0
     },
     "skillshot": {
@@ -14346,11 +14352,11 @@
       "matched": 0
     },
     "hr_ge": {
-      "fetched": 38,
+      "fetched": 37,
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 115,
+      "fetched": 109,
       "matched": 0
     },
     "bulldogjob_pl": {
