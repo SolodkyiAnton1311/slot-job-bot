@@ -7151,7 +7151,8 @@
     "maltaemployer::livemusiciansweddingsevents": "2026-12-26T21:31:35.171Z",
     "maltaemployer::seniorimplementationconsultantfintech": "2026-12-26T23:31:39.198Z",
     "maltaemployer::taxstrategycompliancespecialist": "2026-12-26T23:31:39.198Z",
-    "maltaemployer::softwaredevelopercaspnetcorewebapi": "2026-12-26T23:31:39.198Z"
+    "maltaemployer::softwaredevelopercaspnetcorewebapi": "2026-12-26T23:31:39.198Z",
+    "maltaemployer::seniorofficerfinance": "2026-12-27T02:31:43.439Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14305,16 +14306,17 @@
     "https://jobsinmalta.com/job/hospitality-leisure/live-musicians-weddings-events-103674": "2026-12-26T21:31:35.171Z",
     "https://jobsinmalta.com/job/technical-infrastructure/senior-implementation-consultant-fintech-102896": "2026-12-26T23:31:39.198Z",
     "https://jobsinmalta.com/job/accounting/tax-strategy-compliance-specialist-102852": "2026-12-26T23:31:39.198Z",
-    "https://jobsinmalta.com/job/software-development/software-developer-c-asp-net-core-web-api-102891": "2026-12-26T23:31:39.198Z"
+    "https://jobsinmalta.com/job/software-development/software-developer-c-asp-net-core-web-api-102891": "2026-12-26T23:31:39.198Z",
+    "https://jobsinmalta.com/job/accounting/senior-officer-finance-103670": "2026-12-27T02:31:43.439Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-27T02:02:07.423Z",
+  "lastRunAt": "2026-12-27T02:31:43.439Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 50,
+      "fetched": 44,
       "matched": 0
     },
     "skillshot": {
