@@ -7175,7 +7175,11 @@
     "ideamotive::netangulardevelopermedtechgrafika3d": "2026-12-27T13:02:04.481Z",
     "ideamotive::fullstackdevelopernetangular": "2026-12-27T13:02:04.481Z",
     "itfsspzoo::microsoft365onedriveadministrator": "2026-12-27T13:02:04.481Z",
-    "siipolska::manualtesterwithmurexplatformknowledgefmx": "2026-12-27T13:02:04.481Z"
+    "siipolska::manualtesterwithmurexplatformknowledgefmx": "2026-12-27T13:02:04.481Z",
+    "moldovaemployer::генеральныйдиректорceo": "2026-12-27T14:02:02.928Z",
+    "moldovaemployer::персональныйассистент": "2026-12-27T14:02:02.928Z",
+    "moldovaemployer::executiveassistant": "2026-12-27T14:02:02.928Z",
+    "moldovaemployer::менеджерпопродажамавтомобилей": "2026-12-27T14:02:02.928Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14353,16 +14357,20 @@
     "https://nofluffjobs.com/job/net-angular-developer-medtech-grafika-3d-ideamotive-wroclaw": "2026-12-27T13:02:04.481Z",
     "https://nofluffjobs.com/job/fullstack-developer-net-angular-ideamotive-wroclaw": "2026-12-27T13:02:04.481Z",
     "https://nofluffjobs.com/job/microsoft-365-onedrive-administrator-itfs-remote": "2026-12-27T13:02:04.481Z",
-    "https://nofluffjobs.com/job/manual-tester-with-murex-platform-knowledge-f-m-x-sii-polska-poznan": "2026-12-27T13:02:04.481Z"
+    "https://nofluffjobs.com/job/manual-tester-with-murex-platform-knowledge-f-m-x-sii-polska-poznan": "2026-12-27T13:02:04.481Z",
+    "https://www.rabota.md/ru/locuri-de-munca/generalnyy-direktor-ceo/145668": "2026-12-27T14:02:02.928Z",
+    "https://www.rabota.md/ru/locuri-de-munca/personalnyy-assistent/146985": "2026-12-27T14:02:02.928Z",
+    "https://www.rabota.md/ru/locuri-de-munca/executive-assistant/145498": "2026-12-27T14:02:02.928Z",
+    "https://www.rabota.md/ru/locuri-de-munca/menedzher-po-prodazham-avtomobiley/146881": "2026-12-27T14:02:02.928Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-27T13:31:35.181Z",
+  "lastRunAt": "2026-12-27T14:02:02.929Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 51,
+      "fetched": 57,
       "matched": 0
     },
     "skillshot": {
@@ -14386,7 +14394,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 138,
+      "fetched": 152,
       "matched": 0
     },
     "cv_ee": {
@@ -14414,7 +14422,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 107,
       "matched": 0
     },
     "bulldogjob_pl": {
