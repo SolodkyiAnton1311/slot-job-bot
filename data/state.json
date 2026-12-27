@@ -7152,7 +7152,8 @@
     "maltaemployer::seniorimplementationconsultantfintech": "2026-12-26T23:31:39.198Z",
     "maltaemployer::taxstrategycompliancespecialist": "2026-12-26T23:31:39.198Z",
     "maltaemployer::softwaredevelopercaspnetcorewebapi": "2026-12-26T23:31:39.198Z",
-    "maltaemployer::seniorofficerfinance": "2026-12-27T02:31:43.439Z"
+    "maltaemployer::seniorofficerfinance": "2026-12-27T02:31:43.439Z",
+    "moldovaemployer::менеджерпоэкспортнымпродажамfmcgмеждународныерынки": "2026-12-27T07:01:59.885Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14307,16 +14308,17 @@
     "https://jobsinmalta.com/job/technical-infrastructure/senior-implementation-consultant-fintech-102896": "2026-12-26T23:31:39.198Z",
     "https://jobsinmalta.com/job/accounting/tax-strategy-compliance-specialist-102852": "2026-12-26T23:31:39.198Z",
     "https://jobsinmalta.com/job/software-development/software-developer-c-asp-net-core-web-api-102891": "2026-12-26T23:31:39.198Z",
-    "https://jobsinmalta.com/job/accounting/senior-officer-finance-103670": "2026-12-27T02:31:43.439Z"
+    "https://jobsinmalta.com/job/accounting/senior-officer-finance-103670": "2026-12-27T02:31:43.439Z",
+    "https://www.rabota.md/ru/locuri-de-munca/menedzher-po-eksportnym-prodazham-fmcg-mezhdunarodnye-rynki/135370": "2026-12-27T07:01:59.885Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-27T06:31:41.789Z",
+  "lastRunAt": "2026-12-27T07:01:59.885Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 59,
+      "fetched": 43,
       "matched": 0
     },
     "skillshot": {
@@ -14340,7 +14342,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 54,
+      "fetched": 69,
       "matched": 0
     },
     "cv_ee": {
@@ -14368,7 +14370,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 111,
+      "fetched": 114,
       "matched": 0
     },
     "bulldogjob_pl": {
@@ -14384,7 +14386,7 @@
       "matched": 0
     },
     "cvbankas_lt": {
-      "fetched": 0,
+      "fetched": 16,
       "matched": 0
     },
     "cvkeskus_ee": {
