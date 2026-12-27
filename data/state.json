@@ -7168,7 +7168,14 @@
     "jobimpulse::specjalistakadskadripacrozpocznijpracodzaraz": "2026-12-27T12:01:54.002Z",
     "siipolska::senioristechnologyspecialistprintservicesfmx": "2026-12-27T12:31:37.609Z",
     "siipolska::devopsengineerwithaemfmx": "2026-12-27T12:31:37.609Z",
-    "moldovaemployer::safetydepartmentmanagerexperiencedrequired": "2026-12-27T12:31:37.609Z"
+    "moldovaemployer::safetydepartmentmanagerexperiencedrequired": "2026-12-27T12:31:37.609Z",
+    "siipolska::securityengineerwithsailpointfmx": "2026-12-27T13:02:04.481Z",
+    "ideamotive::technicalprojectmanager": "2026-12-27T13:02:04.481Z",
+    "ideamotive::fullstackdevelopercangularprojektmedyczny": "2026-12-27T13:02:04.481Z",
+    "ideamotive::netangulardevelopermedtechgrafika3d": "2026-12-27T13:02:04.481Z",
+    "ideamotive::fullstackdevelopernetangular": "2026-12-27T13:02:04.481Z",
+    "itfsspzoo::microsoft365onedriveadministrator": "2026-12-27T13:02:04.481Z",
+    "siipolska::manualtesterwithmurexplatformknowledgefmx": "2026-12-27T13:02:04.481Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14339,16 +14346,23 @@
     "https://nofluffjobs.com/job/specjalista-ka-ds-kadr-i-plac-rozpocznij-prace-od-zaraz--job-impulse-poznan": "2026-12-27T12:01:54.002Z",
     "https://nofluffjobs.com/job/senior-is-technology-specialist-print-services-f-m-x-sii-polska-remote": "2026-12-27T12:31:37.609Z",
     "https://nofluffjobs.com/job/devops-engineer-with-aem-f-m-x-sii-polska-krakow": "2026-12-27T12:31:37.609Z",
-    "https://www.rabota.md/ru/locuri-de-munca/safety-department-manager-experienced-required/147085": "2026-12-27T12:31:37.609Z"
+    "https://www.rabota.md/ru/locuri-de-munca/safety-department-manager-experienced-required/147085": "2026-12-27T12:31:37.609Z",
+    "https://nofluffjobs.com/job/security-engineer-with-sailpoint-f-m-x-sii-polska-warszawa": "2026-12-27T13:02:04.481Z",
+    "https://nofluffjobs.com/job/technical-project-manager-ideamotive-lodz": "2026-12-27T13:02:04.481Z",
+    "https://nofluffjobs.com/job/fullstack-developer-c-angular-projekt-medyczny-ideamotive-wroclaw": "2026-12-27T13:02:04.481Z",
+    "https://nofluffjobs.com/job/net-angular-developer-medtech-grafika-3d-ideamotive-wroclaw": "2026-12-27T13:02:04.481Z",
+    "https://nofluffjobs.com/job/fullstack-developer-net-angular-ideamotive-wroclaw": "2026-12-27T13:02:04.481Z",
+    "https://nofluffjobs.com/job/microsoft-365-onedrive-administrator-itfs-remote": "2026-12-27T13:02:04.481Z",
+    "https://nofluffjobs.com/job/manual-tester-with-murex-platform-knowledge-f-m-x-sii-polska-poznan": "2026-12-27T13:02:04.481Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-27T12:31:37.610Z",
+  "lastRunAt": "2026-12-27T13:02:04.482Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 50,
+      "fetched": 39,
       "matched": 0
     },
     "skillshot": {
@@ -14372,7 +14386,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 141,
+      "fetched": 125,
       "matched": 0
     },
     "cv_ee": {
@@ -14400,7 +14414,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 112,
       "matched": 0
     },
     "bulldogjob_pl": {
