@@ -14407,10 +14407,10 @@
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-27T19:31:38.063Z",
+  "lastRunAt": "2026-12-27T20:01:56.731Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 50,
+      "fetched": 48,
       "matched": 0
     },
     "skillshot": {
@@ -14434,7 +14434,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 170,
+      "fetched": 153,
       "matched": 0
     },
     "cv_ee": {
@@ -14450,7 +14450,7 @@
       "matched": 0
     },
     "staff_am": {
-      "fetched": 64,
+      "fetched": 63,
       "matched": 0
     },
     "helloworld_rs": {
