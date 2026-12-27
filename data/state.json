@@ -7181,7 +7181,19 @@
     "moldovaemployer::executiveassistant": "2026-12-27T14:02:02.928Z",
     "moldovaemployer::менеджерпопродажамавтомобилей": "2026-12-27T14:02:02.928Z",
     "ideamotive::seniorvvengineerqualityassurance": "2026-12-27T14:32:04.907Z",
-    "devire::seniorbusinessandsystemanalystfjntp": "2026-12-27T15:01:59.412Z"
+    "devire::seniorbusinessandsystemanalystfjntp": "2026-12-27T15:01:59.412Z",
+    "upvanta::seniorbusinessanalyst": "2026-12-27T15:22:43.473Z",
+    "moldovaemployer::vnztorconsultantungheni": "2026-12-27T15:22:43.473Z",
+    "moldovaemployer::продавецконсультантунгены": "2026-12-27T15:22:43.473Z",
+    "moldovaemployer::managervnzrihoreca": "2026-12-27T15:22:43.473Z",
+    "moldovaemployer::inginermentenanmecanic": "2026-12-27T15:22:43.473Z",
+    "moldovaemployer::managerproiectconstrucii": "2026-12-27T15:22:43.473Z",
+    "moldovaemployer::reglorutilajedeproducere": "2026-12-27T15:22:43.473Z",
+    "moldovaemployer::3dproiectantinventorsolidworks": "2026-12-27T15:22:43.473Z",
+    "moldovaemployer::specialistrecrutaredezvoltarepersonal": "2026-12-27T15:22:43.473Z",
+    "moldovaemployer::inginermecanic": "2026-12-27T15:22:43.473Z",
+    "moldovaemployer::managervnzrilife": "2026-12-27T15:22:43.473Z",
+    "moldovaemployer::depozitarsalariul1500017000lei": "2026-12-27T15:22:43.473Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14365,16 +14377,28 @@
     "https://www.rabota.md/ru/locuri-de-munca/executive-assistant/145498": "2026-12-27T14:02:02.928Z",
     "https://www.rabota.md/ru/locuri-de-munca/menedzher-po-prodazham-avtomobiley/146881": "2026-12-27T14:02:02.928Z",
     "https://nofluffjobs.com/job/senior-v-v-engineer-quality-assurance-ideamotive-warszawa": "2026-12-27T14:32:04.907Z",
-    "https://nofluffjobs.com/job/senior-business-and-system-analyst-fjntp-devire-remote": "2026-12-27T15:01:59.412Z"
+    "https://nofluffjobs.com/job/senior-business-and-system-analyst-fjntp-devire-remote": "2026-12-27T15:01:59.412Z",
+    "https://nofluffjobs.com/job/senior-business-analyst-upvanta-remote": "2026-12-27T15:22:43.473Z",
+    "https://www.rabota.md/ru/locuri-de-munca/vinzator-consultant-ungheni/144063": "2026-12-27T15:22:43.473Z",
+    "https://www.rabota.md/ru/locuri-de-munca/prodavec-konsultant-ungeny/144062": "2026-12-27T15:22:43.473Z",
+    "https://www.rabota.md/ru/locuri-de-munca/manager-vanzari-horeca/128484": "2026-12-27T15:22:43.473Z",
+    "https://www.rabota.md/ru/locuri-de-munca/inginer-mentenanta-mecanica/117635": "2026-12-27T15:22:43.473Z",
+    "https://www.rabota.md/ru/locuri-de-munca/manager-proiect-constructii/132607": "2026-12-27T15:22:43.473Z",
+    "https://www.rabota.md/ru/locuri-de-munca/reglor-utilaje-de-producere/140965": "2026-12-27T15:22:43.473Z",
+    "https://www.rabota.md/ru/locuri-de-munca/3d-proiectant-inventor-solidworks/120022": "2026-12-27T15:22:43.473Z",
+    "https://www.rabota.md/ru/locuri-de-munca/specialist-recrutare-dezvoltare-personal/136844": "2026-12-27T15:22:43.473Z",
+    "https://www.rabota.md/ru/locuri-de-munca/inginer-mecanic/116819": "2026-12-27T15:22:43.473Z",
+    "https://www.rabota.md/ru/locuri-de-munca/manager-vanzari-life/124163": "2026-12-27T15:22:43.473Z",
+    "https://www.rabota.md/ru/locuri-de-munca/depozitar-salariul-15000-17000-lei/64874": "2026-12-27T15:22:43.473Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-27T15:01:59.413Z",
+  "lastRunAt": "2026-12-27T15:22:43.474Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 57,
+      "fetched": 50,
       "matched": 0
     },
     "skillshot": {
@@ -14398,7 +14422,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 110,
+      "fetched": 140,
       "matched": 0
     },
     "cv_ee": {
@@ -14426,7 +14450,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 105,
+      "fetched": 110,
       "matched": 0
     },
     "bulldogjob_pl": {
