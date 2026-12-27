@@ -7165,7 +7165,10 @@
     "diversecgspzoospk::hardwaredesignengineerembeddedlinuxsecurityplatform": "2026-12-27T11:01:49.929Z",
     "mindboxspzoo::seniorfullstackjavaengineer": "2026-12-27T11:01:49.929Z",
     "lufthansasystemspoland::integrationsystemengineerdevopsengineerazureaksterraform": "2026-12-27T11:01:49.929Z",
-    "jobimpulse::specjalistakadskadripacrozpocznijpracodzaraz": "2026-12-27T12:01:54.002Z"
+    "jobimpulse::specjalistakadskadripacrozpocznijpracodzaraz": "2026-12-27T12:01:54.002Z",
+    "siipolska::senioristechnologyspecialistprintservicesfmx": "2026-12-27T12:31:37.609Z",
+    "siipolska::devopsengineerwithaemfmx": "2026-12-27T12:31:37.609Z",
+    "moldovaemployer::safetydepartmentmanagerexperiencedrequired": "2026-12-27T12:31:37.609Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14333,13 +14336,16 @@
     "https://nofluffjobs.com/job/hardware-design-engineer-embedded-linux-security-platform-diverse-cg-sp-k--gdansk": "2026-12-27T11:01:49.929Z",
     "https://nofluffjobs.com/job/senior-fullstack-java-engineer-mindbox-krakow": "2026-12-27T11:01:49.929Z",
     "https://nofluffjobs.com/job/integration-system-engineer-devops-engineer-azure-aks-terraform-lufthansa-systems-poland-gdansk": "2026-12-27T11:01:49.929Z",
-    "https://nofluffjobs.com/job/specjalista-ka-ds-kadr-i-plac-rozpocznij-prace-od-zaraz--job-impulse-poznan": "2026-12-27T12:01:54.002Z"
+    "https://nofluffjobs.com/job/specjalista-ka-ds-kadr-i-plac-rozpocznij-prace-od-zaraz--job-impulse-poznan": "2026-12-27T12:01:54.002Z",
+    "https://nofluffjobs.com/job/senior-is-technology-specialist-print-services-f-m-x-sii-polska-remote": "2026-12-27T12:31:37.609Z",
+    "https://nofluffjobs.com/job/devops-engineer-with-aem-f-m-x-sii-polska-krakow": "2026-12-27T12:31:37.609Z",
+    "https://www.rabota.md/ru/locuri-de-munca/safety-department-manager-experienced-required/147085": "2026-12-27T12:31:37.609Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-27T12:01:54.003Z",
+  "lastRunAt": "2026-12-27T12:31:37.610Z",
   "lastRunStats": {
     "linkedin": {
       "fetched": 50,
@@ -14366,7 +14372,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 181,
+      "fetched": 141,
       "matched": 0
     },
     "cv_ee": {
@@ -14394,7 +14400,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 113,
+      "fetched": 116,
       "matched": 0
     },
     "bulldogjob_pl": {
