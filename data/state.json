@@ -7198,7 +7198,8 @@
     "danskespil::fullstackudviklertilgamestudio": "2026-12-27T17:01:49.307Z",
     "moldovaemployer::farmacistorchiinu": "2026-12-27T18:01:48.966Z",
     "moldovaemployer::farmacistorteleneti": "2026-12-27T18:01:48.966Z",
-    "evloai::mobileengineeriosandroid": "2026-12-27T18:31:42.026Z"
+    "evloai::mobileengineeriosandroid": "2026-12-27T18:31:42.026Z",
+    "maltaemployer::furnitureinstallers": "2026-12-27T19:31:38.062Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14399,16 +14400,17 @@
     "https://dk.linkedin.com/jobs/view/full-stack-udvikler-til-game-studio-at-danske-spil-4502453462": "2026-12-27T17:01:49.307Z",
     "https://www.rabota.md/ru/locuri-de-munca/farmacist-a-or-chisinau/126274": "2026-12-27T18:01:48.966Z",
     "https://www.rabota.md/ru/locuri-de-munca/farmacista-or-telenesti/125912": "2026-12-27T18:01:48.966Z",
-    "https://www.linkedin.com/jobs/view/mobile-engineer-ios-android-at-evlo-ai-4505531432": "2026-12-27T18:31:42.026Z"
+    "https://www.linkedin.com/jobs/view/mobile-engineer-ios-android-at-evlo-ai-4505531432": "2026-12-27T18:31:42.026Z",
+    "https://jobsinmalta.com/job/skilled-work/furniture-installers-95057": "2026-12-27T19:31:38.062Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-27T19:01:49.320Z",
+  "lastRunAt": "2026-12-27T19:31:38.063Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 51,
+      "fetched": 50,
       "matched": 0
     },
     "skillshot": {
@@ -14432,7 +14434,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 168,
+      "fetched": 170,
       "matched": 0
     },
     "cv_ee": {
@@ -14460,7 +14462,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 97,
+      "fetched": 112,
       "matched": 0
     },
     "bulldogjob_pl": {
