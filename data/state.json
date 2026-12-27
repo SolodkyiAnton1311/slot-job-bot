@@ -7164,7 +7164,8 @@
     "moldovaemployer::operatornoficiulpotal": "2026-12-27T10:01:55.225Z",
     "diversecgspzoospk::hardwaredesignengineerembeddedlinuxsecurityplatform": "2026-12-27T11:01:49.929Z",
     "mindboxspzoo::seniorfullstackjavaengineer": "2026-12-27T11:01:49.929Z",
-    "lufthansasystemspoland::integrationsystemengineerdevopsengineerazureaksterraform": "2026-12-27T11:01:49.929Z"
+    "lufthansasystemspoland::integrationsystemengineerdevopsengineerazureaksterraform": "2026-12-27T11:01:49.929Z",
+    "jobimpulse::specjalistakadskadripacrozpocznijpracodzaraz": "2026-12-27T12:01:54.002Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14331,16 +14332,17 @@
     "https://www.rabota.md/ru/locuri-de-munca/operator-in-oficiul-postal/38004": "2026-12-27T10:01:55.225Z",
     "https://nofluffjobs.com/job/hardware-design-engineer-embedded-linux-security-platform-diverse-cg-sp-k--gdansk": "2026-12-27T11:01:49.929Z",
     "https://nofluffjobs.com/job/senior-fullstack-java-engineer-mindbox-krakow": "2026-12-27T11:01:49.929Z",
-    "https://nofluffjobs.com/job/integration-system-engineer-devops-engineer-azure-aks-terraform-lufthansa-systems-poland-gdansk": "2026-12-27T11:01:49.929Z"
+    "https://nofluffjobs.com/job/integration-system-engineer-devops-engineer-azure-aks-terraform-lufthansa-systems-poland-gdansk": "2026-12-27T11:01:49.929Z",
+    "https://nofluffjobs.com/job/specjalista-ka-ds-kadr-i-plac-rozpocznij-prace-od-zaraz--job-impulse-poznan": "2026-12-27T12:01:54.002Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-27T11:31:51.623Z",
+  "lastRunAt": "2026-12-27T12:01:54.003Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 57,
+      "fetched": 50,
       "matched": 0
     },
     "skillshot": {
@@ -14364,7 +14366,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 139,
+      "fetched": 181,
       "matched": 0
     },
     "cv_ee": {
@@ -14392,7 +14394,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 107,
+      "fetched": 113,
       "matched": 0
     },
     "bulldogjob_pl": {
