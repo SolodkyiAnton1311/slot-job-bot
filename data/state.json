@@ -7180,7 +7180,8 @@
     "moldovaemployer::персональныйассистент": "2026-12-27T14:02:02.928Z",
     "moldovaemployer::executiveassistant": "2026-12-27T14:02:02.928Z",
     "moldovaemployer::менеджерпопродажамавтомобилей": "2026-12-27T14:02:02.928Z",
-    "ideamotive::seniorvvengineerqualityassurance": "2026-12-27T14:32:04.907Z"
+    "ideamotive::seniorvvengineerqualityassurance": "2026-12-27T14:32:04.907Z",
+    "devire::seniorbusinessandsystemanalystfjntp": "2026-12-27T15:01:59.412Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14363,16 +14364,17 @@
     "https://www.rabota.md/ru/locuri-de-munca/personalnyy-assistent/146985": "2026-12-27T14:02:02.928Z",
     "https://www.rabota.md/ru/locuri-de-munca/executive-assistant/145498": "2026-12-27T14:02:02.928Z",
     "https://www.rabota.md/ru/locuri-de-munca/menedzher-po-prodazham-avtomobiley/146881": "2026-12-27T14:02:02.928Z",
-    "https://nofluffjobs.com/job/senior-v-v-engineer-quality-assurance-ideamotive-warszawa": "2026-12-27T14:32:04.907Z"
+    "https://nofluffjobs.com/job/senior-v-v-engineer-quality-assurance-ideamotive-warszawa": "2026-12-27T14:32:04.907Z",
+    "https://nofluffjobs.com/job/senior-business-and-system-analyst-fjntp-devire-remote": "2026-12-27T15:01:59.412Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-27T14:32:04.909Z",
+  "lastRunAt": "2026-12-27T15:01:59.413Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 39,
+      "fetched": 57,
       "matched": 0
     },
     "skillshot": {
@@ -14396,7 +14398,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 187,
+      "fetched": 110,
       "matched": 0
     },
     "cv_ee": {
@@ -14424,7 +14426,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 115,
+      "fetched": 105,
       "matched": 0
     },
     "bulldogjob_pl": {
