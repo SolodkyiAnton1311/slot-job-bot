@@ -7153,7 +7153,10 @@
     "maltaemployer::taxstrategycompliancespecialist": "2026-12-26T23:31:39.198Z",
     "maltaemployer::softwaredevelopercaspnetcorewebapi": "2026-12-26T23:31:39.198Z",
     "maltaemployer::seniorofficerfinance": "2026-12-27T02:31:43.439Z",
-    "moldovaemployer::менеджерпоэкспортнымпродажамfmcgмеждународныерынки": "2026-12-27T07:01:59.885Z"
+    "moldovaemployer::менеджерпоэкспортнымпродажамfmcgмеждународныерынки": "2026-12-27T07:01:59.885Z",
+    "scientificgames::advancedsoftwaredeveloper": "2026-12-27T07:32:00.892Z",
+    "maltaemployer::architectcivilengineerprogressiontomanagingpartner": "2026-12-27T07:32:00.893Z",
+    "maltaemployer::generalmanagerrealestatedevelopment": "2026-12-27T07:32:00.893Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14309,16 +14312,19 @@
     "https://jobsinmalta.com/job/accounting/tax-strategy-compliance-specialist-102852": "2026-12-26T23:31:39.198Z",
     "https://jobsinmalta.com/job/software-development/software-developer-c-asp-net-core-web-api-102891": "2026-12-26T23:31:39.198Z",
     "https://jobsinmalta.com/job/accounting/senior-officer-finance-103670": "2026-12-27T02:31:43.439Z",
-    "https://www.rabota.md/ru/locuri-de-munca/menedzher-po-eksportnym-prodazham-fmcg-mezhdunarodnye-rynki/135370": "2026-12-27T07:01:59.885Z"
+    "https://www.rabota.md/ru/locuri-de-munca/menedzher-po-eksportnym-prodazham-fmcg-mezhdunarodnye-rynki/135370": "2026-12-27T07:01:59.885Z",
+    "https://www.linkedin.com/jobs/view/advanced-software-developer-at-scientific-games-4496142547": "2026-12-27T07:32:00.892Z",
+    "https://jobsinmalta.com/job/engineering/architect-civil-engineer-progression-to-managing-partner-102899": "2026-12-27T07:32:00.893Z",
+    "https://jobsinmalta.com/job/general-management/general-manager-real-estate-development-103673": "2026-12-27T07:32:00.893Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-27T07:01:59.885Z",
+  "lastRunAt": "2026-12-27T07:32:00.894Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 43,
+      "fetched": 51,
       "matched": 0
     },
     "skillshot": {
@@ -14342,7 +14348,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 69,
+      "fetched": 84,
       "matched": 0
     },
     "cv_ee": {
