@@ -14407,10 +14407,10 @@
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-27T22:31:43.783Z",
+  "lastRunAt": "2026-12-27T23:02:17.667Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 49,
+      "fetched": 43,
       "matched": 0
     },
     "skillshot": {
@@ -14434,7 +14434,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 156,
+      "fetched": 123,
       "matched": 0
     },
     "cv_ee": {
