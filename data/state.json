@@ -7161,7 +7161,10 @@
     "moldovaemployer::agentvnzri43000leibrutcentru": "2026-12-27T08:31:58.601Z",
     "maltaemployer::businessdevelopmentexecutiveenterpriseitsolutions": "2026-12-27T09:31:58.266Z",
     "moldovaemployer::curierofer": "2026-12-27T10:01:55.225Z",
-    "moldovaemployer::operatornoficiulpotal": "2026-12-27T10:01:55.225Z"
+    "moldovaemployer::operatornoficiulpotal": "2026-12-27T10:01:55.225Z",
+    "diversecgspzoospk::hardwaredesignengineerembeddedlinuxsecurityplatform": "2026-12-27T11:01:49.929Z",
+    "mindboxspzoo::seniorfullstackjavaengineer": "2026-12-27T11:01:49.929Z",
+    "lufthansasystemspoland::integrationsystemengineerdevopsengineerazureaksterraform": "2026-12-27T11:01:49.929Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14325,16 +14328,19 @@
     "https://www.rabota.md/ru/locuri-de-munca/agent-vanzari-43-000-lei-brut-centru/97071": "2026-12-27T08:31:58.601Z",
     "https://jobsinmalta.com/job/sales-business-development/business-development-executive-enterprise-it-solutions-102897": "2026-12-27T09:31:58.266Z",
     "https://www.rabota.md/ru/locuri-de-munca/curier-sofer/30991": "2026-12-27T10:01:55.225Z",
-    "https://www.rabota.md/ru/locuri-de-munca/operator-in-oficiul-postal/38004": "2026-12-27T10:01:55.225Z"
+    "https://www.rabota.md/ru/locuri-de-munca/operator-in-oficiul-postal/38004": "2026-12-27T10:01:55.225Z",
+    "https://nofluffjobs.com/job/hardware-design-engineer-embedded-linux-security-platform-diverse-cg-sp-k--gdansk": "2026-12-27T11:01:49.929Z",
+    "https://nofluffjobs.com/job/senior-fullstack-java-engineer-mindbox-krakow": "2026-12-27T11:01:49.929Z",
+    "https://nofluffjobs.com/job/integration-system-engineer-devops-engineer-azure-aks-terraform-lufthansa-systems-poland-gdansk": "2026-12-27T11:01:49.929Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-27T10:31:42.438Z",
+  "lastRunAt": "2026-12-27T11:01:49.930Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 53,
+      "fetched": 57,
       "matched": 0
     },
     "skillshot": {
@@ -14358,7 +14364,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 92,
+      "fetched": 57,
       "matched": 0
     },
     "cv_ee": {
@@ -14386,7 +14392,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 114,
+      "fetched": 103,
       "matched": 0
     },
     "bulldogjob_pl": {
