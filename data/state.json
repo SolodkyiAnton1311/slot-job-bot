@@ -7194,7 +7194,8 @@
     "moldovaemployer::inginermecanic": "2026-12-27T15:22:43.473Z",
     "moldovaemployer::managervnzrilife": "2026-12-27T15:22:43.473Z",
     "moldovaemployer::depozitarsalariul1500017000lei": "2026-12-27T15:22:43.473Z",
-    "ingamejobemployer::gameproducerrd": "2026-12-27T16:31:43.700Z"
+    "ingamejobemployer::gameproducerrd": "2026-12-27T16:31:43.700Z",
+    "danskespil::fullstackudviklertilgamestudio": "2026-12-27T17:01:49.307Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14391,13 +14392,14 @@
     "https://www.rabota.md/ru/locuri-de-munca/inginer-mecanic/116819": "2026-12-27T15:22:43.473Z",
     "https://www.rabota.md/ru/locuri-de-munca/manager-vanzari-life/124163": "2026-12-27T15:22:43.473Z",
     "https://www.rabota.md/ru/locuri-de-munca/depozitar-salariul-15000-17000-lei/64874": "2026-12-27T15:22:43.473Z",
-    "https://ingamejob.com/en/job/game-producer-90": "2026-12-27T16:31:43.700Z"
+    "https://ingamejob.com/en/job/game-producer-90": "2026-12-27T16:31:43.700Z",
+    "https://dk.linkedin.com/jobs/view/full-stack-udvikler-til-game-studio-at-danske-spil-4502453462": "2026-12-27T17:01:49.307Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-27T16:31:43.701Z",
+  "lastRunAt": "2026-12-27T17:01:49.309Z",
   "lastRunStats": {
     "linkedin": {
       "fetched": 44,
@@ -14424,7 +14426,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 189,
+      "fetched": 152,
       "matched": 0
     },
     "cv_ee": {
@@ -14452,7 +14454,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 112,
+      "fetched": 115,
       "matched": 0
     },
     "bulldogjob_pl": {
