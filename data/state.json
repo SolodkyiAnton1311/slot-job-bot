@@ -7159,7 +7159,9 @@
     "maltaemployer::generalmanagerrealestatedevelopment": "2026-12-27T07:32:00.893Z",
     "moldovaemployer::managervnzri43000leibrutменеджерпопродажам": "2026-12-27T08:31:58.601Z",
     "moldovaemployer::agentvnzri43000leibrutcentru": "2026-12-27T08:31:58.601Z",
-    "maltaemployer::businessdevelopmentexecutiveenterpriseitsolutions": "2026-12-27T09:31:58.266Z"
+    "maltaemployer::businessdevelopmentexecutiveenterpriseitsolutions": "2026-12-27T09:31:58.266Z",
+    "moldovaemployer::curierofer": "2026-12-27T10:01:55.225Z",
+    "moldovaemployer::operatornoficiulpotal": "2026-12-27T10:01:55.225Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14321,16 +14323,18 @@
     "https://jobsinmalta.com/job/general-management/general-manager-real-estate-development-103673": "2026-12-27T07:32:00.893Z",
     "https://www.rabota.md/ru/locuri-de-munca/manager-vanzari-43-000-lei-brut-menedzher-po-prodazham/40422": "2026-12-27T08:31:58.601Z",
     "https://www.rabota.md/ru/locuri-de-munca/agent-vanzari-43-000-lei-brut-centru/97071": "2026-12-27T08:31:58.601Z",
-    "https://jobsinmalta.com/job/sales-business-development/business-development-executive-enterprise-it-solutions-102897": "2026-12-27T09:31:58.266Z"
+    "https://jobsinmalta.com/job/sales-business-development/business-development-executive-enterprise-it-solutions-102897": "2026-12-27T09:31:58.266Z",
+    "https://www.rabota.md/ru/locuri-de-munca/curier-sofer/30991": "2026-12-27T10:01:55.225Z",
+    "https://www.rabota.md/ru/locuri-de-munca/operator-in-oficiul-postal/38004": "2026-12-27T10:01:55.225Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-27T09:31:58.267Z",
+  "lastRunAt": "2026-12-27T10:01:55.226Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 45,
+      "fetched": 52,
       "matched": 0
     },
     "skillshot": {
@@ -14354,7 +14358,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 121,
+      "fetched": 107,
       "matched": 0
     },
     "cv_ee": {
@@ -14382,7 +14386,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 113,
+      "fetched": 110,
       "matched": 0
     },
     "bulldogjob_pl": {
