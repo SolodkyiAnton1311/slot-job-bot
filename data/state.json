@@ -7158,7 +7158,8 @@
     "maltaemployer::architectcivilengineerprogressiontomanagingpartner": "2026-12-27T07:32:00.893Z",
     "maltaemployer::generalmanagerrealestatedevelopment": "2026-12-27T07:32:00.893Z",
     "moldovaemployer::managervnzri43000leibrutменеджерпопродажам": "2026-12-27T08:31:58.601Z",
-    "moldovaemployer::agentvnzri43000leibrutcentru": "2026-12-27T08:31:58.601Z"
+    "moldovaemployer::agentvnzri43000leibrutcentru": "2026-12-27T08:31:58.601Z",
+    "maltaemployer::businessdevelopmentexecutiveenterpriseitsolutions": "2026-12-27T09:31:58.266Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14319,16 +14320,17 @@
     "https://jobsinmalta.com/job/engineering/architect-civil-engineer-progression-to-managing-partner-102899": "2026-12-27T07:32:00.893Z",
     "https://jobsinmalta.com/job/general-management/general-manager-real-estate-development-103673": "2026-12-27T07:32:00.893Z",
     "https://www.rabota.md/ru/locuri-de-munca/manager-vanzari-43-000-lei-brut-menedzher-po-prodazham/40422": "2026-12-27T08:31:58.601Z",
-    "https://www.rabota.md/ru/locuri-de-munca/agent-vanzari-43-000-lei-brut-centru/97071": "2026-12-27T08:31:58.601Z"
+    "https://www.rabota.md/ru/locuri-de-munca/agent-vanzari-43-000-lei-brut-centru/97071": "2026-12-27T08:31:58.601Z",
+    "https://jobsinmalta.com/job/sales-business-development/business-development-executive-enterprise-it-solutions-102897": "2026-12-27T09:31:58.266Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-27T09:01:54.878Z",
+  "lastRunAt": "2026-12-27T09:31:58.267Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 53,
+      "fetched": 45,
       "matched": 0
     },
     "skillshot": {
@@ -14352,7 +14354,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 146,
+      "fetched": 121,
       "matched": 0
     },
     "cv_ee": {
@@ -14380,7 +14382,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 112,
+      "fetched": 113,
       "matched": 0
     },
     "bulldogjob_pl": {
