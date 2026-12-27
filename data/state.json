@@ -7156,7 +7156,9 @@
     "moldovaemployer::менеджерпоэкспортнымпродажамfmcgмеждународныерынки": "2026-12-27T07:01:59.885Z",
     "scientificgames::advancedsoftwaredeveloper": "2026-12-27T07:32:00.892Z",
     "maltaemployer::architectcivilengineerprogressiontomanagingpartner": "2026-12-27T07:32:00.893Z",
-    "maltaemployer::generalmanagerrealestatedevelopment": "2026-12-27T07:32:00.893Z"
+    "maltaemployer::generalmanagerrealestatedevelopment": "2026-12-27T07:32:00.893Z",
+    "moldovaemployer::managervnzri43000leibrutменеджерпопродажам": "2026-12-27T08:31:58.601Z",
+    "moldovaemployer::agentvnzri43000leibrutcentru": "2026-12-27T08:31:58.601Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14315,16 +14317,18 @@
     "https://www.rabota.md/ru/locuri-de-munca/menedzher-po-eksportnym-prodazham-fmcg-mezhdunarodnye-rynki/135370": "2026-12-27T07:01:59.885Z",
     "https://www.linkedin.com/jobs/view/advanced-software-developer-at-scientific-games-4496142547": "2026-12-27T07:32:00.892Z",
     "https://jobsinmalta.com/job/engineering/architect-civil-engineer-progression-to-managing-partner-102899": "2026-12-27T07:32:00.893Z",
-    "https://jobsinmalta.com/job/general-management/general-manager-real-estate-development-103673": "2026-12-27T07:32:00.893Z"
+    "https://jobsinmalta.com/job/general-management/general-manager-real-estate-development-103673": "2026-12-27T07:32:00.893Z",
+    "https://www.rabota.md/ru/locuri-de-munca/manager-vanzari-43-000-lei-brut-menedzher-po-prodazham/40422": "2026-12-27T08:31:58.601Z",
+    "https://www.rabota.md/ru/locuri-de-munca/agent-vanzari-43-000-lei-brut-centru/97071": "2026-12-27T08:31:58.601Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-27T08:01:49.867Z",
+  "lastRunAt": "2026-12-27T08:31:58.602Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 41,
+      "fetched": 37,
       "matched": 0
     },
     "skillshot": {
@@ -14348,7 +14352,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 248,
+      "fetched": 197,
       "matched": 0
     },
     "cv_ee": {
@@ -14376,7 +14380,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 105,
+      "fetched": 113,
       "matched": 0
     },
     "bulldogjob_pl": {
