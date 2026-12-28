@@ -7290,7 +7290,17 @@
     "staffamemployer::backenddeveloper": "2026-12-28T14:32:01.228Z",
     "moldovaemployer::buctartucanocoffeedecebal": "2026-12-28T14:32:01.229Z",
     "moldovaemployer::buctartucanocoffeecentru": "2026-12-28T14:32:01.229Z",
-    "maltaemployer::productionmaintenancetechnicianbeverageliquidlines": "2026-12-28T14:32:01.230Z"
+    "maltaemployer::productionmaintenancetechnicianbeverageliquidlines": "2026-12-28T14:32:01.230Z",
+    "soft2bet::youtubemaster": "2026-12-28T15:01:59.443Z",
+    "soft2bet::seniorppcspecialist": "2026-12-28T15:01:59.443Z",
+    "djinnicompany::affiliatemanagerlatamigaming": "2026-12-28T15:01:59.443Z",
+    "silenteight::legalcounsel": "2026-12-28T15:01:59.444Z",
+    "devire::seniorawsplatformengineer": "2026-12-28T15:01:59.444Z",
+    "b2bnetwork::starszyprogramistapythontechleaderpythonkmx": "2026-12-28T15:01:59.444Z",
+    "dcg::seniorjavadeveloper": "2026-12-28T15:01:59.444Z",
+    "staffamemployer::sounddesigner": "2026-12-28T15:01:59.444Z",
+    "staffamemployer::headofsales": "2026-12-28T15:01:59.444Z",
+    "staffamemployer::marketingdirector": "2026-12-28T15:01:59.444Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14583,16 +14593,26 @@
     "https://staff.am/en/jobs/other-it/backend-developer-149": "2026-12-28T14:32:01.228Z",
     "https://www.rabota.md/ru/locuri-de-munca/bucatar-tucano-coffee-decebal/146834": "2026-12-28T14:32:01.229Z",
     "https://www.rabota.md/ru/locuri-de-munca/bucatar-tucano-coffee-centru/146831": "2026-12-28T14:32:01.229Z",
-    "https://jobsinmalta.com/job/skilled-work/production-maintenance-technician-beverage-liquid-lines-102140": "2026-12-28T14:32:01.230Z"
+    "https://jobsinmalta.com/job/skilled-work/production-maintenance-technician-beverage-liquid-lines-102140": "2026-12-28T14:32:01.230Z",
+    "https://cy.linkedin.com/jobs/view/youtube-master-at-soft2bet-4493439347": "2026-12-28T15:01:59.443Z",
+    "https://cy.linkedin.com/jobs/view/senior-ppc-specialist-at-soft2bet-4502079999": "2026-12-28T15:01:59.443Z",
+    "https://djinni.co/jobs/863817-affiliate-manager-latam-igaming/": "2026-12-28T15:01:59.443Z",
+    "https://nofluffjobs.com/job/legal-counsel-silent-eight-remote": "2026-12-28T15:01:59.444Z",
+    "https://nofluffjobs.com/job/senior-aws-platform-engineer-devire-remote": "2026-12-28T15:01:59.444Z",
+    "https://nofluffjobs.com/job/starszy-programista-python-tech-leader-python-k-m-x-b2bnetwork-remote": "2026-12-28T15:01:59.444Z",
+    "https://nofluffjobs.com/job/senior-java-developer-dcg-krakow-4": "2026-12-28T15:01:59.444Z",
+    "https://staff.am/en/jobs/other-it/sound-designer-11": "2026-12-28T15:01:59.444Z",
+    "https://staff.am/en/jobs/sales-management/head-of-sales-58": "2026-12-28T15:01:59.444Z",
+    "https://staff.am/en/jobs/marketing/marketing-director-53": "2026-12-28T15:01:59.444Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-28T14:32:01.230Z",
+  "lastRunAt": "2026-12-28T15:01:59.445Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 40,
+      "fetched": 53,
       "matched": 0
     },
     "skillshot": {
@@ -14616,7 +14636,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 171,
+      "fetched": 153,
       "matched": 0
     },
     "cv_ee": {
@@ -14644,7 +14664,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 103,
       "matched": 0
     },
     "bulldogjob_pl": {
@@ -14660,7 +14680,7 @@
       "matched": 0
     },
     "cvbankas_lt": {
-      "fetched": 16,
+      "fetched": 0,
       "matched": 0
     },
     "cvkeskus_ee": {
