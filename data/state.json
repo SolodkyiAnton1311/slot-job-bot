@@ -7220,7 +7220,13 @@
     "avengaagencjapracynrkraz8448::infrastructurerecoverytestcoordinator": "2026-12-28T10:01:52.981Z",
     "darizespzoo::seniorjavaengineer": "2026-12-28T10:01:52.981Z",
     "edgeonesolutionsspzoo::seniorjavadeveloperottvideostreamingadtech": "2026-12-28T10:01:52.981Z",
-    "linkgroup::azuredevelopernet": "2026-12-28T10:01:52.982Z"
+    "linkgroup::azuredevelopernet": "2026-12-28T10:01:52.982Z",
+    "djinnicompany::inappmediabuyingteamlead": "2026-12-28T10:31:59.764Z",
+    "britenet::pythonautomationtesterembeddediothvac": "2026-12-28T10:31:59.764Z",
+    "engenious::marketingmanager": "2026-12-28T10:31:59.764Z",
+    "moldovaemployer::remotesalesrepresentativesbasedinmoldova": "2026-12-28T10:31:59.765Z",
+    "moldovaemployer::oferexpeditororchiinu": "2026-12-28T10:31:59.765Z",
+    "maltaemployer::auditor": "2026-12-28T10:31:59.765Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14443,16 +14449,22 @@
     "https://nofluffjobs.com/job/infrastructure-recovery-test-coordinator-avenga-agencja-pracy-nr-kraz-8448-gdansk": "2026-12-28T10:01:52.981Z",
     "https://nofluffjobs.com/job/senior-java-engineer-darize-warszawa": "2026-12-28T10:01:52.981Z",
     "https://nofluffjobs.com/job/senior-java-developer-ott-video-streaming-adtech-edge-one-solutions-warszawa": "2026-12-28T10:01:52.981Z",
-    "https://nofluffjobs.com/job/azure-developer-net-link-group-warszawa": "2026-12-28T10:01:52.982Z"
+    "https://nofluffjobs.com/job/azure-developer-net-link-group-warszawa": "2026-12-28T10:01:52.982Z",
+    "https://djinni.co/jobs/863761-in-app-media-buying-team-lead/": "2026-12-28T10:31:59.764Z",
+    "https://nofluffjobs.com/job/python-automation-tester-embedded-iot-hvac-britenet-katowice": "2026-12-28T10:31:59.764Z",
+    "https://nofluffjobs.com/job/marketing-manager-engenious-krakow": "2026-12-28T10:31:59.764Z",
+    "https://www.rabota.md/ru/locuri-de-munca/remote-sales-representatives-based-in-moldova/143205": "2026-12-28T10:31:59.765Z",
+    "https://www.rabota.md/ru/locuri-de-munca/sofer-expeditor-or-chisinau/130601": "2026-12-28T10:31:59.765Z",
+    "https://jobsinmalta.com/job/accounting/auditor-99724": "2026-12-28T10:31:59.765Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-28T10:01:52.983Z",
+  "lastRunAt": "2026-12-28T10:31:59.766Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 48,
+      "fetched": 43,
       "matched": 0
     },
     "skillshot": {
@@ -14464,7 +14476,7 @@
       "matched": 0
     },
     "djinni": {
-      "fetched": 144,
+      "fetched": 146,
       "matched": 0
     },
     "dou_ua": {
@@ -14476,7 +14488,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 122,
+      "fetched": 95,
       "matched": 0
     },
     "cv_ee": {
@@ -14504,7 +14516,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 111,
+      "fetched": 114,
       "matched": 0
     },
     "bulldogjob_pl": {
