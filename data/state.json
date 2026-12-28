@@ -7211,7 +7211,12 @@
     "moldovaemployer::менеджерпозакупкам": "2026-12-28T08:02:05.990Z",
     "moldovaemployer::junioreconomistбезопытаfrexperien800usdnet": "2026-12-28T08:31:45.777Z",
     "moldovaemployer::tehnicianinginerservicepeterenтехникинженервыездногосервиса": "2026-12-28T09:01:58.469Z",
-    "moldovaemployer::seniorauditormoldovaoffice": "2026-12-28T09:01:58.469Z"
+    "moldovaemployer::seniorauditormoldovaoffice": "2026-12-28T09:01:58.469Z",
+    "linkgroup::aisecuritysolutionarchitect": "2026-12-28T09:31:32.829Z",
+    "manufacturo::midnetbackenddeveloper": "2026-12-28T09:31:32.829Z",
+    "moondigospzoo::pmospecialist": "2026-12-28T09:31:32.829Z",
+    "proximusdoo::seniorfullstackmobiledeveloperjavareactnative": "2026-12-28T09:31:32.830Z",
+    "moldovaemployer::operatordateproducere": "2026-12-28T09:31:32.830Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14425,16 +14430,21 @@
     "https://www.rabota.md/ru/locuri-de-munca/menedzher-po-zakupkam/147442": "2026-12-28T08:02:05.990Z",
     "https://www.rabota.md/ru/locuri-de-munca/junior-economist-bez-opyta-fara-experienta-800-usd-net/100646": "2026-12-28T08:31:45.777Z",
     "https://www.rabota.md/ru/locuri-de-munca/tehnician-inginer-service-pe-teren-tehnik-inzhener-vyezdnogo-servisa/142106": "2026-12-28T09:01:58.469Z",
-    "https://www.rabota.md/ru/locuri-de-munca/senior-auditor-moldova-office/100433": "2026-12-28T09:01:58.469Z"
+    "https://www.rabota.md/ru/locuri-de-munca/senior-auditor-moldova-office/100433": "2026-12-28T09:01:58.469Z",
+    "https://nofluffjobs.com/job/ai-security-solution-architect-link-group-warszawa": "2026-12-28T09:31:32.829Z",
+    "https://nofluffjobs.com/job/mid-net-backend-developer-manufacturo-remote": "2026-12-28T09:31:32.829Z",
+    "https://nofluffjobs.com/job/pmo-specialist-moondigo-warszawa-1": "2026-12-28T09:31:32.829Z",
+    "https://www.helloworld.rs/posao/Senior-Full-Stack-Mobile-Developer-Java-React-Native/Proximus-d.o.o/772799": "2026-12-28T09:31:32.830Z",
+    "https://www.rabota.md/ru/locuri-de-munca/operator-date-producere/145877": "2026-12-28T09:31:32.830Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-28T09:01:58.470Z",
+  "lastRunAt": "2026-12-28T09:31:32.830Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 44,
+      "fetched": 39,
       "matched": 0
     },
     "skillshot": {
@@ -14458,7 +14468,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 183,
+      "fetched": 146,
       "matched": 0
     },
     "cv_ee": {
@@ -14486,7 +14496,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 111,
+      "fetched": 116,
       "matched": 0
     },
     "bulldogjob_pl": {
