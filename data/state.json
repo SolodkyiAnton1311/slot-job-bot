@@ -7246,7 +7246,12 @@
     "engenious::financialcontroller": "2026-12-28T11:31:52.278Z",
     "essexsolutionsbalkandoo::itbusinesssystemsanalystsales": "2026-12-28T11:31:52.278Z",
     "moldovaemployer::designengineer": "2026-12-28T11:31:52.278Z",
-    "maltaemployer::underwriterlifeoperations": "2026-12-28T11:31:52.279Z"
+    "maltaemployer::underwriterlifeoperations": "2026-12-28T11:31:52.279Z",
+    "ingamejobemployer::monetizationmanager": "2026-12-28T12:02:07.505Z",
+    "itfsspzoo::phpdev7": "2026-12-28T12:02:07.506Z",
+    "lokey::qaspecialist": "2026-12-28T12:02:07.506Z",
+    "moldovaemployer::itprojectmanager": "2026-12-28T12:02:07.507Z",
+    "moldovaemployer::работникпроизводстваупаковщиккофежорыory": "2026-12-28T12:02:07.507Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14495,16 +14500,21 @@
     "https://nofluffjobs.com/job/financial-controller-engenious-krakow": "2026-12-28T11:31:52.278Z",
     "https://www.helloworld.rs/posao/IT-Business-Systems-Analyst-Sales/Essex-Solutions-Balkan-d.o.o/772843": "2026-12-28T11:31:52.278Z",
     "https://www.rabota.md/ru/locuri-de-munca/design-engineer/101819": "2026-12-28T11:31:52.278Z",
-    "https://jobsinmalta.com/job/insurance/underwriter-life-operations-92926": "2026-12-28T11:31:52.279Z"
+    "https://jobsinmalta.com/job/insurance/underwriter-life-operations-92926": "2026-12-28T11:31:52.279Z",
+    "https://ingamejob.com/en/job/monetization-manager-12": "2026-12-28T12:02:07.505Z",
+    "https://nofluffjobs.com/job/php-dev-7-itfs-warszawa": "2026-12-28T12:02:07.506Z",
+    "https://nofluffjobs.com/job/qa-specialist-lokey-warszawa": "2026-12-28T12:02:07.506Z",
+    "https://www.rabota.md/ru/locuri-de-munca/it-project-manager/147464": "2026-12-28T12:02:07.507Z",
+    "https://www.rabota.md/ru/locuri-de-munca/rabotnik-proizvodstva-upakovschik-kofe-zhory-ory/147033": "2026-12-28T12:02:07.507Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-28T11:31:52.279Z",
+  "lastRunAt": "2026-12-28T12:02:07.507Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 57,
+      "fetched": 38,
       "matched": 0
     },
     "skillshot": {
@@ -14512,11 +14522,11 @@
       "matched": 0
     },
     "ingamejob": {
-      "fetched": 37,
+      "fetched": 36,
       "matched": 0
     },
     "djinni": {
-      "fetched": 147,
+      "fetched": 148,
       "matched": 0
     },
     "dou_ua": {
@@ -14528,7 +14538,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 181,
+      "fetched": 154,
       "matched": 0
     },
     "cv_ee": {
@@ -14556,7 +14566,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 115,
+      "fetched": 111,
       "matched": 0
     },
     "bulldogjob_pl": {
