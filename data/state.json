@@ -7303,7 +7303,12 @@
     "staffamemployer::marketingdirector": "2026-12-28T15:01:59.444Z",
     "ingamejobemployer::seniorenvironmentarchitecturalconceptartist": "2026-12-28T15:31:54.144Z",
     "djinnicompany::seniorbusinessperformanceanalyst": "2026-12-28T15:31:54.144Z",
-    "doueuemployer::customersuccessmanagerfrommiddle": "2026-12-28T16:02:29.180Z"
+    "doueuemployer::customersuccessmanagerfrommiddle": "2026-12-28T16:02:29.180Z",
+    "xanadainvestments::emaildeliverabilitymanager": "2026-12-28T16:32:05.479Z",
+    "djinnicompany::junioraffiliatemanagerigaming": "2026-12-28T16:32:05.479Z",
+    "merixstudio::seniorfullstackdeveloper": "2026-12-28T16:32:05.479Z",
+    "moldovaemployer::servitoareуборщица9000leifm": "2026-12-28T16:32:05.480Z",
+    "moldovaemployer::soferdeschimbcurseinternationalecategoriaсeportcontainerконтейнеровоз": "2026-12-28T16:32:05.480Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14609,16 +14614,21 @@
     "https://staff.am/en/jobs/marketing/marketing-director-53": "2026-12-28T15:01:59.444Z",
     "https://ingamejob.com/en/job/senior-concept-artist-17": "2026-12-28T15:31:54.144Z",
     "https://djinni.co/jobs/863824-senior-business-performance-analyst/": "2026-12-28T15:31:54.144Z",
-    "https://dou.eu/jobs/17984733949c31": "2026-12-28T16:02:29.180Z"
+    "https://dou.eu/jobs/17984733949c31": "2026-12-28T16:02:29.180Z",
+    "https://ua.linkedin.com/jobs/view/email-deliverability-manager-at-xanada-investments-4501166757": "2026-12-28T16:32:05.479Z",
+    "https://djinni.co/jobs/863842-junior-affiliate-manager-igaming/": "2026-12-28T16:32:05.479Z",
+    "https://nofluffjobs.com/job/senior-fullstack-developer-merixstudio-remote": "2026-12-28T16:32:05.479Z",
+    "https://www.rabota.md/ru/locuri-de-munca/servitoare-uborschica-9000-lei-f-m/98077": "2026-12-28T16:32:05.480Z",
+    "https://www.rabota.md/ru/locuri-de-munca/sofer-de-schimb-curse-internationale-categoria-s-e-portcontainer-konteynerovoz/89909": "2026-12-28T16:32:05.480Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-28T16:02:29.181Z",
+  "lastRunAt": "2026-12-28T16:32:05.480Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 59,
+      "fetched": 56,
       "matched": 0
     },
     "skillshot": {
@@ -14642,7 +14652,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 171,
+      "fetched": 205,
       "matched": 0
     },
     "cv_ee": {
@@ -14666,7 +14676,7 @@
       "matched": 0
     },
     "hr_ge": {
-      "fetched": 24,
+      "fetched": 37,
       "matched": 0
     },
     "rabota_md": {
