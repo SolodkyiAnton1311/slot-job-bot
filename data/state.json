@@ -7238,7 +7238,15 @@
     "teletraderdoo::javadeveloper": "2026-12-28T11:01:56.075Z",
     "baksonltd::productmanager": "2026-12-28T11:01:56.075Z",
     "moldovaemployer::officeeventscoordinator": "2026-12-28T11:01:56.075Z",
-    "moldovaemployer::teklaengineer": "2026-12-28T11:01:56.076Z"
+    "moldovaemployer::teklaengineer": "2026-12-28T11:01:56.076Z",
+    "ndaigaming::vipmanager": "2026-12-28T11:31:52.276Z",
+    "dcgspzoo::javadeveloper": "2026-12-28T11:31:52.277Z",
+    "idegogroupspzoo::databricksdataengineer": "2026-12-28T11:31:52.277Z",
+    "cloudwarepolskaspzoo::technicalconsultantapmelasticstackobservability": "2026-12-28T11:31:52.278Z",
+    "engenious::financialcontroller": "2026-12-28T11:31:52.278Z",
+    "essexsolutionsbalkandoo::itbusinesssystemsanalystsales": "2026-12-28T11:31:52.278Z",
+    "moldovaemployer::designengineer": "2026-12-28T11:31:52.278Z",
+    "maltaemployer::underwriterlifeoperations": "2026-12-28T11:31:52.279Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14479,16 +14487,24 @@
     "https://www.helloworld.rs/posao/Java-Developer/TeleTrader-d.o.o/772823": "2026-12-28T11:01:56.075Z",
     "https://www.helloworld.rs/posao/Product-Manager/Bakson-LTD/772831": "2026-12-28T11:01:56.075Z",
     "https://www.rabota.md/ru/locuri-de-munca/office-events-coordinator/147446": "2026-12-28T11:01:56.075Z",
-    "https://www.rabota.md/ru/locuri-de-munca/tekla-engineer/141580": "2026-12-28T11:01:56.076Z"
+    "https://www.rabota.md/ru/locuri-de-munca/tekla-engineer/141580": "2026-12-28T11:01:56.076Z",
+    "https://cy.linkedin.com/jobs/view/vip-manager-at-nda-igaming-4501463291": "2026-12-28T11:31:52.276Z",
+    "https://nofluffjobs.com/job/java-developer-dcg-remote-1": "2026-12-28T11:31:52.277Z",
+    "https://nofluffjobs.com/job/databricks-data-engineer-idego-group-remote": "2026-12-28T11:31:52.277Z",
+    "https://nofluffjobs.com/job/technical-consultant-apm-elastic-stack-observability-cloudware-polska-warszawa": "2026-12-28T11:31:52.278Z",
+    "https://nofluffjobs.com/job/financial-controller-engenious-krakow": "2026-12-28T11:31:52.278Z",
+    "https://www.helloworld.rs/posao/IT-Business-Systems-Analyst-Sales/Essex-Solutions-Balkan-d.o.o/772843": "2026-12-28T11:31:52.278Z",
+    "https://www.rabota.md/ru/locuri-de-munca/design-engineer/101819": "2026-12-28T11:31:52.278Z",
+    "https://jobsinmalta.com/job/insurance/underwriter-life-operations-92926": "2026-12-28T11:31:52.279Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-28T11:01:56.076Z",
+  "lastRunAt": "2026-12-28T11:31:52.279Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 51,
+      "fetched": 57,
       "matched": 0
     },
     "skillshot": {
@@ -14512,7 +14528,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 133,
+      "fetched": 181,
       "matched": 0
     },
     "cv_ee": {
@@ -14540,7 +14556,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 105,
+      "fetched": 115,
       "matched": 0
     },
     "bulldogjob_pl": {
