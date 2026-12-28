@@ -7320,7 +7320,12 @@
     "gepardmedia::casinomanageronline": "2026-12-28T17:31:45.000Z",
     "maltaemployer::travelagentmaltesespeaking": "2026-12-28T17:31:45.003Z",
     "djinnicompany::financialaccountantfinancemanagerigaming": "2026-12-28T18:02:00.308Z",
-    "moldovaemployer::buctarsushicentru": "2026-12-28T18:02:00.309Z"
+    "moldovaemployer::buctarsushicentru": "2026-12-28T18:02:00.309Z",
+    "moldovaemployer::specialistmarketingvorbitorvorbitoaredelimbaitalian": "2026-12-28T18:32:08.131Z",
+    "moldovaemployer::ngrijitorngrijitoaredencperinormparial": "2026-12-28T18:32:08.131Z",
+    "moldovaemployer::sofercategoriaсecursemdroportcontainerконтейнеровоз": "2026-12-28T18:32:08.131Z",
+    "moldovaemployer::managercurenieapartamentenregimhotelierchiinu": "2026-12-28T18:32:08.131Z",
+    "moldovaemployer::managervnzrichiinuoseauahnceti374": "2026-12-28T18:32:08.131Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14643,16 +14648,21 @@
     "https://cy.linkedin.com/jobs/view/casino-manager-online-at-gepard-media-4505476101": "2026-12-28T17:31:45.000Z",
     "https://jobsinmalta.com/job/sales-business-development/travel-agent-maltese-speaking-101029": "2026-12-28T17:31:45.003Z",
     "https://djinni.co/jobs/863855-financial-accountant-finance-manager-igaming/": "2026-12-28T18:02:00.308Z",
-    "https://www.rabota.md/ru/locuri-de-munca/bucatar-sushi-centru/73657": "2026-12-28T18:02:00.309Z"
+    "https://www.rabota.md/ru/locuri-de-munca/bucatar-sushi-centru/73657": "2026-12-28T18:02:00.309Z",
+    "https://www.rabota.md/ru/locuri-de-munca/specialist-marketing-vorbitor-vorbitoare-de-limba-italiana/147015": "2026-12-28T18:32:08.131Z",
+    "https://www.rabota.md/ru/locuri-de-munca/ingrijitor-ingrijitoare-de-incaperi-norma-partiala/147467": "2026-12-28T18:32:08.131Z",
+    "https://www.rabota.md/ru/locuri-de-munca/sofer-categoria-s-e-curse-md-ro-portcontainer-konteynerovoz/126432": "2026-12-28T18:32:08.131Z",
+    "https://www.rabota.md/ru/locuri-de-munca/manager-curatenie-apartamente-in-regim-hotelier-chisinau/147348": "2026-12-28T18:32:08.131Z",
+    "https://www.rabota.md/ru/locuri-de-munca/manager-vanzari-chisinau-soseaua-hancesti-374/147465": "2026-12-28T18:32:08.131Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-28T18:02:00.310Z",
+  "lastRunAt": "2026-12-28T18:32:08.132Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 43,
+      "fetched": 56,
       "matched": 0
     },
     "skillshot": {
@@ -14676,7 +14686,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 217,
+      "fetched": 215,
       "matched": 0
     },
     "cv_ee": {
@@ -14704,7 +14714,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 114,
+      "fetched": 115,
       "matched": 0
     },
     "bulldogjob_pl": {
