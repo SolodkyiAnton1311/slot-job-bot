@@ -7318,7 +7318,9 @@
     "moldovaemployer::hrprojectmanageranalyticsplanning": "2026-12-28T17:02:11.623Z",
     "moldovaemployer::кассирвsportlandiaбуюканы": "2026-12-28T17:02:11.623Z",
     "gepardmedia::casinomanageronline": "2026-12-28T17:31:45.000Z",
-    "maltaemployer::travelagentmaltesespeaking": "2026-12-28T17:31:45.003Z"
+    "maltaemployer::travelagentmaltesespeaking": "2026-12-28T17:31:45.003Z",
+    "djinnicompany::financialaccountantfinancemanagerigaming": "2026-12-28T18:02:00.308Z",
+    "moldovaemployer::buctarsushicentru": "2026-12-28T18:02:00.309Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14639,16 +14641,18 @@
     "https://www.rabota.md/ru/locuri-de-munca/hr-project-manager-analytics-planning/145102": "2026-12-28T17:02:11.623Z",
     "https://www.rabota.md/ru/locuri-de-munca/kassir-v-sportlandia-buyukany/58721": "2026-12-28T17:02:11.623Z",
     "https://cy.linkedin.com/jobs/view/casino-manager-online-at-gepard-media-4505476101": "2026-12-28T17:31:45.000Z",
-    "https://jobsinmalta.com/job/sales-business-development/travel-agent-maltese-speaking-101029": "2026-12-28T17:31:45.003Z"
+    "https://jobsinmalta.com/job/sales-business-development/travel-agent-maltese-speaking-101029": "2026-12-28T17:31:45.003Z",
+    "https://djinni.co/jobs/863855-financial-accountant-finance-manager-igaming/": "2026-12-28T18:02:00.308Z",
+    "https://www.rabota.md/ru/locuri-de-munca/bucatar-sushi-centru/73657": "2026-12-28T18:02:00.309Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-28T17:31:45.004Z",
+  "lastRunAt": "2026-12-28T18:02:00.310Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 52,
+      "fetched": 43,
       "matched": 0
     },
     "skillshot": {
@@ -14672,7 +14676,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 201,
+      "fetched": 217,
       "matched": 0
     },
     "cv_ee": {
@@ -14700,7 +14704,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 114,
       "matched": 0
     },
     "bulldogjob_pl": {
