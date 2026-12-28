@@ -7302,7 +7302,8 @@
     "staffamemployer::headofsales": "2026-12-28T15:01:59.444Z",
     "staffamemployer::marketingdirector": "2026-12-28T15:01:59.444Z",
     "ingamejobemployer::seniorenvironmentarchitecturalconceptartist": "2026-12-28T15:31:54.144Z",
-    "djinnicompany::seniorbusinessperformanceanalyst": "2026-12-28T15:31:54.144Z"
+    "djinnicompany::seniorbusinessperformanceanalyst": "2026-12-28T15:31:54.144Z",
+    "doueuemployer::customersuccessmanagerfrommiddle": "2026-12-28T16:02:29.180Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14607,16 +14608,17 @@
     "https://staff.am/en/jobs/sales-management/head-of-sales-58": "2026-12-28T15:01:59.444Z",
     "https://staff.am/en/jobs/marketing/marketing-director-53": "2026-12-28T15:01:59.444Z",
     "https://ingamejob.com/en/job/senior-concept-artist-17": "2026-12-28T15:31:54.144Z",
-    "https://djinni.co/jobs/863824-senior-business-performance-analyst/": "2026-12-28T15:31:54.144Z"
+    "https://djinni.co/jobs/863824-senior-business-performance-analyst/": "2026-12-28T15:31:54.144Z",
+    "https://dou.eu/jobs/17984733949c31": "2026-12-28T16:02:29.180Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-28T15:31:54.146Z",
+  "lastRunAt": "2026-12-28T16:02:29.181Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 52,
+      "fetched": 59,
       "matched": 0
     },
     "skillshot": {
@@ -14640,7 +14642,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 201,
+      "fetched": 171,
       "matched": 0
     },
     "cv_ee": {
@@ -14664,11 +14666,11 @@
       "matched": 0
     },
     "hr_ge": {
-      "fetched": 37,
+      "fetched": 24,
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 115,
       "matched": 0
     },
     "bulldogjob_pl": {
