@@ -7258,7 +7258,20 @@
     "dcg::middleofficeanalyst": "2026-12-28T12:31:39.824Z",
     "falckdigitaltechnologypolandspzoo::hrstudentassistant": "2026-12-28T12:31:39.824Z",
     "baksonltd::kubernetesplatformengineer": "2026-12-28T12:31:39.824Z",
-    "maltaemployer::seniorassociatetmtcompetitionandpublicprocurement": "2026-12-28T12:31:39.824Z"
+    "maltaemployer::seniorassociatetmtcompetitionandpublicprocurement": "2026-12-28T12:31:39.824Z",
+    "higaming::biengineerbianalyst": "2026-12-28T13:02:00.205Z",
+    "ingamejobemployer::seniorpublishingproducerpuzzle": "2026-12-28T13:02:00.205Z",
+    "linkgroup::dataanalyticsconsultant": "2026-12-28T13:02:00.206Z",
+    "itfsspzoo::seniormanualtester": "2026-12-28T13:02:00.206Z",
+    "idegogroupspzoo::seniornetbackenddeveloper": "2026-12-28T13:02:00.206Z",
+    "astekpolska::informationsecuritycompliancespecialistkmkm": "2026-12-28T13:02:00.206Z",
+    "astekpolska::testcoordinatorinfrastructurerecoverykmkm": "2026-12-28T13:02:00.206Z",
+    "lufthansasystemspoland::teamleaderzespouitzbackgroundemtechnicznym": "2026-12-28T13:02:00.206Z",
+    "linkgroup::techleadaisoftwaredevelopment": "2026-12-28T13:02:00.207Z",
+    "itconnect::seniornetdeveloper": "2026-12-28T13:02:00.207Z",
+    "itconnect::juniordatamanagementspecialist": "2026-12-28T13:02:00.207Z",
+    "moldovaemployer::specialistitparttime": "2026-12-28T13:02:00.207Z",
+    "moldovaemployer::директорпомаркетингуheadofmarketingзаработнаяплатаот1500вмесяц": "2026-12-28T13:02:00.207Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14519,16 +14532,29 @@
     "https://nofluffjobs.com/job/middle-office-analyst-dcg-warszawa": "2026-12-28T12:31:39.824Z",
     "https://nofluffjobs.com/job/hr-student-assistant-falck-digital-technology-poland-warsaw-2": "2026-12-28T12:31:39.824Z",
     "https://www.helloworld.rs/posao/Kubernetes-Platform-Engineer/Bakson-LTD/772839": "2026-12-28T12:31:39.824Z",
-    "https://jobsinmalta.com/job/legal/senior-associate-tmt-competition-and-public-procurement-85510": "2026-12-28T12:31:39.824Z"
+    "https://jobsinmalta.com/job/legal/senior-associate-tmt-competition-and-public-procurement-85510": "2026-12-28T12:31:39.824Z",
+    "https://cy.linkedin.com/jobs/view/bi-engineer-bi-analyst-at-higaming-4506685812": "2026-12-28T13:02:00.205Z",
+    "https://ingamejob.com/en/job/senior-publishing-producer-puzzle": "2026-12-28T13:02:00.205Z",
+    "https://nofluffjobs.com/job/data-analytics-consultant-link-group-remote": "2026-12-28T13:02:00.206Z",
+    "https://nofluffjobs.com/job/senior-manual-tester-itfs-remote": "2026-12-28T13:02:00.206Z",
+    "https://nofluffjobs.com/job/senior-net-backend-developer-idego-group-remote": "2026-12-28T13:02:00.206Z",
+    "https://nofluffjobs.com/job/information-security-compliance-specialist-k-m-k-m-astek-polska-warszawa": "2026-12-28T13:02:00.206Z",
+    "https://nofluffjobs.com/job/test-coordinator-infrastructure-recovery-k-m-k-m-astek-polska-warszawa": "2026-12-28T13:02:00.206Z",
+    "https://nofluffjobs.com/job/team-leader-zespolu-it-z-backgroundem-technicznym-lufthansa-systems-poland-gdansk": "2026-12-28T13:02:00.206Z",
+    "https://nofluffjobs.com/job/tech-lead-ai-software-development-link-group-warszawa": "2026-12-28T13:02:00.207Z",
+    "https://nofluffjobs.com/job/senior-net-developer-itconnect-wroclaw": "2026-12-28T13:02:00.207Z",
+    "https://nofluffjobs.com/job/junior-data-management-specialist-itconnect-lodz": "2026-12-28T13:02:00.207Z",
+    "https://www.rabota.md/ru/locuri-de-munca/specialist-it-part-time/147470": "2026-12-28T13:02:00.207Z",
+    "https://www.rabota.md/ru/locuri-de-munca/direktor-po-marketingu-head-of-marketing-zarabotnaya-plata-ot-1-500-v-mesyac/147473": "2026-12-28T13:02:00.207Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-28T12:31:39.825Z",
+  "lastRunAt": "2026-12-28T13:02:00.208Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 52,
+      "fetched": 60,
       "matched": 0
     },
     "skillshot": {
@@ -14536,11 +14562,11 @@
       "matched": 0
     },
     "ingamejob": {
-      "fetched": 36,
+      "fetched": 37,
       "matched": 0
     },
     "djinni": {
-      "fetched": 149,
+      "fetched": 148,
       "matched": 0
     },
     "dou_ua": {
@@ -14552,7 +14578,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 84,
+      "fetched": 92,
       "matched": 0
     },
     "cv_ee": {
@@ -14580,7 +14606,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 114,
+      "fetched": 115,
       "matched": 0
     },
     "bulldogjob_pl": {
@@ -14596,7 +14622,7 @@
       "matched": 0
     },
     "cvbankas_lt": {
-      "fetched": 0,
+      "fetched": 16,
       "matched": 0
     },
     "cvkeskus_ee": {
