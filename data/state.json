@@ -7331,7 +7331,8 @@
     "moldovaemployer::curierlivraredeflori": "2026-12-28T19:31:40.259Z",
     "moldovaemployer::курьердоставкацветов": "2026-12-28T19:31:40.259Z",
     "moldovaemployer::ofercurierlivrareflori": "2026-12-28T19:31:40.259Z",
-    "djinnicompany::customersupporttligaming": "2026-12-28T20:32:16.296Z"
+    "djinnicompany::customersupporttligaming": "2026-12-28T20:32:16.296Z",
+    "scalo::productownerbpmprocessautomation": "2026-12-28T23:02:12.388Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14665,16 +14666,17 @@
     "https://www.rabota.md/ru/locuri-de-munca/curier-livrare-de-flori/65914": "2026-12-28T19:31:40.259Z",
     "https://www.rabota.md/ru/locuri-de-munca/kurer-dostavka-cvetov/65913": "2026-12-28T19:31:40.259Z",
     "https://www.rabota.md/ru/locuri-de-munca/sofer-curier-livrare-flori/123861": "2026-12-28T19:31:40.259Z",
-    "https://djinni.co/jobs/863859-customer-support-tl-igaming/": "2026-12-28T20:32:16.296Z"
+    "https://djinni.co/jobs/863859-customer-support-tl-igaming/": "2026-12-28T20:32:16.296Z",
+    "https://nofluffjobs.com/job/product-owner-bpm-process-automation-scalo-warszawa": "2026-12-28T23:02:12.388Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-28T22:31:37.163Z",
+  "lastRunAt": "2026-12-28T23:02:12.389Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 45,
+      "fetched": 47,
       "matched": 0
     },
     "skillshot": {
@@ -14698,7 +14700,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 99,
+      "fetched": 66,
       "matched": 0
     },
     "cv_ee": {
@@ -14742,7 +14744,7 @@
       "matched": 0
     },
     "cvbankas_lt": {
-      "fetched": 0,
+      "fetched": 16,
       "matched": 0
     },
     "cvkeskus_ee": {
