@@ -7216,7 +7216,11 @@
     "manufacturo::midnetbackenddeveloper": "2026-12-28T09:31:32.829Z",
     "moondigospzoo::pmospecialist": "2026-12-28T09:31:32.829Z",
     "proximusdoo::seniorfullstackmobiledeveloperjavareactnative": "2026-12-28T09:31:32.830Z",
-    "moldovaemployer::operatordateproducere": "2026-12-28T09:31:32.830Z"
+    "moldovaemployer::operatordateproducere": "2026-12-28T09:31:32.830Z",
+    "avengaagencjapracynrkraz8448::infrastructurerecoverytestcoordinator": "2026-12-28T10:01:52.981Z",
+    "darizespzoo::seniorjavaengineer": "2026-12-28T10:01:52.981Z",
+    "edgeonesolutionsspzoo::seniorjavadeveloperottvideostreamingadtech": "2026-12-28T10:01:52.981Z",
+    "linkgroup::azuredevelopernet": "2026-12-28T10:01:52.982Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14435,16 +14439,20 @@
     "https://nofluffjobs.com/job/mid-net-backend-developer-manufacturo-remote": "2026-12-28T09:31:32.829Z",
     "https://nofluffjobs.com/job/pmo-specialist-moondigo-warszawa-1": "2026-12-28T09:31:32.829Z",
     "https://www.helloworld.rs/posao/Senior-Full-Stack-Mobile-Developer-Java-React-Native/Proximus-d.o.o/772799": "2026-12-28T09:31:32.830Z",
-    "https://www.rabota.md/ru/locuri-de-munca/operator-date-producere/145877": "2026-12-28T09:31:32.830Z"
+    "https://www.rabota.md/ru/locuri-de-munca/operator-date-producere/145877": "2026-12-28T09:31:32.830Z",
+    "https://nofluffjobs.com/job/infrastructure-recovery-test-coordinator-avenga-agencja-pracy-nr-kraz-8448-gdansk": "2026-12-28T10:01:52.981Z",
+    "https://nofluffjobs.com/job/senior-java-engineer-darize-warszawa": "2026-12-28T10:01:52.981Z",
+    "https://nofluffjobs.com/job/senior-java-developer-ott-video-streaming-adtech-edge-one-solutions-warszawa": "2026-12-28T10:01:52.981Z",
+    "https://nofluffjobs.com/job/azure-developer-net-link-group-warszawa": "2026-12-28T10:01:52.982Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-28T09:31:32.830Z",
+  "lastRunAt": "2026-12-28T10:01:52.983Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 39,
+      "fetched": 48,
       "matched": 0
     },
     "skillshot": {
@@ -14468,7 +14476,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 146,
+      "fetched": 122,
       "matched": 0
     },
     "cv_ee": {
@@ -14496,7 +14504,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 111,
       "matched": 0
     },
     "bulldogjob_pl": {
