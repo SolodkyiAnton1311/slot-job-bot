@@ -7226,7 +7226,19 @@
     "engenious::marketingmanager": "2026-12-28T10:31:59.764Z",
     "moldovaemployer::remotesalesrepresentativesbasedinmoldova": "2026-12-28T10:31:59.765Z",
     "moldovaemployer::oferexpeditororchiinu": "2026-12-28T10:31:59.765Z",
-    "maltaemployer::auditor": "2026-12-28T10:31:59.765Z"
+    "maltaemployer::auditor": "2026-12-28T10:31:59.765Z",
+    "ingamejobemployer::gameproducer": "2026-12-28T11:01:56.074Z",
+    "ingamejobemployer::productmanageradmonetizationadtech": "2026-12-28T11:01:56.074Z",
+    "djinnicompany::customersupportmanagerheadofcustomersupportigaming": "2026-12-28T11:01:56.074Z",
+    "newgmedia::customersupportmanagerheadofcustomersupportigaming": "2026-12-28T11:01:56.075Z",
+    "falckdigitaltechnology::oracleplatformarchitecthcmerp": "2026-12-28T11:01:56.075Z",
+    "veritahr::deliverylead": "2026-12-28T11:01:56.075Z",
+    "akademialeonakomiskiego::analitykbiznesowysystemowykmpionit": "2026-12-28T11:01:56.075Z",
+    "baksonltd::aiarchitect": "2026-12-28T11:01:56.075Z",
+    "teletraderdoo::javadeveloper": "2026-12-28T11:01:56.075Z",
+    "baksonltd::productmanager": "2026-12-28T11:01:56.075Z",
+    "moldovaemployer::officeeventscoordinator": "2026-12-28T11:01:56.075Z",
+    "moldovaemployer::teklaengineer": "2026-12-28T11:01:56.076Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14455,16 +14467,28 @@
     "https://nofluffjobs.com/job/marketing-manager-engenious-krakow": "2026-12-28T10:31:59.764Z",
     "https://www.rabota.md/ru/locuri-de-munca/remote-sales-representatives-based-in-moldova/143205": "2026-12-28T10:31:59.765Z",
     "https://www.rabota.md/ru/locuri-de-munca/sofer-expeditor-or-chisinau/130601": "2026-12-28T10:31:59.765Z",
-    "https://jobsinmalta.com/job/accounting/auditor-99724": "2026-12-28T10:31:59.765Z"
+    "https://jobsinmalta.com/job/accounting/auditor-99724": "2026-12-28T10:31:59.765Z",
+    "https://ingamejob.com/en/job/game-producer-97": "2026-12-28T11:01:56.074Z",
+    "https://ingamejob.com/en/job/product-manager-ad-monetization-ad-tech": "2026-12-28T11:01:56.074Z",
+    "https://djinni.co/jobs/852742-customer-support-manager-head-of-customer-sup/": "2026-12-28T11:01:56.074Z",
+    "https://jobs.dou.ua/companies/newgmedia/vacancies/376263/": "2026-12-28T11:01:56.075Z",
+    "https://nofluffjobs.com/job/oracle-platform-architect-hcm-erp-falck-digital-technology-remote": "2026-12-28T11:01:56.075Z",
+    "https://nofluffjobs.com/job/delivery-lead-verita-hr-krakow": "2026-12-28T11:01:56.075Z",
+    "https://nofluffjobs.com/job/analityk-biznesowy-systemowy-k-m-pion-it-akademia-leona-kozminskiego-warszawa": "2026-12-28T11:01:56.075Z",
+    "https://www.helloworld.rs/posao/AI-Architect/Bakson-LTD/772834": "2026-12-28T11:01:56.075Z",
+    "https://www.helloworld.rs/posao/Java-Developer/TeleTrader-d.o.o/772823": "2026-12-28T11:01:56.075Z",
+    "https://www.helloworld.rs/posao/Product-Manager/Bakson-LTD/772831": "2026-12-28T11:01:56.075Z",
+    "https://www.rabota.md/ru/locuri-de-munca/office-events-coordinator/147446": "2026-12-28T11:01:56.075Z",
+    "https://www.rabota.md/ru/locuri-de-munca/tekla-engineer/141580": "2026-12-28T11:01:56.076Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-28T10:31:59.766Z",
+  "lastRunAt": "2026-12-28T11:01:56.076Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 43,
+      "fetched": 51,
       "matched": 0
     },
     "skillshot": {
@@ -14476,7 +14500,7 @@
       "matched": 0
     },
     "djinni": {
-      "fetched": 146,
+      "fetched": 147,
       "matched": 0
     },
     "dou_ua": {
@@ -14488,7 +14512,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 95,
+      "fetched": 133,
       "matched": 0
     },
     "cv_ee": {
@@ -14516,7 +14540,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 114,
+      "fetched": 105,
       "matched": 0
     },
     "bulldogjob_pl": {
