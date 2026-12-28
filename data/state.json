@@ -7282,7 +7282,15 @@
     "ingamejobemployer::producergameartparttime": "2026-12-28T14:02:13.675Z",
     "djinnicompany::affiliatemanagercryptoigaming": "2026-12-28T14:02:13.676Z",
     "djinnicompany::b2bmarketingandbrandmanagerigaming": "2026-12-28T14:02:13.676Z",
-    "moldovaemployer::socialmediacontentcreator": "2026-12-28T14:02:13.677Z"
+    "moldovaemployer::socialmediacontentcreator": "2026-12-28T14:02:13.677Z",
+    "djinnicompany::tiktokmediabuyerigaminggambling": "2026-12-28T14:32:01.226Z",
+    "mindboxspzoo::automationengineer": "2026-12-28T14:32:01.227Z",
+    "staffamemployer::interiorexteriordesignteamlead": "2026-12-28T14:32:01.228Z",
+    "staffamemployer::uiuxdesigner": "2026-12-28T14:32:01.228Z",
+    "staffamemployer::backenddeveloper": "2026-12-28T14:32:01.228Z",
+    "moldovaemployer::buctartucanocoffeedecebal": "2026-12-28T14:32:01.229Z",
+    "moldovaemployer::buctartucanocoffeecentru": "2026-12-28T14:32:01.229Z",
+    "maltaemployer::productionmaintenancetechnicianbeverageliquidlines": "2026-12-28T14:32:01.230Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14567,16 +14575,24 @@
     "https://ingamejob.com/en/job/producer-game-art-part-time": "2026-12-28T14:02:13.675Z",
     "https://djinni.co/jobs/858615-affiliate-manager-crypto-igaming/": "2026-12-28T14:02:13.676Z",
     "https://djinni.co/jobs/863808-b2b-marketing-and-brand-manager-igaming/": "2026-12-28T14:02:13.676Z",
-    "https://www.rabota.md/ru/locuri-de-munca/social-media-content-creator/134138": "2026-12-28T14:02:13.677Z"
+    "https://www.rabota.md/ru/locuri-de-munca/social-media-content-creator/134138": "2026-12-28T14:02:13.677Z",
+    "https://djinni.co/jobs/838760-tiktok-media-buyer-igaming-gambling/": "2026-12-28T14:32:01.226Z",
+    "https://nofluffjobs.com/job/automation-engineer-mindbox-krakow-4": "2026-12-28T14:32:01.227Z",
+    "https://staff.am/en/jobs/other-it/interior-exterior-design-team-lead": "2026-12-28T14:32:01.228Z",
+    "https://staff.am/en/jobs/web-design/uiux-designer-1295": "2026-12-28T14:32:01.228Z",
+    "https://staff.am/en/jobs/other-it/backend-developer-149": "2026-12-28T14:32:01.228Z",
+    "https://www.rabota.md/ru/locuri-de-munca/bucatar-tucano-coffee-decebal/146834": "2026-12-28T14:32:01.229Z",
+    "https://www.rabota.md/ru/locuri-de-munca/bucatar-tucano-coffee-centru/146831": "2026-12-28T14:32:01.229Z",
+    "https://jobsinmalta.com/job/skilled-work/production-maintenance-technician-beverage-liquid-lines-102140": "2026-12-28T14:32:01.230Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-28T14:02:13.677Z",
+  "lastRunAt": "2026-12-28T14:32:01.230Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 42,
+      "fetched": 40,
       "matched": 0
     },
     "skillshot": {
@@ -14600,7 +14616,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 106,
+      "fetched": 171,
       "matched": 0
     },
     "cv_ee": {
@@ -14616,7 +14632,7 @@
       "matched": 0
     },
     "staff_am": {
-      "fetched": 65,
+      "fetched": 68,
       "matched": 0
     },
     "helloworld_rs": {
@@ -14628,7 +14644,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 118,
+      "fetched": 116,
       "matched": 0
     },
     "bulldogjob_pl": {
