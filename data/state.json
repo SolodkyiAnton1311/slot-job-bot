@@ -7209,7 +7209,9 @@
     "getglobalengineeringtechnologies::juniorsysopsengineer": "2026-12-28T08:02:05.990Z",
     "moldovaemployer::smmменеджерадминистраторсайта": "2026-12-28T08:02:05.990Z",
     "moldovaemployer::менеджерпозакупкам": "2026-12-28T08:02:05.990Z",
-    "moldovaemployer::junioreconomistбезопытаfrexperien800usdnet": "2026-12-28T08:31:45.777Z"
+    "moldovaemployer::junioreconomistбезопытаfrexperien800usdnet": "2026-12-28T08:31:45.777Z",
+    "moldovaemployer::tehnicianinginerservicepeterenтехникинженервыездногосервиса": "2026-12-28T09:01:58.469Z",
+    "moldovaemployer::seniorauditormoldovaoffice": "2026-12-28T09:01:58.469Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14421,16 +14423,18 @@
     "https://www.helloworld.rs/posao/Junior-SysOps-Engineer/GET-Global-Engineering-Technologies/772738": "2026-12-28T08:02:05.990Z",
     "https://www.rabota.md/ru/locuri-de-munca/smm-menedzher-administrator-sayta/147444": "2026-12-28T08:02:05.990Z",
     "https://www.rabota.md/ru/locuri-de-munca/menedzher-po-zakupkam/147442": "2026-12-28T08:02:05.990Z",
-    "https://www.rabota.md/ru/locuri-de-munca/junior-economist-bez-opyta-fara-experienta-800-usd-net/100646": "2026-12-28T08:31:45.777Z"
+    "https://www.rabota.md/ru/locuri-de-munca/junior-economist-bez-opyta-fara-experienta-800-usd-net/100646": "2026-12-28T08:31:45.777Z",
+    "https://www.rabota.md/ru/locuri-de-munca/tehnician-inginer-service-pe-teren-tehnik-inzhener-vyezdnogo-servisa/142106": "2026-12-28T09:01:58.469Z",
+    "https://www.rabota.md/ru/locuri-de-munca/senior-auditor-moldova-office/100433": "2026-12-28T09:01:58.469Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-28T08:31:45.778Z",
+  "lastRunAt": "2026-12-28T09:01:58.470Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 59,
+      "fetched": 44,
       "matched": 0
     },
     "skillshot": {
@@ -14454,7 +14458,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 212,
+      "fetched": 183,
       "matched": 0
     },
     "cv_ee": {
@@ -14470,7 +14474,7 @@
       "matched": 0
     },
     "staff_am": {
-      "fetched": 64,
+      "fetched": 65,
       "matched": 0
     },
     "helloworld_rs": {
@@ -14482,7 +14486,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 105,
+      "fetched": 111,
       "matched": 0
     },
     "bulldogjob_pl": {
