@@ -7300,7 +7300,9 @@
     "dcg::seniorjavadeveloper": "2026-12-28T15:01:59.444Z",
     "staffamemployer::sounddesigner": "2026-12-28T15:01:59.444Z",
     "staffamemployer::headofsales": "2026-12-28T15:01:59.444Z",
-    "staffamemployer::marketingdirector": "2026-12-28T15:01:59.444Z"
+    "staffamemployer::marketingdirector": "2026-12-28T15:01:59.444Z",
+    "ingamejobemployer::seniorenvironmentarchitecturalconceptartist": "2026-12-28T15:31:54.144Z",
+    "djinnicompany::seniorbusinessperformanceanalyst": "2026-12-28T15:31:54.144Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14603,16 +14605,18 @@
     "https://nofluffjobs.com/job/senior-java-developer-dcg-krakow-4": "2026-12-28T15:01:59.444Z",
     "https://staff.am/en/jobs/other-it/sound-designer-11": "2026-12-28T15:01:59.444Z",
     "https://staff.am/en/jobs/sales-management/head-of-sales-58": "2026-12-28T15:01:59.444Z",
-    "https://staff.am/en/jobs/marketing/marketing-director-53": "2026-12-28T15:01:59.444Z"
+    "https://staff.am/en/jobs/marketing/marketing-director-53": "2026-12-28T15:01:59.444Z",
+    "https://ingamejob.com/en/job/senior-concept-artist-17": "2026-12-28T15:31:54.144Z",
+    "https://djinni.co/jobs/863824-senior-business-performance-analyst/": "2026-12-28T15:31:54.144Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-28T15:01:59.445Z",
+  "lastRunAt": "2026-12-28T15:31:54.146Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 53,
+      "fetched": 52,
       "matched": 0
     },
     "skillshot": {
@@ -14636,7 +14640,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 153,
+      "fetched": 201,
       "matched": 0
     },
     "cv_ee": {
@@ -14664,7 +14668,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 103,
+      "fetched": 116,
       "matched": 0
     },
     "bulldogjob_pl": {
@@ -14680,7 +14684,7 @@
       "matched": 0
     },
     "cvbankas_lt": {
-      "fetched": 0,
+      "fetched": 16,
       "matched": 0
     },
     "cvkeskus_ee": {
