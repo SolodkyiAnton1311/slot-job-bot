@@ -7205,7 +7205,10 @@
     "enlightengineeringdoo::mediordataengineeraiml": "2026-12-28T07:02:16.601Z",
     "moldovaemployer::asistentdevinzaribijuterii": "2026-12-28T07:02:16.601Z",
     "moldovaemployer::ассистентпопродажамювелирныхизделий": "2026-12-28T07:02:16.601Z",
-    "doueuemployer::computervisionengineer": "2026-12-28T07:31:34.950Z"
+    "doueuemployer::computervisionengineer": "2026-12-28T07:31:34.950Z",
+    "getglobalengineeringtechnologies::juniorsysopsengineer": "2026-12-28T08:02:05.990Z",
+    "moldovaemployer::smmменеджерадминистраторсайта": "2026-12-28T08:02:05.990Z",
+    "moldovaemployer::менеджерпозакупкам": "2026-12-28T08:02:05.990Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14413,16 +14416,19 @@
     "https://www.helloworld.rs/posao/Medior-Data-Engineer-AIML/Enlight-Engineering-d.o.o/772728": "2026-12-28T07:02:16.601Z",
     "https://www.rabota.md/ru/locuri-de-munca/asistent-de-vinzari-bijuterii/112584": "2026-12-28T07:02:16.601Z",
     "https://www.rabota.md/ru/locuri-de-munca/assistent-po-prodazham-yuvelirnyh-izdeliy/112585": "2026-12-28T07:02:16.601Z",
-    "https://dou.eu/jobs/1798441648488b": "2026-12-28T07:31:34.950Z"
+    "https://dou.eu/jobs/1798441648488b": "2026-12-28T07:31:34.950Z",
+    "https://www.helloworld.rs/posao/Junior-SysOps-Engineer/GET-Global-Engineering-Technologies/772738": "2026-12-28T08:02:05.990Z",
+    "https://www.rabota.md/ru/locuri-de-munca/smm-menedzher-administrator-sayta/147444": "2026-12-28T08:02:05.990Z",
+    "https://www.rabota.md/ru/locuri-de-munca/menedzher-po-zakupkam/147442": "2026-12-28T08:02:05.990Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-28T07:31:34.951Z",
+  "lastRunAt": "2026-12-28T08:02:05.991Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 51,
+      "fetched": 41,
       "matched": 0
     },
     "skillshot": {
@@ -14446,7 +14452,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 134,
+      "fetched": 198,
       "matched": 0
     },
     "cv_ee": {
@@ -14474,7 +14480,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 107,
       "matched": 0
     },
     "bulldogjob_pl": {
