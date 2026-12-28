@@ -7201,7 +7201,10 @@
     "evloai::mobileengineeriosandroid": "2026-12-27T18:31:42.026Z",
     "maltaemployer::furnitureinstallers": "2026-12-27T19:31:38.062Z",
     "moldovaemployer::fizicianphysicistwithonboardingingermanyfollowedbeemploymentinchisinau": "2026-12-28T06:31:41.702Z",
-    "moldovaemployer::juniorpcblayoutdesignerwithonboardingingermanyfollowedbyemploymentinchisinau": "2026-12-28T06:31:41.702Z"
+    "moldovaemployer::juniorpcblayoutdesignerwithonboardingingermanyfollowedbyemploymentinchisinau": "2026-12-28T06:31:41.702Z",
+    "enlightengineeringdoo::mediordataengineeraiml": "2026-12-28T07:02:16.601Z",
+    "moldovaemployer::asistentdevinzaribijuterii": "2026-12-28T07:02:16.601Z",
+    "moldovaemployer::ассистентпопродажамювелирныхизделий": "2026-12-28T07:02:16.601Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14405,16 +14408,19 @@
     "https://www.linkedin.com/jobs/view/mobile-engineer-ios-android-at-evlo-ai-4505531432": "2026-12-27T18:31:42.026Z",
     "https://jobsinmalta.com/job/skilled-work/furniture-installers-95057": "2026-12-27T19:31:38.062Z",
     "https://www.rabota.md/ru/locuri-de-munca/fizician-physicist-with-onboarding-in-germany-followed-be-employment-in-chisinau/147147": "2026-12-28T06:31:41.702Z",
-    "https://www.rabota.md/ru/locuri-de-munca/junior-pcb-layout-designer-with-onboarding-in-germany-followed-by-employment-in-chisinau/147369": "2026-12-28T06:31:41.702Z"
+    "https://www.rabota.md/ru/locuri-de-munca/junior-pcb-layout-designer-with-onboarding-in-germany-followed-by-employment-in-chisinau/147369": "2026-12-28T06:31:41.702Z",
+    "https://www.helloworld.rs/posao/Medior-Data-Engineer-AIML/Enlight-Engineering-d.o.o/772728": "2026-12-28T07:02:16.601Z",
+    "https://www.rabota.md/ru/locuri-de-munca/asistent-de-vinzari-bijuterii/112584": "2026-12-28T07:02:16.601Z",
+    "https://www.rabota.md/ru/locuri-de-munca/assistent-po-prodazham-yuvelirnyh-izdeliy/112585": "2026-12-28T07:02:16.601Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-28T06:31:41.703Z",
+  "lastRunAt": "2026-12-28T07:02:16.602Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 39,
+      "fetched": 50,
       "matched": 0
     },
     "skillshot": {
@@ -14438,7 +14444,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 71,
+      "fetched": 134,
       "matched": 0
     },
     "cv_ee": {
@@ -14466,7 +14472,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 110,
+      "fetched": 113,
       "matched": 0
     },
     "bulldogjob_pl": {
