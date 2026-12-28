@@ -7204,7 +7204,8 @@
     "moldovaemployer::juniorpcblayoutdesignerwithonboardingingermanyfollowedbyemploymentinchisinau": "2026-12-28T06:31:41.702Z",
     "enlightengineeringdoo::mediordataengineeraiml": "2026-12-28T07:02:16.601Z",
     "moldovaemployer::asistentdevinzaribijuterii": "2026-12-28T07:02:16.601Z",
-    "moldovaemployer::ассистентпопродажамювелирныхизделий": "2026-12-28T07:02:16.601Z"
+    "moldovaemployer::ассистентпопродажамювелирныхизделий": "2026-12-28T07:02:16.601Z",
+    "doueuemployer::computervisionengineer": "2026-12-28T07:31:34.950Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14411,16 +14412,17 @@
     "https://www.rabota.md/ru/locuri-de-munca/junior-pcb-layout-designer-with-onboarding-in-germany-followed-by-employment-in-chisinau/147369": "2026-12-28T06:31:41.702Z",
     "https://www.helloworld.rs/posao/Medior-Data-Engineer-AIML/Enlight-Engineering-d.o.o/772728": "2026-12-28T07:02:16.601Z",
     "https://www.rabota.md/ru/locuri-de-munca/asistent-de-vinzari-bijuterii/112584": "2026-12-28T07:02:16.601Z",
-    "https://www.rabota.md/ru/locuri-de-munca/assistent-po-prodazham-yuvelirnyh-izdeliy/112585": "2026-12-28T07:02:16.601Z"
+    "https://www.rabota.md/ru/locuri-de-munca/assistent-po-prodazham-yuvelirnyh-izdeliy/112585": "2026-12-28T07:02:16.601Z",
+    "https://dou.eu/jobs/1798441648488b": "2026-12-28T07:31:34.950Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-28T07:02:16.602Z",
+  "lastRunAt": "2026-12-28T07:31:34.951Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 50,
+      "fetched": 51,
       "matched": 0
     },
     "skillshot": {
@@ -14472,7 +14474,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 113,
+      "fetched": 116,
       "matched": 0
     },
     "bulldogjob_pl": {
