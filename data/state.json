@@ -7208,7 +7208,8 @@
     "doueuemployer::computervisionengineer": "2026-12-28T07:31:34.950Z",
     "getglobalengineeringtechnologies::juniorsysopsengineer": "2026-12-28T08:02:05.990Z",
     "moldovaemployer::smmменеджерадминистраторсайта": "2026-12-28T08:02:05.990Z",
-    "moldovaemployer::менеджерпозакупкам": "2026-12-28T08:02:05.990Z"
+    "moldovaemployer::менеджерпозакупкам": "2026-12-28T08:02:05.990Z",
+    "moldovaemployer::junioreconomistбезопытаfrexperien800usdnet": "2026-12-28T08:31:45.777Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14419,16 +14420,17 @@
     "https://dou.eu/jobs/1798441648488b": "2026-12-28T07:31:34.950Z",
     "https://www.helloworld.rs/posao/Junior-SysOps-Engineer/GET-Global-Engineering-Technologies/772738": "2026-12-28T08:02:05.990Z",
     "https://www.rabota.md/ru/locuri-de-munca/smm-menedzher-administrator-sayta/147444": "2026-12-28T08:02:05.990Z",
-    "https://www.rabota.md/ru/locuri-de-munca/menedzher-po-zakupkam/147442": "2026-12-28T08:02:05.990Z"
+    "https://www.rabota.md/ru/locuri-de-munca/menedzher-po-zakupkam/147442": "2026-12-28T08:02:05.990Z",
+    "https://www.rabota.md/ru/locuri-de-munca/junior-economist-bez-opyta-fara-experienta-800-usd-net/100646": "2026-12-28T08:31:45.777Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-28T08:02:05.991Z",
+  "lastRunAt": "2026-12-28T08:31:45.778Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 41,
+      "fetched": 59,
       "matched": 0
     },
     "skillshot": {
@@ -14452,7 +14454,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 198,
+      "fetched": 212,
       "matched": 0
     },
     "cv_ee": {
@@ -14480,7 +14482,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 107,
+      "fetched": 105,
       "matched": 0
     },
     "bulldogjob_pl": {
