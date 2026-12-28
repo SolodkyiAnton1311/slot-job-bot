@@ -7277,7 +7277,12 @@
     "edvantis::seniorbusinessanalystdataanalytics": "2026-12-28T13:31:53.053Z",
     "baksonltd::hpcinfrastructureengineer": "2026-12-28T13:31:53.053Z",
     "maltaemployer::seniorassociatecorporateandma": "2026-12-28T13:31:53.054Z",
-    "maltaemployer::restaurantmanagerchickoo": "2026-12-28T13:31:53.054Z"
+    "maltaemployer::restaurantmanagerchickoo": "2026-12-28T13:31:53.054Z",
+    "ingamejobemployer::3dгенералистперсонажныйаниматор": "2026-12-28T14:02:13.675Z",
+    "ingamejobemployer::producergameartparttime": "2026-12-28T14:02:13.675Z",
+    "djinnicompany::affiliatemanagercryptoigaming": "2026-12-28T14:02:13.676Z",
+    "djinnicompany::b2bmarketingandbrandmanagerigaming": "2026-12-28T14:02:13.676Z",
+    "moldovaemployer::socialmediacontentcreator": "2026-12-28T14:02:13.677Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14557,16 +14562,21 @@
     "https://nofluffjobs.com/job/senior-business-analyst-data-analytics-edvantis-remote": "2026-12-28T13:31:53.053Z",
     "https://www.helloworld.rs/posao/HPC-Infrastructure-Engineer/Bakson-LTD/772849": "2026-12-28T13:31:53.053Z",
     "https://jobsinmalta.com/job/legal/senior-associate-corporate-and-m-a-85489": "2026-12-28T13:31:53.054Z",
-    "https://jobsinmalta.com/job/hospitality-leisure/restaurant-manager-chickoo-103004": "2026-12-28T13:31:53.054Z"
+    "https://jobsinmalta.com/job/hospitality-leisure/restaurant-manager-chickoo-103004": "2026-12-28T13:31:53.054Z",
+    "https://ingamejob.com/en/job/3d-generalist-personaznyi-animator": "2026-12-28T14:02:13.675Z",
+    "https://ingamejob.com/en/job/producer-game-art-part-time": "2026-12-28T14:02:13.675Z",
+    "https://djinni.co/jobs/858615-affiliate-manager-crypto-igaming/": "2026-12-28T14:02:13.676Z",
+    "https://djinni.co/jobs/863808-b2b-marketing-and-brand-manager-igaming/": "2026-12-28T14:02:13.676Z",
+    "https://www.rabota.md/ru/locuri-de-munca/social-media-content-creator/134138": "2026-12-28T14:02:13.677Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-28T13:31:53.054Z",
+  "lastRunAt": "2026-12-28T14:02:13.677Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 41,
+      "fetched": 42,
       "matched": 0
     },
     "skillshot": {
@@ -14582,7 +14592,7 @@
       "matched": 0
     },
     "dou_ua": {
-      "fetched": 32,
+      "fetched": 33,
       "matched": 0
     },
     "dou_eu": {
@@ -14590,7 +14600,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 221,
+      "fetched": 106,
       "matched": 0
     },
     "cv_ee": {
@@ -14618,7 +14628,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 114,
+      "fetched": 118,
       "matched": 0
     },
     "bulldogjob_pl": {
