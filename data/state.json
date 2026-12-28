@@ -7308,7 +7308,15 @@
     "djinnicompany::junioraffiliatemanagerigaming": "2026-12-28T16:32:05.479Z",
     "merixstudio::seniorfullstackdeveloper": "2026-12-28T16:32:05.479Z",
     "moldovaemployer::servitoareуборщица9000leifm": "2026-12-28T16:32:05.480Z",
-    "moldovaemployer::soferdeschimbcurseinternationalecategoriaсeportcontainerконтейнеровоз": "2026-12-28T16:32:05.480Z"
+    "moldovaemployer::soferdeschimbcurseinternationalecategoriaсeportcontainerконтейнеровоз": "2026-12-28T16:32:05.480Z",
+    "moldovaemployer::hamalaneniinoi": "2026-12-28T17:02:11.623Z",
+    "moldovaemployer::выездноймастерпоремонтубытовойтехникицентрмолдовы": "2026-12-28T17:02:11.623Z",
+    "moldovaemployer::hamalnmagazinbombalasecciocana": "2026-12-28T17:02:11.623Z",
+    "moldovaemployer::выездноймастерпоремонтубытовойтехникиюгмолдовы": "2026-12-28T17:02:11.623Z",
+    "moldovaemployer::vnztorconsultantstrcaleamosilor71lnggaradenord": "2026-12-28T17:02:11.623Z",
+    "moldovaemployer::casieroperatorciocana": "2026-12-28T17:02:11.623Z",
+    "moldovaemployer::hrprojectmanageranalyticsplanning": "2026-12-28T17:02:11.623Z",
+    "moldovaemployer::кассирвsportlandiaбуюканы": "2026-12-28T17:02:11.623Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14619,16 +14627,24 @@
     "https://djinni.co/jobs/863842-junior-affiliate-manager-igaming/": "2026-12-28T16:32:05.479Z",
     "https://nofluffjobs.com/job/senior-fullstack-developer-merixstudio-remote": "2026-12-28T16:32:05.479Z",
     "https://www.rabota.md/ru/locuri-de-munca/servitoare-uborschica-9000-lei-f-m/98077": "2026-12-28T16:32:05.480Z",
-    "https://www.rabota.md/ru/locuri-de-munca/sofer-de-schimb-curse-internationale-categoria-s-e-portcontainer-konteynerovoz/89909": "2026-12-28T16:32:05.480Z"
+    "https://www.rabota.md/ru/locuri-de-munca/sofer-de-schimb-curse-internationale-categoria-s-e-portcontainer-konteynerovoz/89909": "2026-12-28T16:32:05.480Z",
+    "https://www.rabota.md/ru/locuri-de-munca/hamal-anenii-noi/136840": "2026-12-28T17:02:11.623Z",
+    "https://www.rabota.md/ru/locuri-de-munca/vyezdnoy-master-po-remontu-bytovoy-tehniki-centr-moldovy/144487": "2026-12-28T17:02:11.623Z",
+    "https://www.rabota.md/ru/locuri-de-munca/hamal-in-magazin-bomba-la-sec-ciocana/141446": "2026-12-28T17:02:11.623Z",
+    "https://www.rabota.md/ru/locuri-de-munca/vyezdnoy-master-po-remontu-bytovoy-tehniki-yug-moldovy/147392": "2026-12-28T17:02:11.623Z",
+    "https://www.rabota.md/ru/locuri-de-munca/vanzator-consultant-str-calea-mosilor-7-1-langa-gara-de-nord/110205": "2026-12-28T17:02:11.623Z",
+    "https://www.rabota.md/ru/locuri-de-munca/casier-operator-ciocana/140330": "2026-12-28T17:02:11.623Z",
+    "https://www.rabota.md/ru/locuri-de-munca/hr-project-manager-analytics-planning/145102": "2026-12-28T17:02:11.623Z",
+    "https://www.rabota.md/ru/locuri-de-munca/kassir-v-sportlandia-buyukany/58721": "2026-12-28T17:02:11.623Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-28T16:32:05.480Z",
+  "lastRunAt": "2026-12-28T17:02:11.624Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 56,
+      "fetched": 49,
       "matched": 0
     },
     "skillshot": {
@@ -14652,7 +14668,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 205,
+      "fetched": 203,
       "matched": 0
     },
     "cv_ee": {
@@ -14668,7 +14684,7 @@
       "matched": 0
     },
     "staff_am": {
-      "fetched": 68,
+      "fetched": 26,
       "matched": 0
     },
     "helloworld_rs": {
@@ -14680,7 +14696,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 115,
+      "fetched": 110,
       "matched": 0
     },
     "bulldogjob_pl": {
