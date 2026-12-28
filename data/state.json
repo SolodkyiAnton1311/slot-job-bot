@@ -7271,7 +7271,13 @@
     "itconnect::seniornetdeveloper": "2026-12-28T13:02:00.207Z",
     "itconnect::juniordatamanagementspecialist": "2026-12-28T13:02:00.207Z",
     "moldovaemployer::specialistitparttime": "2026-12-28T13:02:00.207Z",
-    "moldovaemployer::директорпомаркетингуheadofmarketingзаработнаяплатаот1500вмесяц": "2026-12-28T13:02:00.207Z"
+    "moldovaemployer::директорпомаркетингуheadofmarketingзаработнаяплатаот1500вмесяц": "2026-12-28T13:02:00.207Z",
+    "soprasteriapoland::databaseadministratorwithfrenchpostgresqloraclesqlservervtom": "2026-12-28T13:31:53.053Z",
+    "britenet::seniorpythonfullstackdeveloperwithreact": "2026-12-28T13:31:53.053Z",
+    "edvantis::seniorbusinessanalystdataanalytics": "2026-12-28T13:31:53.053Z",
+    "baksonltd::hpcinfrastructureengineer": "2026-12-28T13:31:53.053Z",
+    "maltaemployer::seniorassociatecorporateandma": "2026-12-28T13:31:53.054Z",
+    "maltaemployer::restaurantmanagerchickoo": "2026-12-28T13:31:53.054Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14545,16 +14551,22 @@
     "https://nofluffjobs.com/job/senior-net-developer-itconnect-wroclaw": "2026-12-28T13:02:00.207Z",
     "https://nofluffjobs.com/job/junior-data-management-specialist-itconnect-lodz": "2026-12-28T13:02:00.207Z",
     "https://www.rabota.md/ru/locuri-de-munca/specialist-it-part-time/147470": "2026-12-28T13:02:00.207Z",
-    "https://www.rabota.md/ru/locuri-de-munca/direktor-po-marketingu-head-of-marketing-zarabotnaya-plata-ot-1-500-v-mesyac/147473": "2026-12-28T13:02:00.207Z"
+    "https://www.rabota.md/ru/locuri-de-munca/direktor-po-marketingu-head-of-marketing-zarabotnaya-plata-ot-1-500-v-mesyac/147473": "2026-12-28T13:02:00.207Z",
+    "https://nofluffjobs.com/job/database-administrator-with-french-postgresql-oracle-sql-server-vtom-sopra-steria-poland-katowice": "2026-12-28T13:31:53.053Z",
+    "https://nofluffjobs.com/job/senior-python-fullstack-developer-with-react-britenet-remote": "2026-12-28T13:31:53.053Z",
+    "https://nofluffjobs.com/job/senior-business-analyst-data-analytics-edvantis-remote": "2026-12-28T13:31:53.053Z",
+    "https://www.helloworld.rs/posao/HPC-Infrastructure-Engineer/Bakson-LTD/772849": "2026-12-28T13:31:53.053Z",
+    "https://jobsinmalta.com/job/legal/senior-associate-corporate-and-m-a-85489": "2026-12-28T13:31:53.054Z",
+    "https://jobsinmalta.com/job/hospitality-leisure/restaurant-manager-chickoo-103004": "2026-12-28T13:31:53.054Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-28T13:02:00.208Z",
+  "lastRunAt": "2026-12-28T13:31:53.054Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 60,
+      "fetched": 41,
       "matched": 0
     },
     "skillshot": {
@@ -14578,7 +14590,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 92,
+      "fetched": 221,
       "matched": 0
     },
     "cv_ee": {
@@ -14606,7 +14618,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 115,
+      "fetched": 114,
       "matched": 0
     },
     "bulldogjob_pl": {
