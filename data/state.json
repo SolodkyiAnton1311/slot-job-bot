@@ -7512,7 +7512,10 @@
     "moldovaemployer::bucatar800leituraialoveni": "2026-12-29T20:32:08.384Z",
     "djinnicompany::frontendtechleadvuejsnuxtigaming": "2026-12-29T21:32:09.170Z",
     "elevix::businessdevelopmentmanager": "2026-12-29T22:31:49.225Z",
-    "maltaemployer::juniortaxaccountant": "2026-12-29T22:31:49.227Z"
+    "maltaemployer::juniortaxaccountant": "2026-12-29T22:31:49.227Z",
+    "evotym::fullstackengineer": "2026-12-29T23:02:02.134Z",
+    "codilime::uiautomationengineerwithpythonandnetworking": "2026-12-29T23:02:02.135Z",
+    "nbsoftagencijazaprogramiranje::menaderprodaje": "2026-12-29T23:02:02.135Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15027,16 +15030,19 @@
     "https://www.rabota.md/ru/locuri-de-munca/bucatar-800-lei-tura-ialoveni/123028": "2026-12-29T20:32:08.384Z",
     "https://djinni.co/jobs/863958-frontend-tech-lead-vue-js-nuxt-igaming/": "2026-12-29T21:32:09.170Z",
     "https://cy.linkedin.com/jobs/view/business-development-manager-at-elevix-4505317427": "2026-12-29T22:31:49.225Z",
-    "https://jobsinmalta.com/job/accounting/junior-tax-accountant-102962": "2026-12-29T22:31:49.227Z"
+    "https://jobsinmalta.com/job/accounting/junior-tax-accountant-102962": "2026-12-29T22:31:49.227Z",
+    "https://ee.linkedin.com/jobs/view/full-stack-engineer-at-evotym-4502317807": "2026-12-29T23:02:02.134Z",
+    "https://nofluffjobs.com/job/ui-automation-engineer-with-python-and-networking-codilime-remote": "2026-12-29T23:02:02.135Z",
+    "https://www.helloworld.rs/posao/Menadzer-prodaje/NB-SOFT-Agencija-za-programiranje/772894": "2026-12-29T23:02:02.135Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-29T22:44:01.274Z",
+  "lastRunAt": "2026-12-29T23:02:02.136Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 38,
+      "fetched": 58,
       "matched": 0
     },
     "skillshot": {
@@ -15060,7 +15066,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 133,
+      "fetched": 116,
       "matched": 0
     },
     "cv_ee": {
