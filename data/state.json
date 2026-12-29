@@ -7382,7 +7382,15 @@
     "djinnicompany::headoffinanceigaming": "2026-12-29T09:01:50.140Z",
     "moldovaemployer::прораб": "2026-12-29T09:01:50.141Z",
     "moldovaemployer::менеджерпопродажамsalesmanager": "2026-12-29T09:01:50.141Z",
-    "moldovaemployer::менеджерпосообществуархитекторов": "2026-12-29T09:01:50.141Z"
+    "moldovaemployer::менеджерпосообществуархитекторов": "2026-12-29T09:01:50.141Z",
+    "djinnicompany::vipsupportmanagercustomercaremanagerigaming": "2026-12-29T09:31:45.697Z",
+    "djinnicompany::senioraffiliatemanagerigamingtier1": "2026-12-29T09:31:45.698Z",
+    "itfsspzoo::analityksystemowy": "2026-12-29T09:31:45.698Z",
+    "moldovaemployer::deredictoarengrijitorncperi": "2026-12-29T09:31:45.699Z",
+    "maltaemployer::propertysaleslettingconsultant": "2026-12-29T09:31:45.699Z",
+    "maltaemployer::securitysystemsinstaller": "2026-12-29T09:31:45.699Z",
+    "maltaemployer::seniorexecutiveclientaccounting": "2026-12-29T09:31:45.699Z",
+    "maltaemployer::taxmanagerhybridfulltimeorreduced": "2026-12-29T09:31:45.699Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14767,16 +14775,24 @@
     "https://djinni.co/jobs/863872-head-of-finance-igaming/": "2026-12-29T09:01:50.140Z",
     "https://www.rabota.md/ru/locuri-de-munca/prorab/144517": "2026-12-29T09:01:50.141Z",
     "https://www.rabota.md/ru/locuri-de-munca/menedzher-po-prodazham-sales-manager/143223": "2026-12-29T09:01:50.141Z",
-    "https://www.rabota.md/ru/locuri-de-munca/menedzher-po-soobschestvu-arhitektorov/147440": "2026-12-29T09:01:50.141Z"
+    "https://www.rabota.md/ru/locuri-de-munca/menedzher-po-soobschestvu-arhitektorov/147440": "2026-12-29T09:01:50.141Z",
+    "https://djinni.co/jobs/863875-vip-support-manager-customer-care-manager-iga/": "2026-12-29T09:31:45.697Z",
+    "https://djinni.co/jobs/863243-senior-affiliate-manager-igaming-tier-1/": "2026-12-29T09:31:45.698Z",
+    "https://nofluffjobs.com/job/analityk-systemowy-itfs-warszawa-28": "2026-12-29T09:31:45.698Z",
+    "https://www.rabota.md/ru/locuri-de-munca/deredicatoare-ingrijitor-incaperi/118310": "2026-12-29T09:31:45.699Z",
+    "https://jobsinmalta.com/job/estate-agent/property-sales-letting-consultant-69837": "2026-12-29T09:31:45.699Z",
+    "https://jobsinmalta.com/job/security-risk/security-systems-installer-102977": "2026-12-29T09:31:45.699Z",
+    "https://jobsinmalta.com/job/accounting/senior-executive-client-accounting-101828": "2026-12-29T09:31:45.699Z",
+    "https://jobsinmalta.com/job/accounting/tax-manager-hybrid-full-time-or-reduced-101960": "2026-12-29T09:31:45.699Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-29T09:01:50.142Z",
+  "lastRunAt": "2026-12-29T09:31:45.699Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 49,
+      "fetched": 53,
       "matched": 0
     },
     "skillshot": {
@@ -14788,7 +14804,7 @@
       "matched": 0
     },
     "djinni": {
-      "fetched": 148,
+      "fetched": 146,
       "matched": 0
     },
     "dou_ua": {
@@ -14800,7 +14816,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 103,
+      "fetched": 86,
       "matched": 0
     },
     "cv_ee": {
@@ -14828,7 +14844,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 112,
+      "fetched": 116,
       "matched": 0
     },
     "bulldogjob_pl": {
