@@ -7509,7 +7509,8 @@
     "moldovaemployer::billingpaymentsauthorizationspecialist": "2026-12-29T20:32:08.384Z",
     "moldovaemployer::medicalbillingfinancialcoordinator": "2026-12-29T20:32:08.384Z",
     "moldovaemployer::consultantcasierchisinauoftelecentru": "2026-12-29T20:32:08.384Z",
-    "moldovaemployer::bucatar800leituraialoveni": "2026-12-29T20:32:08.384Z"
+    "moldovaemployer::bucatar800leituraialoveni": "2026-12-29T20:32:08.384Z",
+    "djinnicompany::frontendtechleadvuejsnuxtigaming": "2026-12-29T21:32:09.170Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15021,16 +15022,17 @@
     "https://www.rabota.md/ru/locuri-de-munca/billing-payments-authorization-specialist/147468": "2026-12-29T20:32:08.384Z",
     "https://www.rabota.md/ru/locuri-de-munca/medical-billing-financial-coordinator/146128": "2026-12-29T20:32:08.384Z",
     "https://www.rabota.md/ru/locuri-de-munca/consultant-casier-chisinau-of-telecentru/98390": "2026-12-29T20:32:08.384Z",
-    "https://www.rabota.md/ru/locuri-de-munca/bucatar-800-lei-tura-ialoveni/123028": "2026-12-29T20:32:08.384Z"
+    "https://www.rabota.md/ru/locuri-de-munca/bucatar-800-lei-tura-ialoveni/123028": "2026-12-29T20:32:08.384Z",
+    "https://djinni.co/jobs/863958-frontend-tech-lead-vue-js-nuxt-igaming/": "2026-12-29T21:32:09.170Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-29T21:02:17.322Z",
+  "lastRunAt": "2026-12-29T21:32:09.172Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 50,
+      "fetched": 34,
       "matched": 0
     },
     "skillshot": {
@@ -15054,7 +15056,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 101,
+      "fetched": 117,
       "matched": 0
     },
     "cv_ee": {
@@ -15070,7 +15072,7 @@
       "matched": 0
     },
     "staff_am": {
-      "fetched": 68,
+      "fetched": 0,
       "matched": 0
     },
     "helloworld_rs": {
@@ -15082,7 +15084,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 111,
+      "fetched": 113,
       "matched": 0
     },
     "bulldogjob_pl": {
