@@ -7494,7 +7494,8 @@
     "moldovaemployer::metermanichiurlasalonulbeautysalontagaerchiinu": "2026-12-29T18:02:31.796Z",
     "moldovaemployer::vnztorconsultantlenjeriedecorpmilavitsa": "2026-12-29T18:02:31.796Z",
     "moldovaemployer::ассистенткатегорийногоменеджера": "2026-12-29T18:02:31.796Z",
-    "moldovaemployer::hamaldepozitгрузчиксклад": "2026-12-29T18:02:31.796Z"
+    "moldovaemployer::hamaldepozitгрузчиксклад": "2026-12-29T18:02:31.796Z",
+    "maltaemployer::generalcleaner": "2026-12-29T18:32:06.535Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14991,16 +14992,17 @@
     "https://www.rabota.md/ru/locuri-de-munca/mester-manichiura-la-salonul-beauty-salon-tagaer-chisinau/23474": "2026-12-29T18:02:31.796Z",
     "https://www.rabota.md/ru/locuri-de-munca/vanzator-consultant-lenjerie-de-corp-milavitsa/22734": "2026-12-29T18:02:31.796Z",
     "https://www.rabota.md/ru/locuri-de-munca/assistent-kategoriynogo-menedzhera/62284": "2026-12-29T18:02:31.796Z",
-    "https://www.rabota.md/ru/locuri-de-munca/hamal-depozit-gruzchik-sklad/45179": "2026-12-29T18:02:31.796Z"
+    "https://www.rabota.md/ru/locuri-de-munca/hamal-depozit-gruzchik-sklad/45179": "2026-12-29T18:02:31.796Z",
+    "https://jobsinmalta.com/job/hospitality-leisure/general-cleaner-97869": "2026-12-29T18:32:06.535Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-29T18:02:31.796Z",
+  "lastRunAt": "2026-12-29T18:32:06.536Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 48,
+      "fetched": 49,
       "matched": 0
     },
     "skillshot": {
@@ -15024,7 +15026,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 133,
+      "fetched": 117,
       "matched": 0
     },
     "cv_ee": {
@@ -15040,7 +15042,7 @@
       "matched": 0
     },
     "staff_am": {
-      "fetched": 0,
+      "fetched": 68,
       "matched": 0
     },
     "helloworld_rs": {
@@ -15052,7 +15054,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 115,
+      "fetched": 114,
       "matched": 0
     },
     "bulldogjob_pl": {
