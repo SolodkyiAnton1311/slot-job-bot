@@ -7495,7 +7495,9 @@
     "moldovaemployer::vnztorconsultantlenjeriedecorpmilavitsa": "2026-12-29T18:02:31.796Z",
     "moldovaemployer::ассистенткатегорийногоменеджера": "2026-12-29T18:02:31.796Z",
     "moldovaemployer::hamaldepozitгрузчиксклад": "2026-12-29T18:02:31.796Z",
-    "maltaemployer::generalcleaner": "2026-12-29T18:32:06.535Z"
+    "maltaemployer::generalcleaner": "2026-12-29T18:32:06.535Z",
+    "moldovaemployer::specialistinsecuritateasisanatateainmunca": "2026-12-29T19:02:11.906Z",
+    "moldovaemployer::asistentmanagercategorie": "2026-12-29T19:02:11.906Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14993,16 +14995,18 @@
     "https://www.rabota.md/ru/locuri-de-munca/vanzator-consultant-lenjerie-de-corp-milavitsa/22734": "2026-12-29T18:02:31.796Z",
     "https://www.rabota.md/ru/locuri-de-munca/assistent-kategoriynogo-menedzhera/62284": "2026-12-29T18:02:31.796Z",
     "https://www.rabota.md/ru/locuri-de-munca/hamal-depozit-gruzchik-sklad/45179": "2026-12-29T18:02:31.796Z",
-    "https://jobsinmalta.com/job/hospitality-leisure/general-cleaner-97869": "2026-12-29T18:32:06.535Z"
+    "https://jobsinmalta.com/job/hospitality-leisure/general-cleaner-97869": "2026-12-29T18:32:06.535Z",
+    "https://www.rabota.md/ru/locuri-de-munca/specialist-in-securitatea-si-sanatatea-in-munca/147083": "2026-12-29T19:02:11.906Z",
+    "https://www.rabota.md/ru/locuri-de-munca/asistent-manager-categorie/147072": "2026-12-29T19:02:11.906Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-29T18:32:06.536Z",
+  "lastRunAt": "2026-12-29T19:02:11.906Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 49,
+      "fetched": 46,
       "matched": 0
     },
     "skillshot": {
@@ -15054,7 +15058,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 114,
+      "fetched": 99,
       "matched": 0
     },
     "bulldogjob_pl": {
