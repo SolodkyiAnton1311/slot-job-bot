@@ -7334,7 +7334,8 @@
     "djinnicompany::customersupporttligaming": "2026-12-28T20:32:16.296Z",
     "scalo::productownerbpmprocessautomation": "2026-12-28T23:02:12.388Z",
     "1dea::embeddedengineerintestqahardwarepythonautomation": "2026-12-28T23:31:55.389Z",
-    "xflow::playableadscreativeproducer": "2026-12-29T00:31:44.488Z"
+    "xflow::playableadscreativeproducer": "2026-12-29T00:31:44.488Z",
+    "shinycatch::productowner": "2026-12-29T02:25:59.669Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14671,16 +14672,17 @@
     "https://djinni.co/jobs/863859-customer-support-tl-igaming/": "2026-12-28T20:32:16.296Z",
     "https://nofluffjobs.com/job/product-owner-bpm-process-automation-scalo-warszawa": "2026-12-28T23:02:12.388Z",
     "https://nofluffjobs.com/job/embedded-engineer-in-test-qa-hardware-python-automation-1dea-krakow-1": "2026-12-28T23:31:55.389Z",
-    "https://pl.linkedin.com/jobs/view/playable-ads-creative-producer-at-x-flow-4505989855": "2026-12-29T00:31:44.488Z"
+    "https://pl.linkedin.com/jobs/view/playable-ads-creative-producer-at-x-flow-4505989855": "2026-12-29T00:31:44.488Z",
+    "https://lt.linkedin.com/jobs/view/product-owner-at-shinycatch-4502864885": "2026-12-29T02:25:59.669Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-29T02:01:55.361Z",
+  "lastRunAt": "2026-12-29T02:25:59.671Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 60,
+      "fetched": 32,
       "matched": 0
     },
     "skillshot": {
