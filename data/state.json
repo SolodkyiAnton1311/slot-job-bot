@@ -7410,7 +7410,19 @@
     "itconnect::sapabapconsultant": "2026-12-29T11:01:59.455Z",
     "siipolska::seniorprojectmanagercontentsupplychain": "2026-12-29T11:01:59.455Z",
     "moldovaemployer::keyaccountmanagerzonacentruichiinu": "2026-12-29T11:01:59.455Z",
-    "moldovaemployer::headofproductmarketing": "2026-12-29T11:01:59.455Z"
+    "moldovaemployer::headofproductmarketing": "2026-12-29T11:01:59.455Z",
+    "neontri::uxuidesignerkm": "2026-12-29T11:31:52.108Z",
+    "squareoneresources::seniorradarsignalprocessingengineerdspdetectionclassification": "2026-12-29T11:31:52.109Z",
+    "sisutecho::digitaldesigner": "2026-12-29T11:31:52.109Z",
+    "moldovaemployer::managerproiectproducie3000eur": "2026-12-29T11:31:52.109Z",
+    "moldovaemployer::administratorcompaniedirectorgeneralfashionretail": "2026-12-29T11:31:52.109Z",
+    "moldovaemployer::directoroperationalcomercialfmcg": "2026-12-29T11:31:52.109Z",
+    "moldovaemployer::recrutorhrsalariubonus": "2026-12-29T11:31:52.109Z",
+    "moldovaemployer::recrutorhr": "2026-12-29T11:31:52.110Z",
+    "moldovaemployer::custoreasdurletibuiucania1000015000mdl": "2026-12-29T11:31:52.110Z",
+    "maltaemployer::seniorfinancialanalystmultinationalcompany": "2026-12-29T11:31:52.111Z",
+    "maltaemployer::accountantclientservices": "2026-12-29T11:31:52.111Z",
+    "maltaemployer::fieldoperationstechnician": "2026-12-29T11:31:52.111Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14823,16 +14835,28 @@
     "https://nofluffjobs.com/job/sap-abap-consultant-itconnect-wroclaw": "2026-12-29T11:01:59.455Z",
     "https://nofluffjobs.com/job/senior-project-manager-content-supply-chain-sii-polska-remote": "2026-12-29T11:01:59.455Z",
     "https://www.rabota.md/ru/locuri-de-munca/key-account-manager-zona-centru-si-chisinau/145424": "2026-12-29T11:01:59.455Z",
-    "https://www.rabota.md/ru/locuri-de-munca/head-of-product-marketing/146134": "2026-12-29T11:01:59.455Z"
+    "https://www.rabota.md/ru/locuri-de-munca/head-of-product-marketing/146134": "2026-12-29T11:01:59.455Z",
+    "https://nofluffjobs.com/job/ux-ui-designer-k-m-neontri-warsaw": "2026-12-29T11:31:52.108Z",
+    "https://nofluffjobs.com/job/senior-radar-signal-processing-engineer-dsp-detection-classification-square-one-resources-abudhabi": "2026-12-29T11:31:52.109Z",
+    "https://www.cv.ee/en/vacancy/1694906": "2026-12-29T11:31:52.109Z",
+    "https://www.rabota.md/ru/locuri-de-munca/manager-proiect-productie-3-000-eur/146236": "2026-12-29T11:31:52.109Z",
+    "https://www.rabota.md/ru/locuri-de-munca/administrator-companie-director-general-fashion-retail/146655": "2026-12-29T11:31:52.109Z",
+    "https://www.rabota.md/ru/locuri-de-munca/director-operational-comercial-fmcg/146465": "2026-12-29T11:31:52.109Z",
+    "https://www.rabota.md/ru/locuri-de-munca/recrutor-hr-salariu-bonus/146202": "2026-12-29T11:31:52.109Z",
+    "https://www.rabota.md/ru/locuri-de-munca/recrutor-hr/135738": "2026-12-29T11:31:52.110Z",
+    "https://www.rabota.md/ru/locuri-de-munca/cusator-easa-durlesti-buiucania10-000-15-000-mdl/146218": "2026-12-29T11:31:52.110Z",
+    "https://jobsinmalta.com/job/accounting/senior-financial-analyst-multinational-company-102965": "2026-12-29T11:31:52.111Z",
+    "https://jobsinmalta.com/job/accounting/accountant-client-services-102963": "2026-12-29T11:31:52.111Z",
+    "https://jobsinmalta.com/job/skilled-work/field-operations-technician-102986": "2026-12-29T11:31:52.111Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-29T11:01:59.456Z",
+  "lastRunAt": "2026-12-29T11:31:52.112Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 59,
+      "fetched": 58,
       "matched": 0
     },
     "skillshot": {
@@ -14856,11 +14880,11 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 158,
+      "fetched": 181,
       "matched": 0
     },
     "cv_ee": {
-      "fetched": 11,
+      "fetched": 12,
       "matched": 0
     },
     "cv_lv": {
@@ -14884,7 +14908,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 114,
+      "fetched": 116,
       "matched": 0
     },
     "bulldogjob_pl": {
