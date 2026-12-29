@@ -7468,7 +7468,11 @@
     "jlabssoftwarespecialist::seniorsoftwareengineeraiaws": "2026-12-29T14:31:51.166Z",
     "ideamotive::seniorbusinessprocessanalyst": "2026-12-29T14:31:51.166Z",
     "deviniti::platformmigrationsmodernizationleader": "2026-12-29T14:31:51.166Z",
-    "maltaemployer::tatellifestylegroupbarmanager": "2026-12-29T14:31:51.167Z"
+    "maltaemployer::tatellifestylegroupbarmanager": "2026-12-29T14:31:51.167Z",
+    "djinnicompany::b2bmarketingbrandmanagerigaming": "2026-12-29T15:02:02.961Z",
+    "skyradspkazograniczonodpowiedzialnoci::linuxsystemsengineerkm": "2026-12-29T15:02:02.962Z",
+    "moldovaemployer::efsectoragricolpurcari": "2026-12-29T15:02:02.962Z",
+    "bulldogjobemployer::fullstackdevelopersharepointandmicrosoft365": "2026-12-29T15:02:02.963Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14939,16 +14943,20 @@
     "https://nofluffjobs.com/job/senior-software-engineer-ai-aws-j-labs-software-specialist-remote": "2026-12-29T14:31:51.166Z",
     "https://nofluffjobs.com/job/senior-business-process-analyst-ideamotive-warszawa": "2026-12-29T14:31:51.166Z",
     "https://nofluffjobs.com/job/platform-migrations-modernization-leader-deviniti-remote": "2026-12-29T14:31:51.166Z",
-    "https://jobsinmalta.com/job/general-management/tatel-lifestyle-group-bar-manager-103677": "2026-12-29T14:31:51.167Z"
+    "https://jobsinmalta.com/job/general-management/tatel-lifestyle-group-bar-manager-103677": "2026-12-29T14:31:51.167Z",
+    "https://djinni.co/jobs/863923-b2b-marketing-brand-manager-igaming/": "2026-12-29T15:02:02.961Z",
+    "https://nofluffjobs.com/job/linux-systems-engineer-k-m-skyrad-spolka-z-ograniczona-odpowiedzialnoscia-warszawa": "2026-12-29T15:02:02.962Z",
+    "https://www.rabota.md/ru/locuri-de-munca/sef-sector-agricol-purcari/38365": "2026-12-29T15:02:02.962Z",
+    "https://bulldogjob.pl/companies/jobs/290897-full-stack-developer-sharepoint-and-microsoft-365-krakow-wm-reply": "2026-12-29T15:02:02.963Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-29T14:31:51.167Z",
+  "lastRunAt": "2026-12-29T15:02:02.963Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 51,
+      "fetched": 58,
       "matched": 0
     },
     "skillshot": {
@@ -14972,7 +14980,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 232,
+      "fetched": 156,
       "matched": 0
     },
     "cv_ee": {
@@ -14988,7 +14996,7 @@
       "matched": 0
     },
     "staff_am": {
-      "fetched": 68,
+      "fetched": 1,
       "matched": 0
     },
     "helloworld_rs": {
@@ -15000,11 +15008,11 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 113,
+      "fetched": 108,
       "matched": 0
     },
     "bulldogjob_pl": {
-      "fetched": 29,
+      "fetched": 30,
       "matched": 0
     },
     "jobsinmalta_mt": {
