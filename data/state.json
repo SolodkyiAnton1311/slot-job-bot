@@ -7479,7 +7479,10 @@
     "moldovaemployer::frontendbackendgisdeveloper": "2026-12-29T15:31:52.147Z",
     "maltaemployer::mlroigaming": "2026-12-29T15:31:52.147Z",
     "maltaemployer::truckdriverc1licence": "2026-12-29T15:31:52.147Z",
-    "maltaemployer::trailerdrivercelicence": "2026-12-29T15:31:52.147Z"
+    "maltaemployer::trailerdrivercelicence": "2026-12-29T15:31:52.147Z",
+    "blocklabs::seniorbackendengineergo": "2026-12-29T16:01:52.759Z",
+    "betby::pythondeveloper": "2026-12-29T16:01:52.759Z",
+    "grupapracuj::devopsengineermfb2b": "2026-12-29T16:01:52.760Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14961,16 +14964,19 @@
     "https://www.rabota.md/ru/locuri-de-munca/frontend-backend-gis-developer/147520": "2026-12-29T15:31:52.147Z",
     "https://jobsinmalta.com/job/compliance/mlro-igaming-102974": "2026-12-29T15:31:52.147Z",
     "https://jobsinmalta.com/job/supply-chain-warehousing/truck-driver-c1-licence-102982": "2026-12-29T15:31:52.147Z",
-    "https://jobsinmalta.com/job/supply-chain-warehousing/trailer-driver-ce-licence-102981": "2026-12-29T15:31:52.147Z"
+    "https://jobsinmalta.com/job/supply-chain-warehousing/trailer-driver-ce-licence-102981": "2026-12-29T15:31:52.147Z",
+    "https://rs.linkedin.com/jobs/view/senior-backend-engineer-go-at-block-labs-4325148197": "2026-12-29T16:01:52.759Z",
+    "https://rs.linkedin.com/jobs/view/python-developer-at-betby-4505925904": "2026-12-29T16:01:52.759Z",
+    "https://nofluffjobs.com/job/devops-engineer-m-f-b2b-grupa-pracuj-remote": "2026-12-29T16:01:52.760Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-29T15:31:52.148Z",
+  "lastRunAt": "2026-12-29T16:01:52.761Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 40,
+      "fetched": 52,
       "matched": 0
     },
     "skillshot": {
@@ -14994,7 +15000,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 134,
+      "fetched": 166,
       "matched": 0
     },
     "cv_ee": {
@@ -15010,7 +15016,7 @@
       "matched": 0
     },
     "staff_am": {
-      "fetched": 68,
+      "fetched": 1,
       "matched": 0
     },
     "helloworld_rs": {
@@ -15022,7 +15028,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 115,
+      "fetched": 114,
       "matched": 0
     },
     "bulldogjob_pl": {
@@ -15038,7 +15044,7 @@
       "matched": 0
     },
     "cvbankas_lt": {
-      "fetched": 15,
+      "fetched": 0,
       "matched": 0
     },
     "cvkeskus_ee": {
