@@ -7485,7 +7485,10 @@
     "grupapracuj::devopsengineermfb2b": "2026-12-29T16:01:52.760Z",
     "moldovaemployer::менеджерпотуризмурассматриваемибезопыта": "2026-12-29T16:32:12.303Z",
     "moldovaemployer::менеджерконсультантпотуризмуparttimeидлястудентовfulltimeналетнийпериод": "2026-12-29T16:32:12.303Z",
-    "moldovaemployer::торговыйпредставительпосетевымклиентам": "2026-12-29T16:32:12.303Z"
+    "moldovaemployer::торговыйпредставительпосетевымклиентам": "2026-12-29T16:32:12.303Z",
+    "djinnicompany::projectmanagerigaminggambling": "2026-12-29T17:02:22.119Z",
+    "grupapracuj::administratoradministratorkasieciisystemwitb2b": "2026-12-29T17:02:22.120Z",
+    "moldovaemployer::contabilnalimentaiepublic": "2026-12-29T17:02:22.120Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14973,16 +14976,19 @@
     "https://nofluffjobs.com/job/devops-engineer-m-f-b2b-grupa-pracuj-remote": "2026-12-29T16:01:52.760Z",
     "https://www.rabota.md/ru/locuri-de-munca/menedzher-po-turizmu-rassmatrivaem-i-bez-opyta/134333": "2026-12-29T16:32:12.303Z",
     "https://www.rabota.md/ru/locuri-de-munca/menedzher-konsultant-po-turizmu-part-time-i-dlya-studentov-full-time-na-letniy-period/134335": "2026-12-29T16:32:12.303Z",
-    "https://www.rabota.md/ru/locuri-de-munca/torgovyy-predstavitel-po-setevym-klientam/48276": "2026-12-29T16:32:12.303Z"
+    "https://www.rabota.md/ru/locuri-de-munca/torgovyy-predstavitel-po-setevym-klientam/48276": "2026-12-29T16:32:12.303Z",
+    "https://djinni.co/jobs/863942-project-manager-igaming-gambling/": "2026-12-29T17:02:22.119Z",
+    "https://nofluffjobs.com/job/administrator-administratorka-sieci-i-systemow-it-b2b-grupa-pracuj-remote": "2026-12-29T17:02:22.120Z",
+    "https://www.rabota.md/ru/locuri-de-munca/contabil-in-alimentatie-publica/93795": "2026-12-29T17:02:22.120Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-29T16:34:15.229Z",
+  "lastRunAt": "2026-12-29T17:02:22.121Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 40,
+      "fetched": 50,
       "matched": 0
     },
     "skillshot": {
@@ -15006,7 +15012,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 164,
+      "fetched": 196,
       "matched": 0
     },
     "cv_ee": {
@@ -15022,7 +15028,7 @@
       "matched": 0
     },
     "staff_am": {
-      "fetched": 2,
+      "fetched": 68,
       "matched": 0
     },
     "helloworld_rs": {
@@ -15034,7 +15040,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 113,
+      "fetched": 112,
       "matched": 0
     },
     "bulldogjob_pl": {
