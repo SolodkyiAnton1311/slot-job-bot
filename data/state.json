@@ -7504,7 +7504,8 @@
     "maltaemployer::environmentaltechnician": "2026-12-29T19:32:14.800Z",
     "maltaemployer::dbhotelsresortsfrontofficeagent": "2026-12-29T19:32:14.800Z",
     "maltaemployer::kitchensteward": "2026-12-29T19:32:14.801Z",
-    "maltaemployer::dbhotelsresortsspatherapist": "2026-12-29T19:32:14.801Z"
+    "maltaemployer::dbhotelsresortsspatherapist": "2026-12-29T19:32:14.801Z",
+    "moldovaemployer::mecanicparcauto": "2026-12-29T20:02:05.648Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15011,16 +15012,17 @@
     "https://jobsinmalta.com/job/skilled-work/environmental-technician-102975": "2026-12-29T19:32:14.800Z",
     "https://jobsinmalta.com/job/administrative/db-hotels-resorts-front-office-agent-103683": "2026-12-29T19:32:14.800Z",
     "https://jobsinmalta.com/job/hospitality-leisure/kitchen-steward-97910": "2026-12-29T19:32:14.801Z",
-    "https://jobsinmalta.com/job/hair-cosmetology/db-hotels-resorts-spa-therapist-103681": "2026-12-29T19:32:14.801Z"
+    "https://jobsinmalta.com/job/hair-cosmetology/db-hotels-resorts-spa-therapist-103681": "2026-12-29T19:32:14.801Z",
+    "https://www.rabota.md/ru/locuri-de-munca/mecanic-parc-auto/85561": "2026-12-29T20:02:05.648Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-29T19:32:14.802Z",
+  "lastRunAt": "2026-12-29T20:02:05.649Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 20,
+      "fetched": 51,
       "matched": 0
     },
     "skillshot": {
@@ -15068,7 +15070,7 @@
       "matched": 0
     },
     "hr_ge": {
-      "fetched": 37,
+      "fetched": 36,
       "matched": 0
     },
     "rabota_md": {
