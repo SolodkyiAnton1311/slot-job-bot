@@ -7505,7 +7505,11 @@
     "maltaemployer::dbhotelsresortsfrontofficeagent": "2026-12-29T19:32:14.800Z",
     "maltaemployer::kitchensteward": "2026-12-29T19:32:14.801Z",
     "maltaemployer::dbhotelsresortsspatherapist": "2026-12-29T19:32:14.801Z",
-    "moldovaemployer::mecanicparcauto": "2026-12-29T20:02:05.648Z"
+    "moldovaemployer::mecanicparcauto": "2026-12-29T20:02:05.648Z",
+    "moldovaemployer::billingpaymentsauthorizationspecialist": "2026-12-29T20:32:08.384Z",
+    "moldovaemployer::medicalbillingfinancialcoordinator": "2026-12-29T20:32:08.384Z",
+    "moldovaemployer::consultantcasierchisinauoftelecentru": "2026-12-29T20:32:08.384Z",
+    "moldovaemployer::bucatar800leituraialoveni": "2026-12-29T20:32:08.384Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15013,16 +15017,20 @@
     "https://jobsinmalta.com/job/administrative/db-hotels-resorts-front-office-agent-103683": "2026-12-29T19:32:14.800Z",
     "https://jobsinmalta.com/job/hospitality-leisure/kitchen-steward-97910": "2026-12-29T19:32:14.801Z",
     "https://jobsinmalta.com/job/hair-cosmetology/db-hotels-resorts-spa-therapist-103681": "2026-12-29T19:32:14.801Z",
-    "https://www.rabota.md/ru/locuri-de-munca/mecanic-parc-auto/85561": "2026-12-29T20:02:05.648Z"
+    "https://www.rabota.md/ru/locuri-de-munca/mecanic-parc-auto/85561": "2026-12-29T20:02:05.648Z",
+    "https://www.rabota.md/ru/locuri-de-munca/billing-payments-authorization-specialist/147468": "2026-12-29T20:32:08.384Z",
+    "https://www.rabota.md/ru/locuri-de-munca/medical-billing-financial-coordinator/146128": "2026-12-29T20:32:08.384Z",
+    "https://www.rabota.md/ru/locuri-de-munca/consultant-casier-chisinau-of-telecentru/98390": "2026-12-29T20:32:08.384Z",
+    "https://www.rabota.md/ru/locuri-de-munca/bucatar-800-lei-tura-ialoveni/123028": "2026-12-29T20:32:08.384Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-29T20:02:05.649Z",
+  "lastRunAt": "2026-12-29T20:32:08.384Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 51,
+      "fetched": 49,
       "matched": 0
     },
     "skillshot": {
@@ -15074,7 +15082,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 112,
+      "fetched": 109,
       "matched": 0
     },
     "bulldogjob_pl": {
