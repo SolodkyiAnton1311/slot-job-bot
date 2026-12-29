@@ -7490,7 +7490,11 @@
     "grupapracuj::administratoradministratorkasieciisystemwitb2b": "2026-12-29T17:02:22.120Z",
     "moldovaemployer::contabilnalimentaiepublic": "2026-12-29T17:02:22.120Z",
     "maltaemployer::dbhotelsresortsayurvedamassagetherapist": "2026-12-29T17:32:21.911Z",
-    "maltaemployer::financialanalyst": "2026-12-29T17:32:21.911Z"
+    "maltaemployer::financialanalyst": "2026-12-29T17:32:21.911Z",
+    "moldovaemployer::metermanichiurlasalonulbeautysalontagaerchiinu": "2026-12-29T18:02:31.796Z",
+    "moldovaemployer::vnztorconsultantlenjeriedecorpmilavitsa": "2026-12-29T18:02:31.796Z",
+    "moldovaemployer::ассистенткатегорийногоменеджера": "2026-12-29T18:02:31.796Z",
+    "moldovaemployer::hamaldepozitгрузчиксклад": "2026-12-29T18:02:31.796Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14983,16 +14987,20 @@
     "https://nofluffjobs.com/job/administrator-administratorka-sieci-i-systemow-it-b2b-grupa-pracuj-remote": "2026-12-29T17:02:22.120Z",
     "https://www.rabota.md/ru/locuri-de-munca/contabil-in-alimentatie-publica/93795": "2026-12-29T17:02:22.120Z",
     "https://jobsinmalta.com/job/hair-cosmetology/db-hotels-resorts-ayurveda-massage-therapist-103682": "2026-12-29T17:32:21.911Z",
-    "https://jobsinmalta.com/job/accounting/financial-analyst-102984": "2026-12-29T17:32:21.911Z"
+    "https://jobsinmalta.com/job/accounting/financial-analyst-102984": "2026-12-29T17:32:21.911Z",
+    "https://www.rabota.md/ru/locuri-de-munca/mester-manichiura-la-salonul-beauty-salon-tagaer-chisinau/23474": "2026-12-29T18:02:31.796Z",
+    "https://www.rabota.md/ru/locuri-de-munca/vanzator-consultant-lenjerie-de-corp-milavitsa/22734": "2026-12-29T18:02:31.796Z",
+    "https://www.rabota.md/ru/locuri-de-munca/assistent-kategoriynogo-menedzhera/62284": "2026-12-29T18:02:31.796Z",
+    "https://www.rabota.md/ru/locuri-de-munca/hamal-depozit-gruzchik-sklad/45179": "2026-12-29T18:02:31.796Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-29T17:32:21.912Z",
+  "lastRunAt": "2026-12-29T18:02:31.796Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 30,
+      "fetched": 48,
       "matched": 0
     },
     "skillshot": {
@@ -15016,7 +15024,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 181,
+      "fetched": 133,
       "matched": 0
     },
     "cv_ee": {
@@ -15032,7 +15040,7 @@
       "matched": 0
     },
     "staff_am": {
-      "fetched": 68,
+      "fetched": 0,
       "matched": 0
     },
     "helloworld_rs": {
@@ -15044,7 +15052,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 111,
+      "fetched": 115,
       "matched": 0
     },
     "bulldogjob_pl": {
