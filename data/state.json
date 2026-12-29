@@ -7459,7 +7459,16 @@
     "nordcurrent::experiencedgameplaycdeveloper": "2026-12-29T14:02:06.997Z",
     "djinnicompany::випусковийредакторigamingportugueseorfrench": "2026-12-29T14:02:06.997Z",
     "spyrosoft::seniorbideveloperlookergcp": "2026-12-29T14:02:06.998Z",
-    "spyrosoft::salesforcetestautomationengineerplaywrighttypescript": "2026-12-29T14:02:06.998Z"
+    "spyrosoft::salesforcetestautomationengineerplaywrighttypescript": "2026-12-29T14:02:06.998Z",
+    "orioninnovation::leadmobileengineer": "2026-12-29T14:31:51.165Z",
+    "patrianna::leadfrontendengineer": "2026-12-29T14:31:51.165Z",
+    "djinnicompany::lifestyleandbusinessmanagerfortheceoigaming": "2026-12-29T14:31:51.165Z",
+    "connectis::javakotlindeveloper": "2026-12-29T14:31:51.166Z",
+    "upvanta::technicalsupportengineerl2l3windowssqlpracadodatkowa": "2026-12-29T14:31:51.166Z",
+    "jlabssoftwarespecialist::seniorsoftwareengineeraiaws": "2026-12-29T14:31:51.166Z",
+    "ideamotive::seniorbusinessprocessanalyst": "2026-12-29T14:31:51.166Z",
+    "deviniti::platformmigrationsmodernizationleader": "2026-12-29T14:31:51.166Z",
+    "maltaemployer::tatellifestylegroupbarmanager": "2026-12-29T14:31:51.167Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14921,16 +14930,25 @@
     "https://lt.linkedin.com/jobs/view/experienced-gameplay-c%2B%2B-developer-at-nordcurrent-4505093196": "2026-12-29T14:02:06.997Z",
     "https://djinni.co/jobs/841817-vipuskovii-redaktor-igaming-portuguese-or-fre/": "2026-12-29T14:02:06.997Z",
     "https://nofluffjobs.com/job/senior-bi-developer-looker-gcp-spyrosoft-remote": "2026-12-29T14:02:06.998Z",
-    "https://nofluffjobs.com/job/salesforce-test-automation-engineer-playwright-typescript-spyrosoft-wroclaw": "2026-12-29T14:02:06.998Z"
+    "https://nofluffjobs.com/job/salesforce-test-automation-engineer-playwright-typescript-spyrosoft-wroclaw": "2026-12-29T14:02:06.998Z",
+    "https://rs.linkedin.com/jobs/view/lead-mobile-engineer-at-orion-innovation-4495002663": "2026-12-29T14:31:51.165Z",
+    "https://pl.linkedin.com/jobs/view/lead-frontend-engineer-at-patrianna-4505880465": "2026-12-29T14:31:51.165Z",
+    "https://djinni.co/jobs/795727-lifestyle-and-business-manager-for-the-ceo-ig/": "2026-12-29T14:31:51.165Z",
+    "https://nofluffjobs.com/job/java-kotlin-developer-connectis--remote": "2026-12-29T14:31:51.166Z",
+    "https://nofluffjobs.com/job/technical-support-engineer-l2-l3-windows-sql-praca-dodatkowa-upvanta-remote": "2026-12-29T14:31:51.166Z",
+    "https://nofluffjobs.com/job/senior-software-engineer-ai-aws-j-labs-software-specialist-remote": "2026-12-29T14:31:51.166Z",
+    "https://nofluffjobs.com/job/senior-business-process-analyst-ideamotive-warszawa": "2026-12-29T14:31:51.166Z",
+    "https://nofluffjobs.com/job/platform-migrations-modernization-leader-deviniti-remote": "2026-12-29T14:31:51.166Z",
+    "https://jobsinmalta.com/job/general-management/tatel-lifestyle-group-bar-manager-103677": "2026-12-29T14:31:51.167Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-29T14:02:06.999Z",
+  "lastRunAt": "2026-12-29T14:31:51.167Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 52,
+      "fetched": 51,
       "matched": 0
     },
     "skillshot": {
@@ -14954,7 +14972,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 166,
+      "fetched": 232,
       "matched": 0
     },
     "cv_ee": {
@@ -14970,7 +14988,7 @@
       "matched": 0
     },
     "staff_am": {
-      "fetched": 1,
+      "fetched": 68,
       "matched": 0
     },
     "helloworld_rs": {
