@@ -7433,7 +7433,15 @@
     "staffamemployer::phpdeveloper": "2026-12-29T12:01:47.694Z",
     "moldovaemployer::administratorbazededate": "2026-12-29T12:01:47.694Z",
     "moldovaemployer::курьерparttime": "2026-12-29T12:01:47.694Z",
-    "moldovaemployer::aiwebdevelopermiddleразработкасайтовиприложенийспомощьюии": "2026-12-29T12:01:47.695Z"
+    "moldovaemployer::aiwebdevelopermiddleразработкасайтовиприложенийспомощьюии": "2026-12-29T12:01:47.695Z",
+    "mindboxspzoo::socialengineeringoperationssupport": "2026-12-29T12:32:02.271Z",
+    "mindboxspzoo::cybersecurityanalyst": "2026-12-29T12:32:02.271Z",
+    "spyrosoft::regularnefullstackdeveloperreactpython": "2026-12-29T12:32:02.271Z",
+    "maltaemployer::deliverydriverclicence": "2026-12-29T12:32:02.272Z",
+    "maltaemployer::sportsbookaitechlead": "2026-12-29T12:32:02.272Z",
+    "maltaemployer::entertainmentattractionattendant": "2026-12-29T12:32:02.272Z",
+    "maltaemployer::juniorsystemsadministrator": "2026-12-29T12:32:02.273Z",
+    "maltaemployer::accountsadministrator": "2026-12-29T12:32:02.273Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14869,16 +14877,24 @@
     "https://staff.am/en/jobs/other-it/php-developer-926": "2026-12-29T12:01:47.694Z",
     "https://www.rabota.md/ru/locuri-de-munca/administrator-baze-de-date/112475": "2026-12-29T12:01:47.694Z",
     "https://www.rabota.md/ru/locuri-de-munca/kurer-part-time/145173": "2026-12-29T12:01:47.694Z",
-    "https://www.rabota.md/ru/locuri-de-munca/ai-web-developer-middle-razrabotka-saytov-i-prilozheniy-s-pomoschyu-ii/147505": "2026-12-29T12:01:47.695Z"
+    "https://www.rabota.md/ru/locuri-de-munca/ai-web-developer-middle-razrabotka-saytov-i-prilozheniy-s-pomoschyu-ii/147505": "2026-12-29T12:01:47.695Z",
+    "https://nofluffjobs.com/job/social-engineering-operations-support-mindbox-krakow": "2026-12-29T12:32:02.271Z",
+    "https://nofluffjobs.com/job/cybersecurity-analyst-mindbox-krakow": "2026-12-29T12:32:02.271Z",
+    "https://nofluffjobs.com/job/regularne-full-stack-developer-react-python-spyrosoft-remote": "2026-12-29T12:32:02.271Z",
+    "https://jobsinmalta.com/job/skilled-work/delivery-driver-c-licence-102967": "2026-12-29T12:32:02.272Z",
+    "https://jobsinmalta.com/job/gambling/sportsbook-ai-tech-lead-103675": "2026-12-29T12:32:02.272Z",
+    "https://jobsinmalta.com/job/customer-service/entertainment-attraction-attendant-103678": "2026-12-29T12:32:02.272Z",
+    "https://jobsinmalta.com/job/technical-support/junior-systems-administrator-103680": "2026-12-29T12:32:02.273Z",
+    "https://jobsinmalta.com/job/accounting/accounts-administrator-102978": "2026-12-29T12:32:02.273Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-29T12:01:47.696Z",
+  "lastRunAt": "2026-12-29T12:32:02.273Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 44,
+      "fetched": 50,
       "matched": 0
     },
     "skillshot": {
@@ -14902,7 +14918,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 171,
+      "fetched": 117,
       "matched": 0
     },
     "cv_ee": {
@@ -14918,7 +14934,7 @@
       "matched": 0
     },
     "staff_am": {
-      "fetched": 68,
+      "fetched": 25,
       "matched": 0
     },
     "helloworld_rs": {
@@ -14930,7 +14946,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 111,
+      "fetched": 116,
       "matched": 0
     },
     "bulldogjob_pl": {
@@ -14942,7 +14958,7 @@
       "matched": 0
     },
     "grs_cy_mt": {
-      "fetched": 230,
+      "fetched": 231,
       "matched": 0
     },
     "cvbankas_lt": {
