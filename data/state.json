@@ -7403,7 +7403,14 @@
     "xtb::seniorbiengineer": "2026-12-29T10:31:49.833Z",
     "siipolska::technicalwriteraerospace": "2026-12-29T10:31:49.833Z",
     "yardcorporate::techteamleadnodejs": "2026-12-29T10:31:49.833Z",
-    "maltaemployer::aysagentfttelephoneoperator": "2026-12-29T10:31:49.834Z"
+    "maltaemployer::aysagentfttelephoneoperator": "2026-12-29T10:31:49.834Z",
+    "veritahr::powerplatformdeveloper": "2026-12-29T11:01:59.454Z",
+    "siipolska::seniorbusinessprojectmanagerproductlaunch": "2026-12-29T11:01:59.454Z",
+    "itfsspzoo::seniormainframedeveloper": "2026-12-29T11:01:59.455Z",
+    "itconnect::sapabapconsultant": "2026-12-29T11:01:59.455Z",
+    "siipolska::seniorprojectmanagercontentsupplychain": "2026-12-29T11:01:59.455Z",
+    "moldovaemployer::keyaccountmanagerzonacentruichiinu": "2026-12-29T11:01:59.455Z",
+    "moldovaemployer::headofproductmarketing": "2026-12-29T11:01:59.455Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14809,16 +14816,23 @@
     "https://nofluffjobs.com/job/senior-bi-engineer-xtb-remote-4": "2026-12-29T10:31:49.833Z",
     "https://nofluffjobs.com/job/technical-writer-aerospace-sii-polska-remote": "2026-12-29T10:31:49.833Z",
     "https://nofluffjobs.com/job/tech-team-lead-node-js-yard-corporate-warszawa": "2026-12-29T10:31:49.833Z",
-    "https://jobsinmalta.com/job/customer-service/ays-agent-ft-telephone-operator-103676": "2026-12-29T10:31:49.834Z"
+    "https://jobsinmalta.com/job/customer-service/ays-agent-ft-telephone-operator-103676": "2026-12-29T10:31:49.834Z",
+    "https://nofluffjobs.com/job/power-platform-developer-verita-hr-krakow": "2026-12-29T11:01:59.454Z",
+    "https://nofluffjobs.com/job/senior-business-project-manager-product-launch-sii-polska-remote": "2026-12-29T11:01:59.454Z",
+    "https://nofluffjobs.com/job/senior-mainframe-developer-itfs-remote-1": "2026-12-29T11:01:59.455Z",
+    "https://nofluffjobs.com/job/sap-abap-consultant-itconnect-wroclaw": "2026-12-29T11:01:59.455Z",
+    "https://nofluffjobs.com/job/senior-project-manager-content-supply-chain-sii-polska-remote": "2026-12-29T11:01:59.455Z",
+    "https://www.rabota.md/ru/locuri-de-munca/key-account-manager-zona-centru-si-chisinau/145424": "2026-12-29T11:01:59.455Z",
+    "https://www.rabota.md/ru/locuri-de-munca/head-of-product-marketing/146134": "2026-12-29T11:01:59.455Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-29T10:31:49.834Z",
+  "lastRunAt": "2026-12-29T11:01:59.456Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 51,
+      "fetched": 59,
       "matched": 0
     },
     "skillshot": {
@@ -14842,7 +14856,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 126,
+      "fetched": 158,
       "matched": 0
     },
     "cv_ee": {
@@ -14870,7 +14884,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 111,
+      "fetched": 114,
       "matched": 0
     },
     "bulldogjob_pl": {
