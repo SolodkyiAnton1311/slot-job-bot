@@ -7422,7 +7422,18 @@
     "moldovaemployer::custoreasdurletibuiucania1000015000mdl": "2026-12-29T11:31:52.110Z",
     "maltaemployer::seniorfinancialanalystmultinationalcompany": "2026-12-29T11:31:52.111Z",
     "maltaemployer::accountantclientservices": "2026-12-29T11:31:52.111Z",
-    "maltaemployer::fieldoperationstechnician": "2026-12-29T11:31:52.111Z"
+    "maltaemployer::fieldoperationstechnician": "2026-12-29T11:31:52.111Z",
+    "aloplay::commercialaccountmanager": "2026-12-29T12:01:47.692Z",
+    "darizespzoo::senioranalitykbiznesowosystemowy": "2026-12-29T12:01:47.694Z",
+    "archesolutionsspzoo::seniorfullstackdeveloperjavaangularmf": "2026-12-29T12:01:47.694Z",
+    "mindboxspzoo::businesschangeanalyst": "2026-12-29T12:01:47.694Z",
+    "mindboxspzoo::cybersecurityawarenessmanager": "2026-12-29T12:01:47.694Z",
+    "dcg::qateamlead": "2026-12-29T12:01:47.694Z",
+    "linkgroup::seniordataengineerbigquerygcp": "2026-12-29T12:01:47.694Z",
+    "staffamemployer::phpdeveloper": "2026-12-29T12:01:47.694Z",
+    "moldovaemployer::administratorbazededate": "2026-12-29T12:01:47.694Z",
+    "moldovaemployer::курьерparttime": "2026-12-29T12:01:47.694Z",
+    "moldovaemployer::aiwebdevelopermiddleразработкасайтовиприложенийспомощьюии": "2026-12-29T12:01:47.695Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14847,16 +14858,27 @@
     "https://www.rabota.md/ru/locuri-de-munca/cusator-easa-durlesti-buiucania10-000-15-000-mdl/146218": "2026-12-29T11:31:52.110Z",
     "https://jobsinmalta.com/job/accounting/senior-financial-analyst-multinational-company-102965": "2026-12-29T11:31:52.111Z",
     "https://jobsinmalta.com/job/accounting/accountant-client-services-102963": "2026-12-29T11:31:52.111Z",
-    "https://jobsinmalta.com/job/skilled-work/field-operations-technician-102986": "2026-12-29T11:31:52.111Z"
+    "https://jobsinmalta.com/job/skilled-work/field-operations-technician-102986": "2026-12-29T11:31:52.111Z",
+    "https://cy.linkedin.com/jobs/view/commercial-account-manager-at-aloplay-4507024541": "2026-12-29T12:01:47.692Z",
+    "https://nofluffjobs.com/job/senior-analityk-biznesowo-systemowy-darize-warszawa": "2026-12-29T12:01:47.694Z",
+    "https://nofluffjobs.com/job/senior-fullstack-developer-java-angular-m-f-arche-solutions-remote": "2026-12-29T12:01:47.694Z",
+    "https://nofluffjobs.com/job/business-change-analyst-mindbox-krakow": "2026-12-29T12:01:47.694Z",
+    "https://nofluffjobs.com/job/cybersecurity-awareness-manager-mindbox-krakow": "2026-12-29T12:01:47.694Z",
+    "https://nofluffjobs.com/job/qa-team-lead-dcg-gdansk": "2026-12-29T12:01:47.694Z",
+    "https://nofluffjobs.com/job/senior-data-engineer-bigquery-gcp-link-group-remote": "2026-12-29T12:01:47.694Z",
+    "https://staff.am/en/jobs/other-it/php-developer-926": "2026-12-29T12:01:47.694Z",
+    "https://www.rabota.md/ru/locuri-de-munca/administrator-baze-de-date/112475": "2026-12-29T12:01:47.694Z",
+    "https://www.rabota.md/ru/locuri-de-munca/kurer-part-time/145173": "2026-12-29T12:01:47.694Z",
+    "https://www.rabota.md/ru/locuri-de-munca/ai-web-developer-middle-razrabotka-saytov-i-prilozheniy-s-pomoschyu-ii/147505": "2026-12-29T12:01:47.695Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-29T11:31:52.112Z",
+  "lastRunAt": "2026-12-29T12:01:47.696Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 58,
+      "fetched": 44,
       "matched": 0
     },
     "skillshot": {
@@ -14880,7 +14902,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 181,
+      "fetched": 171,
       "matched": 0
     },
     "cv_ee": {
@@ -14908,7 +14930,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 111,
       "matched": 0
     },
     "bulldogjob_pl": {
