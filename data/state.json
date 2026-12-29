@@ -7398,7 +7398,12 @@
     "moldovaemployer::водительэкспедитор": "2026-12-29T10:01:47.931Z",
     "moldovaemployer::casiernoraulbli": "2026-12-29T10:01:47.931Z",
     "moldovaemployer::casierinoraulchiinu": "2026-12-29T10:01:47.931Z",
-    "moldovaemployer::buctarnoraulbli": "2026-12-29T10:01:47.931Z"
+    "moldovaemployer::buctarnoraulbli": "2026-12-29T10:01:47.931Z",
+    "xtb::ictgovernancespecialist": "2026-12-29T10:31:49.833Z",
+    "xtb::seniorbiengineer": "2026-12-29T10:31:49.833Z",
+    "siipolska::technicalwriteraerospace": "2026-12-29T10:31:49.833Z",
+    "yardcorporate::techteamleadnodejs": "2026-12-29T10:31:49.833Z",
+    "maltaemployer::aysagentfttelephoneoperator": "2026-12-29T10:31:49.834Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14799,16 +14804,21 @@
     "https://www.rabota.md/ru/locuri-de-munca/voditel-ekspeditor/139950": "2026-12-29T10:01:47.931Z",
     "https://www.rabota.md/ru/locuri-de-munca/casier-in-orasul-balti/145806": "2026-12-29T10:01:47.931Z",
     "https://www.rabota.md/ru/locuri-de-munca/casieri-in-orasul-chisinau/136672": "2026-12-29T10:01:47.931Z",
-    "https://www.rabota.md/ru/locuri-de-munca/bucatar-in-orasul-balti/145807": "2026-12-29T10:01:47.931Z"
+    "https://www.rabota.md/ru/locuri-de-munca/bucatar-in-orasul-balti/145807": "2026-12-29T10:01:47.931Z",
+    "https://nofluffjobs.com/job/ict-governance-specialist-xtb-remote-1": "2026-12-29T10:31:49.833Z",
+    "https://nofluffjobs.com/job/senior-bi-engineer-xtb-remote-4": "2026-12-29T10:31:49.833Z",
+    "https://nofluffjobs.com/job/technical-writer-aerospace-sii-polska-remote": "2026-12-29T10:31:49.833Z",
+    "https://nofluffjobs.com/job/tech-team-lead-node-js-yard-corporate-warszawa": "2026-12-29T10:31:49.833Z",
+    "https://jobsinmalta.com/job/customer-service/ays-agent-ft-telephone-operator-103676": "2026-12-29T10:31:49.834Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-29T10:01:47.932Z",
+  "lastRunAt": "2026-12-29T10:31:49.834Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 50,
+      "fetched": 51,
       "matched": 0
     },
     "skillshot": {
@@ -14832,7 +14842,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 124,
+      "fetched": 126,
       "matched": 0
     },
     "cv_ee": {
@@ -14860,7 +14870,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 112,
+      "fetched": 111,
       "matched": 0
     },
     "bulldogjob_pl": {
