@@ -7472,7 +7472,14 @@
     "djinnicompany::b2bmarketingbrandmanagerigaming": "2026-12-29T15:02:02.961Z",
     "skyradspkazograniczonodpowiedzialnoci::linuxsystemsengineerkm": "2026-12-29T15:02:02.962Z",
     "moldovaemployer::efsectoragricolpurcari": "2026-12-29T15:02:02.962Z",
-    "bulldogjobemployer::fullstackdevelopersharepointandmicrosoft365": "2026-12-29T15:02:02.963Z"
+    "bulldogjobemployer::fullstackdevelopersharepointandmicrosoft365": "2026-12-29T15:02:02.963Z",
+    "veritahr::qaautomationengineerjavaseleniumcucumberwebmobile": "2026-12-29T15:31:52.144Z",
+    "b2bnetwork::seniorfullstackdeveloperjavareactkmx": "2026-12-29T15:31:52.144Z",
+    "staffamemployer::boardchiefofstaff": "2026-12-29T15:31:52.145Z",
+    "moldovaemployer::frontendbackendgisdeveloper": "2026-12-29T15:31:52.147Z",
+    "maltaemployer::mlroigaming": "2026-12-29T15:31:52.147Z",
+    "maltaemployer::truckdriverc1licence": "2026-12-29T15:31:52.147Z",
+    "maltaemployer::trailerdrivercelicence": "2026-12-29T15:31:52.147Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14947,16 +14954,23 @@
     "https://djinni.co/jobs/863923-b2b-marketing-brand-manager-igaming/": "2026-12-29T15:02:02.961Z",
     "https://nofluffjobs.com/job/linux-systems-engineer-k-m-skyrad-spolka-z-ograniczona-odpowiedzialnoscia-warszawa": "2026-12-29T15:02:02.962Z",
     "https://www.rabota.md/ru/locuri-de-munca/sef-sector-agricol-purcari/38365": "2026-12-29T15:02:02.962Z",
-    "https://bulldogjob.pl/companies/jobs/290897-full-stack-developer-sharepoint-and-microsoft-365-krakow-wm-reply": "2026-12-29T15:02:02.963Z"
+    "https://bulldogjob.pl/companies/jobs/290897-full-stack-developer-sharepoint-and-microsoft-365-krakow-wm-reply": "2026-12-29T15:02:02.963Z",
+    "https://nofluffjobs.com/job/qa-automation-engineer-java-selenium-cucumber-web-mobile-verita-hr-krakow": "2026-12-29T15:31:52.144Z",
+    "https://nofluffjobs.com/job/senior-fullstack-developer-java-react-k-m-x-b2bnetwork-warszawa": "2026-12-29T15:31:52.144Z",
+    "https://staff.am/en/jobs/business/board-chief-of-staff": "2026-12-29T15:31:52.145Z",
+    "https://www.rabota.md/ru/locuri-de-munca/frontend-backend-gis-developer/147520": "2026-12-29T15:31:52.147Z",
+    "https://jobsinmalta.com/job/compliance/mlro-igaming-102974": "2026-12-29T15:31:52.147Z",
+    "https://jobsinmalta.com/job/supply-chain-warehousing/truck-driver-c1-licence-102982": "2026-12-29T15:31:52.147Z",
+    "https://jobsinmalta.com/job/supply-chain-warehousing/trailer-driver-ce-licence-102981": "2026-12-29T15:31:52.147Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-29T15:02:02.963Z",
+  "lastRunAt": "2026-12-29T15:31:52.148Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 58,
+      "fetched": 40,
       "matched": 0
     },
     "skillshot": {
@@ -14980,7 +14994,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 156,
+      "fetched": 134,
       "matched": 0
     },
     "cv_ee": {
@@ -14996,7 +15010,7 @@
       "matched": 0
     },
     "staff_am": {
-      "fetched": 1,
+      "fetched": 68,
       "matched": 0
     },
     "helloworld_rs": {
@@ -15008,7 +15022,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 108,
+      "fetched": 115,
       "matched": 0
     },
     "bulldogjob_pl": {
