@@ -7378,7 +7378,11 @@
     "maltaemployer::leadinternalcomplaiance": "2026-12-29T08:31:52.322Z",
     "maltaemployer::seniorexecutivecorporateservices": "2026-12-29T08:31:52.322Z",
     "maltaemployer::seniortaxexecutiveclientaccounting": "2026-12-29T08:31:52.322Z",
-    "maltaemployer::administrativeassistantcorporateservices": "2026-12-29T08:31:52.322Z"
+    "maltaemployer::administrativeassistantcorporateservices": "2026-12-29T08:31:52.322Z",
+    "djinnicompany::headoffinanceigaming": "2026-12-29T09:01:50.140Z",
+    "moldovaemployer::прораб": "2026-12-29T09:01:50.141Z",
+    "moldovaemployer::менеджерпопродажамsalesmanager": "2026-12-29T09:01:50.141Z",
+    "moldovaemployer::менеджерпосообществуархитекторов": "2026-12-29T09:01:50.141Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14759,16 +14763,20 @@
     "https://jobsinmalta.com/job/finance/lead-internal-complaiance-101826": "2026-12-29T08:31:52.322Z",
     "https://jobsinmalta.com/job/corporate-services/senior-executive-corporate-services-101829": "2026-12-29T08:31:52.322Z",
     "https://jobsinmalta.com/job/accounting/senior-tax-executive-client-accounting-101819": "2026-12-29T08:31:52.322Z",
-    "https://jobsinmalta.com/job/corporate-services/administrative-assistant-corporate-services-101820": "2026-12-29T08:31:52.322Z"
+    "https://jobsinmalta.com/job/corporate-services/administrative-assistant-corporate-services-101820": "2026-12-29T08:31:52.322Z",
+    "https://djinni.co/jobs/863872-head-of-finance-igaming/": "2026-12-29T09:01:50.140Z",
+    "https://www.rabota.md/ru/locuri-de-munca/prorab/144517": "2026-12-29T09:01:50.141Z",
+    "https://www.rabota.md/ru/locuri-de-munca/menedzher-po-prodazham-sales-manager/143223": "2026-12-29T09:01:50.141Z",
+    "https://www.rabota.md/ru/locuri-de-munca/menedzher-po-soobschestvu-arhitektorov/147440": "2026-12-29T09:01:50.141Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-29T08:31:52.322Z",
+  "lastRunAt": "2026-12-29T09:01:50.142Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 25,
+      "fetched": 49,
       "matched": 0
     },
     "skillshot": {
@@ -14792,11 +14800,11 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 37,
+      "fetched": 103,
       "matched": 0
     },
     "cv_ee": {
-      "fetched": 12,
+      "fetched": 11,
       "matched": 0
     },
     "cv_lv": {
@@ -14820,7 +14828,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 114,
+      "fetched": 112,
       "matched": 0
     },
     "bulldogjob_pl": {
