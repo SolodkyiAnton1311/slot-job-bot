@@ -7482,7 +7482,10 @@
     "maltaemployer::trailerdrivercelicence": "2026-12-29T15:31:52.147Z",
     "blocklabs::seniorbackendengineergo": "2026-12-29T16:01:52.759Z",
     "betby::pythondeveloper": "2026-12-29T16:01:52.759Z",
-    "grupapracuj::devopsengineermfb2b": "2026-12-29T16:01:52.760Z"
+    "grupapracuj::devopsengineermfb2b": "2026-12-29T16:01:52.760Z",
+    "moldovaemployer::менеджерпотуризмурассматриваемибезопыта": "2026-12-29T16:32:12.303Z",
+    "moldovaemployer::менеджерконсультантпотуризмуparttimeидлястудентовfulltimeналетнийпериод": "2026-12-29T16:32:12.303Z",
+    "moldovaemployer::торговыйпредставительпосетевымклиентам": "2026-12-29T16:32:12.303Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14967,16 +14970,19 @@
     "https://jobsinmalta.com/job/supply-chain-warehousing/trailer-driver-ce-licence-102981": "2026-12-29T15:31:52.147Z",
     "https://rs.linkedin.com/jobs/view/senior-backend-engineer-go-at-block-labs-4325148197": "2026-12-29T16:01:52.759Z",
     "https://rs.linkedin.com/jobs/view/python-developer-at-betby-4505925904": "2026-12-29T16:01:52.759Z",
-    "https://nofluffjobs.com/job/devops-engineer-m-f-b2b-grupa-pracuj-remote": "2026-12-29T16:01:52.760Z"
+    "https://nofluffjobs.com/job/devops-engineer-m-f-b2b-grupa-pracuj-remote": "2026-12-29T16:01:52.760Z",
+    "https://www.rabota.md/ru/locuri-de-munca/menedzher-po-turizmu-rassmatrivaem-i-bez-opyta/134333": "2026-12-29T16:32:12.303Z",
+    "https://www.rabota.md/ru/locuri-de-munca/menedzher-konsultant-po-turizmu-part-time-i-dlya-studentov-full-time-na-letniy-period/134335": "2026-12-29T16:32:12.303Z",
+    "https://www.rabota.md/ru/locuri-de-munca/torgovyy-predstavitel-po-setevym-klientam/48276": "2026-12-29T16:32:12.303Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-29T16:01:52.761Z",
+  "lastRunAt": "2026-12-29T16:32:12.303Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 52,
+      "fetched": 48,
       "matched": 0
     },
     "skillshot": {
@@ -15000,7 +15006,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 166,
+      "fetched": 164,
       "matched": 0
     },
     "cv_ee": {
@@ -15016,7 +15022,7 @@
       "matched": 0
     },
     "staff_am": {
-      "fetched": 1,
+      "fetched": 50,
       "matched": 0
     },
     "helloworld_rs": {
@@ -15044,7 +15050,7 @@
       "matched": 0
     },
     "cvbankas_lt": {
-      "fetched": 0,
+      "fetched": 15,
       "matched": 0
     },
     "cvkeskus_ee": {
