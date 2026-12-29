@@ -7390,7 +7390,15 @@
     "maltaemployer::propertysaleslettingconsultant": "2026-12-29T09:31:45.699Z",
     "maltaemployer::securitysystemsinstaller": "2026-12-29T09:31:45.699Z",
     "maltaemployer::seniorexecutiveclientaccounting": "2026-12-29T09:31:45.699Z",
-    "maltaemployer::taxmanagerhybridfulltimeorreduced": "2026-12-29T09:31:45.699Z"
+    "maltaemployer::taxmanagerhybridfulltimeorreduced": "2026-12-29T09:31:45.699Z",
+    "ingamejobemployer::gamedirector": "2026-12-29T10:01:47.930Z",
+    "doueuemployer::kierownikprodukcjiproductionmanager": "2026-12-29T10:01:47.931Z",
+    "moldovaemployer::curierifulltimenorchiinu": "2026-12-29T10:01:47.931Z",
+    "moldovaemployer::повартайскойкухни": "2026-12-29T10:01:47.931Z",
+    "moldovaemployer::водительэкспедитор": "2026-12-29T10:01:47.931Z",
+    "moldovaemployer::casiernoraulbli": "2026-12-29T10:01:47.931Z",
+    "moldovaemployer::casierinoraulchiinu": "2026-12-29T10:01:47.931Z",
+    "moldovaemployer::buctarnoraulbli": "2026-12-29T10:01:47.931Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14783,16 +14791,24 @@
     "https://jobsinmalta.com/job/estate-agent/property-sales-letting-consultant-69837": "2026-12-29T09:31:45.699Z",
     "https://jobsinmalta.com/job/security-risk/security-systems-installer-102977": "2026-12-29T09:31:45.699Z",
     "https://jobsinmalta.com/job/accounting/senior-executive-client-accounting-101828": "2026-12-29T09:31:45.699Z",
-    "https://jobsinmalta.com/job/accounting/tax-manager-hybrid-full-time-or-reduced-101960": "2026-12-29T09:31:45.699Z"
+    "https://jobsinmalta.com/job/accounting/tax-manager-hybrid-full-time-or-reduced-101960": "2026-12-29T09:31:45.699Z",
+    "https://ingamejob.com/en/job/game-director": "2026-12-29T10:01:47.930Z",
+    "https://dou.eu/jobs/179853691706d2": "2026-12-29T10:01:47.931Z",
+    "https://www.rabota.md/ru/locuri-de-munca/curieri-full-time-in-or-chisinau/101948": "2026-12-29T10:01:47.931Z",
+    "https://www.rabota.md/ru/locuri-de-munca/povar-tayskoy-kuhni/145537": "2026-12-29T10:01:47.931Z",
+    "https://www.rabota.md/ru/locuri-de-munca/voditel-ekspeditor/139950": "2026-12-29T10:01:47.931Z",
+    "https://www.rabota.md/ru/locuri-de-munca/casier-in-orasul-balti/145806": "2026-12-29T10:01:47.931Z",
+    "https://www.rabota.md/ru/locuri-de-munca/casieri-in-orasul-chisinau/136672": "2026-12-29T10:01:47.931Z",
+    "https://www.rabota.md/ru/locuri-de-munca/bucatar-in-orasul-balti/145807": "2026-12-29T10:01:47.931Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-29T09:31:45.699Z",
+  "lastRunAt": "2026-12-29T10:01:47.932Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 53,
+      "fetched": 50,
       "matched": 0
     },
     "skillshot": {
@@ -14816,7 +14832,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 86,
+      "fetched": 124,
       "matched": 0
     },
     "cv_ee": {
@@ -14844,7 +14860,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 112,
       "matched": 0
     },
     "bulldogjob_pl": {
