@@ -7354,7 +7354,8 @@
     "moldovaemployer::sudorelectric": "2026-12-29T06:17:50.715Z",
     "moldovaemployer::сотрудникивцехсборкитентовыхизделий": "2026-12-29T06:17:50.715Z",
     "moldovaemployer::managerdepozit": "2026-12-29T06:17:50.715Z",
-    "moldovaemployer::managermagazinbeauty1500018000lei": "2026-12-29T06:17:50.715Z"
+    "moldovaemployer::managermagazinbeauty1500018000lei": "2026-12-29T06:17:50.715Z",
+    "moldovaemployer::кладовщиквбельцах1000012000": "2026-12-29T07:02:25.834Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14711,16 +14712,17 @@
     "https://www.rabota.md/ru/locuri-de-munca/sudor-electric/110240": "2026-12-29T06:17:50.715Z",
     "https://www.rabota.md/ru/locuri-de-munca/sotrudniki-v-ceh-sborki-tentovyh-izdeliy/108410": "2026-12-29T06:17:50.715Z",
     "https://www.rabota.md/ru/locuri-de-munca/manager-depozit/139573": "2026-12-29T06:17:50.715Z",
-    "https://www.rabota.md/ru/locuri-de-munca/manager-magazin-beauty-15000-18000-lei/105787": "2026-12-29T06:17:50.715Z"
+    "https://www.rabota.md/ru/locuri-de-munca/manager-magazin-beauty-15000-18000-lei/105787": "2026-12-29T06:17:50.715Z",
+    "https://www.rabota.md/ru/locuri-de-munca/kladovschik-v-belcah-10000-12000/136685": "2026-12-29T07:02:25.834Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-29T06:32:05.514Z",
+  "lastRunAt": "2026-12-29T07:02:25.835Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 49,
+      "fetched": 53,
       "matched": 0
     },
     "skillshot": {
@@ -14744,7 +14746,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 117,
+      "fetched": 133,
       "matched": 0
     },
     "cv_ee": {
@@ -14772,7 +14774,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 108,
+      "fetched": 111,
       "matched": 0
     },
     "bulldogjob_pl": {
