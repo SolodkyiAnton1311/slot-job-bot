@@ -7455,7 +7455,11 @@
     "moldovaemployer::expertconsultantresponsabildedeplasrisci1700556od": "2026-12-29T13:32:35.115Z",
     "maltaemployer::capitalmanagementsenioranalyst": "2026-12-29T13:32:35.115Z",
     "maltaemployer::seniorbankingregulationanalyst": "2026-12-29T13:32:35.115Z",
-    "maltaemployer::legalofficeadministrator": "2026-12-29T13:32:35.115Z"
+    "maltaemployer::legalofficeadministrator": "2026-12-29T13:32:35.115Z",
+    "nordcurrent::experiencedgameplaycdeveloper": "2026-12-29T14:02:06.997Z",
+    "djinnicompany::випусковийредакторigamingportugueseorfrench": "2026-12-29T14:02:06.997Z",
+    "spyrosoft::seniorbideveloperlookergcp": "2026-12-29T14:02:06.998Z",
+    "spyrosoft::salesforcetestautomationengineerplaywrighttypescript": "2026-12-29T14:02:06.998Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14913,16 +14917,20 @@
     "https://www.rabota.md/ru/locuri-de-munca/expert-a-consultant-a-responsabil-a-de-deplasari-sci-17-00-556-od/147459": "2026-12-29T13:32:35.115Z",
     "https://jobsinmalta.com/job/finance/capital-management-senior-analyst-102972": "2026-12-29T13:32:35.115Z",
     "https://jobsinmalta.com/job/compliance/senior-banking-regulation-analyst-102973": "2026-12-29T13:32:35.115Z",
-    "https://jobsinmalta.com/job/administrative/legal-office-administrator-102964": "2026-12-29T13:32:35.115Z"
+    "https://jobsinmalta.com/job/administrative/legal-office-administrator-102964": "2026-12-29T13:32:35.115Z",
+    "https://lt.linkedin.com/jobs/view/experienced-gameplay-c%2B%2B-developer-at-nordcurrent-4505093196": "2026-12-29T14:02:06.997Z",
+    "https://djinni.co/jobs/841817-vipuskovii-redaktor-igaming-portuguese-or-fre/": "2026-12-29T14:02:06.997Z",
+    "https://nofluffjobs.com/job/senior-bi-developer-looker-gcp-spyrosoft-remote": "2026-12-29T14:02:06.998Z",
+    "https://nofluffjobs.com/job/salesforce-test-automation-engineer-playwright-typescript-spyrosoft-wroclaw": "2026-12-29T14:02:06.998Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-29T13:32:35.116Z",
+  "lastRunAt": "2026-12-29T14:02:06.999Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 40,
+      "fetched": 52,
       "matched": 0
     },
     "skillshot": {
@@ -14946,7 +14954,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 191,
+      "fetched": 166,
       "matched": 0
     },
     "cv_ee": {
@@ -14962,7 +14970,7 @@
       "matched": 0
     },
     "staff_am": {
-      "fetched": 26,
+      "fetched": 1,
       "matched": 0
     },
     "helloworld_rs": {
@@ -14974,7 +14982,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 113,
       "matched": 0
     },
     "bulldogjob_pl": {
