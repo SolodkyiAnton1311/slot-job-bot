@@ -7441,7 +7441,15 @@
     "maltaemployer::sportsbookaitechlead": "2026-12-29T12:32:02.272Z",
     "maltaemployer::entertainmentattractionattendant": "2026-12-29T12:32:02.272Z",
     "maltaemployer::juniorsystemsadministrator": "2026-12-29T12:32:02.273Z",
-    "maltaemployer::accountsadministrator": "2026-12-29T12:32:02.273Z"
+    "maltaemployer::accountsadministrator": "2026-12-29T12:32:02.273Z",
+    "itconnect::seniorsolutionarchitectcardsandpaymentprocessing": "2026-12-29T13:02:21.482Z",
+    "moldovaemployer::ofierdecreditecomratexperiennsectorulcreditriibancarenebancare": "2026-12-29T13:02:21.482Z",
+    "moldovaemployer::ofierdecrediteorheiexperiennsectorulcreditriibancarenebancare": "2026-12-29T13:02:21.482Z",
+    "moldovaemployer::buctaroraulcahul": "2026-12-29T13:02:21.482Z",
+    "moldovaemployer::specialistgestionarecomenzioperator1c": "2026-12-29T13:02:21.482Z",
+    "moldovaemployer::buctarnoraulungheni": "2026-12-29T13:02:21.483Z",
+    "moldovaemployer::buctarnoraulcahul": "2026-12-29T13:02:21.483Z",
+    "moldovaemployer::smmспециалиствкомрате": "2026-12-29T13:02:21.483Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14885,16 +14893,24 @@
     "https://jobsinmalta.com/job/gambling/sportsbook-ai-tech-lead-103675": "2026-12-29T12:32:02.272Z",
     "https://jobsinmalta.com/job/customer-service/entertainment-attraction-attendant-103678": "2026-12-29T12:32:02.272Z",
     "https://jobsinmalta.com/job/technical-support/junior-systems-administrator-103680": "2026-12-29T12:32:02.273Z",
-    "https://jobsinmalta.com/job/accounting/accounts-administrator-102978": "2026-12-29T12:32:02.273Z"
+    "https://jobsinmalta.com/job/accounting/accounts-administrator-102978": "2026-12-29T12:32:02.273Z",
+    "https://nofluffjobs.com/job/senior-solution-architect-cards-and-payment-processing-itconnect-warszawa": "2026-12-29T13:02:21.482Z",
+    "https://www.rabota.md/ru/locuri-de-munca/ofiter-de-credite-comrat-experienta-in-sectorul-creditarii-bancare-nebancare/147482": "2026-12-29T13:02:21.482Z",
+    "https://www.rabota.md/ru/locuri-de-munca/ofiter-de-credite-orhei-experienta-in-sectorul-creditarii-bancare-nebancare/147477": "2026-12-29T13:02:21.482Z",
+    "https://www.rabota.md/ru/locuri-de-munca/bucatar-orasul-cahul/142298": "2026-12-29T13:02:21.482Z",
+    "https://www.rabota.md/ru/locuri-de-munca/specialist-gestionare-comenzi-operator-1c/141380": "2026-12-29T13:02:21.482Z",
+    "https://www.rabota.md/ru/locuri-de-munca/bucatar-in-orasul-ungheni/147502": "2026-12-29T13:02:21.483Z",
+    "https://www.rabota.md/ru/locuri-de-munca/bucatar-in-orasul-cahul/145808": "2026-12-29T13:02:21.483Z",
+    "https://www.rabota.md/ru/locuri-de-munca/smm-specialist-v-komrate/145236": "2026-12-29T13:02:21.483Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-29T12:32:02.273Z",
+  "lastRunAt": "2026-12-29T13:02:21.483Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 50,
+      "fetched": 44,
       "matched": 0
     },
     "skillshot": {
@@ -14918,7 +14934,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 117,
+      "fetched": 93,
       "matched": 0
     },
     "cv_ee": {
@@ -14934,7 +14950,7 @@
       "matched": 0
     },
     "staff_am": {
-      "fetched": 25,
+      "fetched": 68,
       "matched": 0
     },
     "helloworld_rs": {
