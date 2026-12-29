@@ -7449,7 +7449,13 @@
     "moldovaemployer::specialistgestionarecomenzioperator1c": "2026-12-29T13:02:21.482Z",
     "moldovaemployer::buctarnoraulungheni": "2026-12-29T13:02:21.483Z",
     "moldovaemployer::buctarnoraulcahul": "2026-12-29T13:02:21.483Z",
-    "moldovaemployer::smmспециалиствкомрате": "2026-12-29T13:02:21.483Z"
+    "moldovaemployer::smmспециалиствкомрате": "2026-12-29T13:02:21.483Z",
+    "djinnicompany::vipaccountmanagergermanspeakingigaming": "2026-12-29T13:32:35.114Z",
+    "spyrosoft::seniordataengineerbigquerygcp": "2026-12-29T13:32:35.114Z",
+    "moldovaemployer::expertconsultantresponsabildedeplasrisci1700556od": "2026-12-29T13:32:35.115Z",
+    "maltaemployer::capitalmanagementsenioranalyst": "2026-12-29T13:32:35.115Z",
+    "maltaemployer::seniorbankingregulationanalyst": "2026-12-29T13:32:35.115Z",
+    "maltaemployer::legalofficeadministrator": "2026-12-29T13:32:35.115Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -14901,16 +14907,22 @@
     "https://www.rabota.md/ru/locuri-de-munca/specialist-gestionare-comenzi-operator-1c/141380": "2026-12-29T13:02:21.482Z",
     "https://www.rabota.md/ru/locuri-de-munca/bucatar-in-orasul-ungheni/147502": "2026-12-29T13:02:21.483Z",
     "https://www.rabota.md/ru/locuri-de-munca/bucatar-in-orasul-cahul/145808": "2026-12-29T13:02:21.483Z",
-    "https://www.rabota.md/ru/locuri-de-munca/smm-specialist-v-komrate/145236": "2026-12-29T13:02:21.483Z"
+    "https://www.rabota.md/ru/locuri-de-munca/smm-specialist-v-komrate/145236": "2026-12-29T13:02:21.483Z",
+    "https://djinni.co/jobs/863912-vip-account-manager-german-speaking-igaming/": "2026-12-29T13:32:35.114Z",
+    "https://nofluffjobs.com/job/senior-data-engineer-bigquery-gcp-spyrosoft-remote": "2026-12-29T13:32:35.114Z",
+    "https://www.rabota.md/ru/locuri-de-munca/expert-a-consultant-a-responsabil-a-de-deplasari-sci-17-00-556-od/147459": "2026-12-29T13:32:35.115Z",
+    "https://jobsinmalta.com/job/finance/capital-management-senior-analyst-102972": "2026-12-29T13:32:35.115Z",
+    "https://jobsinmalta.com/job/compliance/senior-banking-regulation-analyst-102973": "2026-12-29T13:32:35.115Z",
+    "https://jobsinmalta.com/job/administrative/legal-office-administrator-102964": "2026-12-29T13:32:35.115Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-29T13:02:21.483Z",
+  "lastRunAt": "2026-12-29T13:32:35.116Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 44,
+      "fetched": 40,
       "matched": 0
     },
     "skillshot": {
@@ -14934,7 +14946,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 93,
+      "fetched": 191,
       "matched": 0
     },
     "cv_ee": {
@@ -14950,7 +14962,7 @@
       "matched": 0
     },
     "staff_am": {
-      "fetched": 68,
+      "fetched": 26,
       "matched": 0
     },
     "helloworld_rs": {
