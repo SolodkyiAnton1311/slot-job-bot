@@ -7653,7 +7653,9 @@
     "maltaemployer::headofcleaningservices": "2026-12-30T21:02:07.938Z",
     "maltaemployer::processleaderpwt": "2026-12-30T21:02:07.938Z",
     "maltaemployer::logisticsclerk": "2026-12-30T22:02:21.489Z",
-    "allegro::frontendsoftwareengineer2react": "2026-12-30T22:06:54.938Z"
+    "allegro::frontendsoftwareengineer2react": "2026-12-30T22:06:54.938Z",
+    "baksonltd::aiengineer": "2026-12-30T23:02:58.049Z",
+    "maltaemployer::deliverydriver": "2026-12-30T23:02:58.050Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15309,16 +15311,18 @@
     "https://jobsinmalta.com/job/operations/head-of-cleaning-services-103685": "2026-12-30T21:02:07.938Z",
     "https://jobsinmalta.com/job/operations/process-leader-pwt-103703": "2026-12-30T21:02:07.938Z",
     "https://jobsinmalta.com/job/supply-chain-warehousing/logistics-clerk-100921": "2026-12-30T22:02:21.489Z",
-    "https://pl.linkedin.com/jobs/view/front-end-software-engineer-2-react-at-allegro-4503989959": "2026-12-30T22:06:54.938Z"
+    "https://pl.linkedin.com/jobs/view/front-end-software-engineer-2-react-at-allegro-4503989959": "2026-12-30T22:06:54.938Z",
+    "https://www.helloworld.rs/posao/AI-Engineer/Bakson-LTD/772836": "2026-12-30T23:02:58.049Z",
+    "https://jobsinmalta.com/job/supply-chain-warehousing/delivery-driver-100920": "2026-12-30T23:02:58.050Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-30T22:32:27.981Z",
+  "lastRunAt": "2026-12-30T23:02:58.050Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 30,
+      "fetched": 32,
       "matched": 0
     },
     "skillshot": {
@@ -15342,7 +15346,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 276,
+      "fetched": 244,
       "matched": 0
     },
     "cv_ee": {
@@ -15374,7 +15378,7 @@
       "matched": 0
     },
     "bulldogjob_pl": {
-      "fetched": 32,
+      "fetched": 31,
       "matched": 0
     },
     "jobsinmalta_mt": {
