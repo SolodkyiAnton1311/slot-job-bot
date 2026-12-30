@@ -7548,7 +7548,12 @@
     "maltaemployer::electricalsystemstechnician": "2026-12-30T08:02:28.980Z",
     "maltaemployer::housekeepingattendantpublicareageneral": "2026-12-30T08:02:28.980Z",
     "lithuaniaemployer::marketingcommunicationmanager": "2026-12-30T08:02:28.980Z",
-    "eworkgroup::fullstackdeveloperjavaangular": "2026-12-30T08:31:57.331Z"
+    "eworkgroup::fullstackdeveloperjavaangular": "2026-12-30T08:31:57.331Z",
+    "ingamejobemployer::mathdesigner": "2026-12-30T09:02:22.754Z",
+    "doueuemployer::socialmediamanageremployerbrand": "2026-12-30T09:02:22.755Z",
+    "linkgroup::itprojectmanagermdmdatamanagement": "2026-12-30T09:02:22.756Z",
+    "linkgroup::industrialcybersecurityspecialistotics": "2026-12-30T09:02:22.756Z",
+    "lufthansasystemspoland::businessintelligencedevelopermidsenior": "2026-12-30T09:02:22.756Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15099,16 +15104,21 @@
     "https://jobsinmalta.com/job/skilled-work/electrical-systems-technician-102976": "2026-12-30T08:02:28.980Z",
     "https://jobsinmalta.com/job/cleaning-housekeeping/housekeeping-attendant-public-area-general-97904": "2026-12-30T08:02:28.980Z",
     "https://www.cvbankas.lt/marketing-communication-manager-vilniuje/1-14205200": "2026-12-30T08:02:28.980Z",
-    "https://nofluffjobs.com/job/fullstack-developer-java-angular-ework-group-warszawa": "2026-12-30T08:31:57.331Z"
+    "https://nofluffjobs.com/job/fullstack-developer-java-angular-ework-group-warszawa": "2026-12-30T08:31:57.331Z",
+    "https://ingamejob.com/en/job/math-designer": "2026-12-30T09:02:22.754Z",
+    "https://dou.eu/jobs/17986208530740": "2026-12-30T09:02:22.755Z",
+    "https://nofluffjobs.com/job/it-project-manager-mdm-data-management-link-group-remote": "2026-12-30T09:02:22.756Z",
+    "https://nofluffjobs.com/job/industrial-cybersecurity-specialist-ot-ics-link-group-warszawa": "2026-12-30T09:02:22.756Z",
+    "https://nofluffjobs.com/job/business-intelligence-developer-mid-senior-lufthansa-systems-poland-gdansk": "2026-12-30T09:02:22.756Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-30T08:31:57.332Z",
+  "lastRunAt": "2026-12-30T09:02:22.757Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 34,
+      "fetched": 46,
       "matched": 0
     },
     "skillshot": {
@@ -15132,7 +15142,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 182,
+      "fetched": 276,
       "matched": 0
     },
     "cv_ee": {
