@@ -7517,7 +7517,8 @@
     "codilime::uiautomationengineerwithpythonandnetworking": "2026-12-29T23:02:02.135Z",
     "nbsoftagencijazaprogramiranje::menaderprodaje": "2026-12-29T23:02:02.135Z",
     "maltaemployer::headofaccountscompliancecsp": "2026-12-30T00:32:10.494Z",
-    "maltaemployer::financeexecutive": "2026-12-30T01:32:20.926Z"
+    "maltaemployer::financeexecutive": "2026-12-30T01:32:20.926Z",
+    "maltaemployer::corporateservicesseniorexecutive": "2026-12-30T03:02:28.089Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15037,16 +15038,17 @@
     "https://nofluffjobs.com/job/ui-automation-engineer-with-python-and-networking-codilime-remote": "2026-12-29T23:02:02.135Z",
     "https://www.helloworld.rs/posao/Menadzer-prodaje/NB-SOFT-Agencija-za-programiranje/772894": "2026-12-29T23:02:02.135Z",
     "https://jobsinmalta.com/job/accounting/head-of-accounts-compliance-csp-102985": "2026-12-30T00:32:10.494Z",
-    "https://jobsinmalta.com/job/accounting/finance-executive-102969": "2026-12-30T01:32:20.926Z"
+    "https://jobsinmalta.com/job/accounting/finance-executive-102969": "2026-12-30T01:32:20.926Z",
+    "https://jobsinmalta.com/job/corporate-services/corporate-services-senior-executive-102983": "2026-12-30T03:02:28.089Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-30T02:31:47.959Z",
+  "lastRunAt": "2026-12-30T03:02:28.089Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 59,
+      "fetched": 29,
       "matched": 0
     },
     "skillshot": {
