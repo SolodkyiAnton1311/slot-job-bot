@@ -7557,7 +7557,10 @@
     "linkgroup::pamengineercyberark": "2026-12-30T09:31:40.806Z",
     "moldovaemployer::specialistbackofficeculimbagermanb2100deacas": "2026-12-30T09:31:40.806Z",
     "moldovaemployer::сотрудникбэкофисаснемецкимязыкомb2100удалённо": "2026-12-30T09:31:40.806Z",
-    "moldovaemployer::operatorcipsplareutilaje": "2026-12-30T09:31:40.806Z"
+    "moldovaemployer::operatorcipsplareutilaje": "2026-12-30T09:31:40.806Z",
+    "itfsspzoo::programistafullstack": "2026-12-30T10:02:08.591Z",
+    "maltaemployer::planetplayfrontdeskagent": "2026-12-30T10:02:08.592Z",
+    "maltaemployer::accountsreceivablefinanceassistant": "2026-12-30T10:02:08.592Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15117,16 +15120,19 @@
     "https://nofluffjobs.com/job/pam-engineer-cyberark-link-group-warszawa": "2026-12-30T09:31:40.806Z",
     "https://www.rabota.md/ru/locuri-de-munca/specialist-back-office-cu-limba-germana-b2-100-de-acasa/147510": "2026-12-30T09:31:40.806Z",
     "https://www.rabota.md/ru/locuri-de-munca/sotrudnik-bek-ofisa-s-nemeckim-yazykom-b2-100-udalenno/147509": "2026-12-30T09:31:40.806Z",
-    "https://www.rabota.md/ru/locuri-de-munca/operator-cip-spalare-utilaje/142584": "2026-12-30T09:31:40.806Z"
+    "https://www.rabota.md/ru/locuri-de-munca/operator-cip-spalare-utilaje/142584": "2026-12-30T09:31:40.806Z",
+    "https://nofluffjobs.com/job/programista-fullstack-itfs-warszawa-1": "2026-12-30T10:02:08.591Z",
+    "https://jobsinmalta.com/job/customer-service/planet-play-front-desk-agent-103687": "2026-12-30T10:02:08.592Z",
+    "https://jobsinmalta.com/job/accounting/accounts-receivable-finance-assistant-96699": "2026-12-30T10:02:08.592Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-30T09:31:40.807Z",
+  "lastRunAt": "2026-12-30T10:02:08.592Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 53,
+      "fetched": 40,
       "matched": 0
     },
     "skillshot": {
@@ -15150,7 +15156,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 248,
+      "fetched": 89,
       "matched": 0
     },
     "cv_ee": {
@@ -15178,7 +15184,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 114,
       "matched": 0
     },
     "bulldogjob_pl": {
