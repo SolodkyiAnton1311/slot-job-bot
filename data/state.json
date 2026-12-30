@@ -7518,7 +7518,12 @@
     "nbsoftagencijazaprogramiranje::menaderprodaje": "2026-12-29T23:02:02.135Z",
     "maltaemployer::headofaccountscompliancecsp": "2026-12-30T00:32:10.494Z",
     "maltaemployer::financeexecutive": "2026-12-30T01:32:20.926Z",
-    "maltaemployer::corporateservicesseniorexecutive": "2026-12-30T03:02:28.089Z"
+    "maltaemployer::corporateservicesseniorexecutive": "2026-12-30T03:02:28.089Z",
+    "moldovaemployer::qaautomationengineer": "2026-12-30T04:31:50.435Z",
+    "moldovaemployer::operatordedate": "2026-12-30T04:31:50.435Z",
+    "moldovaemployer::remoteseniorsysadmindevopsengineer": "2026-12-30T04:31:50.435Z",
+    "moldovaemployer::seospecialist": "2026-12-30T04:31:50.435Z",
+    "moldovaemployer::socialmediamarketingspecialist": "2026-12-30T04:31:50.435Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15039,16 +15044,21 @@
     "https://www.helloworld.rs/posao/Menadzer-prodaje/NB-SOFT-Agencija-za-programiranje/772894": "2026-12-29T23:02:02.135Z",
     "https://jobsinmalta.com/job/accounting/head-of-accounts-compliance-csp-102985": "2026-12-30T00:32:10.494Z",
     "https://jobsinmalta.com/job/accounting/finance-executive-102969": "2026-12-30T01:32:20.926Z",
-    "https://jobsinmalta.com/job/corporate-services/corporate-services-senior-executive-102983": "2026-12-30T03:02:28.089Z"
+    "https://jobsinmalta.com/job/corporate-services/corporate-services-senior-executive-102983": "2026-12-30T03:02:28.089Z",
+    "https://www.rabota.md/ru/locuri-de-munca/qa-automation-engineer/112365": "2026-12-30T04:31:50.435Z",
+    "https://www.rabota.md/ru/locuri-de-munca/operator-de-date/66551": "2026-12-30T04:31:50.435Z",
+    "https://www.rabota.md/ru/locuri-de-munca/remote-senior-sysadmin-devops-engineer/146024": "2026-12-30T04:31:50.435Z",
+    "https://www.rabota.md/ru/locuri-de-munca/seo-specialist/141226": "2026-12-30T04:31:50.435Z",
+    "https://www.rabota.md/ru/locuri-de-munca/social-media-marketing-specialist/141418": "2026-12-30T04:31:50.435Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-30T04:02:10.306Z",
+  "lastRunAt": "2026-12-30T04:31:50.435Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 49,
+      "fetched": 40,
       "matched": 0
     },
     "skillshot": {
@@ -15100,7 +15110,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 113,
+      "fetched": 111,
       "matched": 0
     },
     "bulldogjob_pl": {
