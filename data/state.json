@@ -7637,7 +7637,9 @@
     "moldovaemployer::instalatorsistemefotovoltaicepanourisolareмонтажниксолнечныхпанелей": "2026-12-30T17:32:28.298Z",
     "bulldogjobemployer::juniornetdeveloperfm": "2026-12-30T17:32:28.298Z",
     "ilustratorilustratorkadogrykarcianejdladzieciforheroicdreamsintoruzdalnie::ilustratorilustratorkadogrykarcianejdladzieci": "2026-12-30T18:32:00.342Z",
-    "moldovaemployer::persoanadeserviciuservitoare": "2026-12-30T18:32:00.345Z"
+    "moldovaemployer::persoanadeserviciuservitoare": "2026-12-30T18:32:00.345Z",
+    "maltaemployer::salesmarketingexecutive": "2026-12-30T19:02:29.835Z",
+    "maltaemployer::watervendor": "2026-12-30T19:02:29.835Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15277,16 +15279,18 @@
     "https://www.rabota.md/ru/locuri-de-munca/instalator-sisteme-fotovoltaice-panouri-solare-montazhnik-solnechnyh-paneley/137660": "2026-12-30T17:32:28.298Z",
     "https://bulldogjob.pl/companies/jobs/291865-junior-net-developer-f-m-warsaw-netcompany-poland-sp-z-o-o": "2026-12-30T17:32:28.298Z",
     "https://www.skillshot.pl/jobs/40216-ilustrator-ilustratorka-do-gry-karcianej-dla-dziec": "2026-12-30T18:32:00.342Z",
-    "https://www.rabota.md/ru/locuri-de-munca/persoana-de-serviciu-servitoare/147516": "2026-12-30T18:32:00.345Z"
+    "https://www.rabota.md/ru/locuri-de-munca/persoana-de-serviciu-servitoare/147516": "2026-12-30T18:32:00.345Z",
+    "https://jobsinmalta.com/job/marketing-pr/sales-marketing-executive-100927": "2026-12-30T19:02:29.835Z",
+    "https://jobsinmalta.com/job/sales-business-development/water-vendor-100929": "2026-12-30T19:02:29.835Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-30T18:32:00.346Z",
+  "lastRunAt": "2026-12-30T19:02:29.835Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 31,
+      "fetched": 17,
       "matched": 0
     },
     "skillshot": {
@@ -15338,7 +15342,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 115,
+      "fetched": 95,
       "matched": 0
     },
     "bulldogjob_pl": {
