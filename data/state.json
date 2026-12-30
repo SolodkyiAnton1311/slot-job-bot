@@ -7576,7 +7576,13 @@
     "moldovaemployer::specialistspecialistmerchandisingorchiinu": "2026-12-30T11:32:03.666Z",
     "10lines::seniorroboticsdeveloper": "2026-12-30T12:01:59.802Z",
     "technicalqatesterforblooberteaminkrakworremote::technicalqatester": "2026-12-30T12:01:59.802Z",
-    "doueuemployer::businessdevelopmentmanager": "2026-12-30T12:01:59.803Z"
+    "doueuemployer::businessdevelopmentmanager": "2026-12-30T12:01:59.803Z",
+    "infernopartners::affiliatemanagerigaming": "2026-12-30T12:32:01.443Z",
+    "vividresourcing::seniorfrontendengineer": "2026-12-30T12:32:01.444Z",
+    "connectis::seniorpythondeveloper": "2026-12-30T12:32:01.445Z",
+    "eygds::iamsecureaccessengineer": "2026-12-30T12:32:01.445Z",
+    "grscyprusmalta::customersupportofficer": "2026-12-30T12:32:01.446Z",
+    "grscyprusmalta::operationsspecialist": "2026-12-30T12:32:01.446Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15155,16 +15161,22 @@
     "https://www.rabota.md/ru/locuri-de-munca/specialist-specialista-merchandising-or-chisinau/90395": "2026-12-30T11:32:03.666Z",
     "https://ee.linkedin.com/jobs/view/senior-robotics-developer-at-10lines-4505365009": "2026-12-30T12:01:59.802Z",
     "https://www.skillshot.pl/jobs/40214-technical-qa-tester-at-bloober-team": "2026-12-30T12:01:59.802Z",
-    "https://dou.eu/jobs/1798631040fc91": "2026-12-30T12:01:59.803Z"
+    "https://dou.eu/jobs/1798631040fc91": "2026-12-30T12:01:59.803Z",
+    "https://cy.linkedin.com/jobs/view/affiliate-manager-igaming-at-inferno-partners-4505369343": "2026-12-30T12:32:01.443Z",
+    "https://be.linkedin.com/jobs/view/senior-front-end-engineer-at-vivid-resourcing-4454022676": "2026-12-30T12:32:01.444Z",
+    "https://nofluffjobs.com/job/senior-python-developer-connectis--remote-1": "2026-12-30T12:32:01.445Z",
+    "https://nofluffjobs.com/job/iam-secure-access-engineer-ey-gds-katowice": "2026-12-30T12:32:01.445Z",
+    "https://jobs.grsrecruitment.com/job/customer-support-officer-12027.aspx": "2026-12-30T12:32:01.446Z",
+    "https://jobs.grsrecruitment.com/job/operations-specialist-12025.aspx": "2026-12-30T12:32:01.446Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-30T12:01:59.805Z",
+  "lastRunAt": "2026-12-30T12:32:01.446Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 51,
+      "fetched": 39,
       "matched": 0
     },
     "skillshot": {
@@ -15188,7 +15200,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 190,
+      "fetched": 135,
       "matched": 0
     },
     "cv_ee": {
@@ -15216,7 +15228,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 111,
+      "fetched": 116,
       "matched": 0
     },
     "bulldogjob_pl": {
@@ -15228,7 +15240,7 @@
       "matched": 0
     },
     "grs_cy_mt": {
-      "fetched": 231,
+      "fetched": 235,
       "matched": 0
     },
     "cvbankas_lt": {
