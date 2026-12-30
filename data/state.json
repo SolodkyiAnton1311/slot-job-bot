@@ -7614,7 +7614,10 @@
     "webellian::seniorbusinessanalyst": "2026-12-30T15:02:47.847Z",
     "itconnect::seniorfullstackdeveloperjavaangular": "2026-12-30T15:02:47.847Z",
     "primeitespaa::analistaprogramadorarpgas400": "2026-12-30T15:32:15.854Z",
-    "vexynta::associateunitydeveloper": "2026-12-30T15:32:15.855Z"
+    "vexynta::associateunitydeveloper": "2026-12-30T15:32:15.855Z",
+    "moldovaemployer::мастерпоремонтукрупнойбытовойтехникивсервисныйцентр": "2026-12-30T16:02:03.134Z",
+    "maltaemployer::operationscoordinatorcleaningservices": "2026-12-30T16:02:03.134Z",
+    "maltaemployer::operationsmanagercleaningservices": "2026-12-30T16:02:03.134Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15231,17 +15234,20 @@
     "https://nofluffjobs.com/job/senior-business-analyst-webellian-warszawa": "2026-12-30T15:02:47.847Z",
     "https://nofluffjobs.com/job/senior-fullstack-developer-java-angular-itconnect-warszawa": "2026-12-30T15:02:47.847Z",
     "https://es.linkedin.com/jobs/view/analista-programador-a-rpg-as-400%09-at-primeit-espa%C3%B1a-4496738919": "2026-12-30T15:32:15.854Z",
-    "https://it.linkedin.com/jobs/view/associate-unity-developer-at-vexynta-4506113242": "2026-12-30T15:32:15.855Z"
+    "https://it.linkedin.com/jobs/view/associate-unity-developer-at-vexynta-4506113242": "2026-12-30T15:32:15.855Z",
+    "https://www.rabota.md/ru/locuri-de-munca/master-po-remontu-krupnoy-bytovoy-tehniki-v-servisnyy-centr/147512": "2026-12-30T16:02:03.134Z",
+    "https://jobsinmalta.com/job/operations/operations-coordinator-cleaning-services-103686": "2026-12-30T16:02:03.134Z",
+    "https://jobsinmalta.com/job/operations/operations-manager-cleaning-services-103684": "2026-12-30T16:02:03.134Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-30T15:32:22.800Z",
+  "lastRunAt": "2026-12-30T16:02:03.135Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 41,
-      "matched": 1
+      "fetched": 39,
+      "matched": 0
     },
     "skillshot": {
       "fetched": 30,
@@ -15256,7 +15262,7 @@
       "matched": 0
     },
     "dou_ua": {
-      "fetched": 33,
+      "fetched": 32,
       "matched": 0
     },
     "dou_eu": {
@@ -15264,7 +15270,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 135,
+      "fetched": 184,
       "matched": 0
     },
     "cv_ee": {
@@ -15292,7 +15298,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 114,
       "matched": 0
     },
     "bulldogjob_pl": {
