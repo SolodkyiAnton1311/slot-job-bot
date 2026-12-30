@@ -7630,7 +7630,12 @@
     "mindpalspzoo::juniorbackenddeveloper": "2026-12-30T16:32:19.729Z",
     "nordeus::juniorgameplayengineer": "2026-12-30T17:02:21.733Z",
     "moldovaemployer::vnztorconsultantmagazinmuncitorulmdororhei": "2026-12-30T17:02:21.735Z",
-    "bulldogjobemployer::lowcoderpadeveloperwebconuipath": "2026-12-30T17:02:21.735Z"
+    "bulldogjobemployer::lowcoderpadeveloperwebconuipath": "2026-12-30T17:02:21.735Z",
+    "djinnicompany::sdrleadgenerationspecialistigamingb2b22122607": "2026-12-30T17:32:28.297Z",
+    "bayforesttechnologies::softwareengineerdataplatformpython": "2026-12-30T17:32:28.297Z",
+    "moldovaemployer::managerachiziiiilogistic": "2026-12-30T17:32:28.298Z",
+    "moldovaemployer::instalatorsistemefotovoltaicepanourisolareмонтажниксолнечныхпанелей": "2026-12-30T17:32:28.298Z",
+    "bulldogjobemployer::juniornetdeveloperfm": "2026-12-30T17:32:28.298Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15263,16 +15268,21 @@
     "https://nofluffjobs.com/job/junior-backend-developer-mindpal-gliwice-5": "2026-12-30T16:32:19.729Z",
     "https://rs.linkedin.com/jobs/view/junior-gameplay-engineer-at-nordeus-4505368637": "2026-12-30T17:02:21.733Z",
     "https://www.rabota.md/ru/locuri-de-munca/vanzator-consultant-magazin-muncitorulmd-or-orhei/130987": "2026-12-30T17:02:21.735Z",
-    "https://bulldogjob.pl/companies/jobs/291861-low-code-rpa-developer-webcon-uipath-warszawa-empik": "2026-12-30T17:02:21.735Z"
+    "https://bulldogjob.pl/companies/jobs/291861-low-code-rpa-developer-webcon-uipath-warszawa-empik": "2026-12-30T17:02:21.735Z",
+    "https://djinni.co/jobs/864015-sdr-lead-generation-specialist-igaming-b2b-22/": "2026-12-30T17:32:28.297Z",
+    "https://nofluffjobs.com/job/software-engineer-data-platform-python-bayforest-technologies-remote": "2026-12-30T17:32:28.297Z",
+    "https://www.rabota.md/ru/locuri-de-munca/manager-achizitii-si-logistica/147487": "2026-12-30T17:32:28.298Z",
+    "https://www.rabota.md/ru/locuri-de-munca/instalator-sisteme-fotovoltaice-panouri-solare-montazhnik-solnechnyh-paneley/137660": "2026-12-30T17:32:28.298Z",
+    "https://bulldogjob.pl/companies/jobs/291865-junior-net-developer-f-m-warsaw-netcompany-poland-sp-z-o-o": "2026-12-30T17:32:28.298Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-30T17:02:21.736Z",
+  "lastRunAt": "2026-12-30T17:32:28.299Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 28,
+      "fetched": 39,
       "matched": 0
     },
     "skillshot": {
@@ -15296,7 +15306,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 235,
+      "fetched": 248,
       "matched": 0
     },
     "cv_ee": {
@@ -15328,7 +15338,7 @@
       "matched": 0
     },
     "bulldogjob_pl": {
-      "fetched": 31,
+      "fetched": 32,
       "matched": 0
     },
     "jobsinmalta_mt": {
