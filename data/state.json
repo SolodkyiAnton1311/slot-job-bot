@@ -7644,7 +7644,10 @@
     "moldovaemployer::ofercurier11000lei": "2026-12-30T19:32:03.957Z",
     "moldovaemployer::водителькурьер11000лей": "2026-12-30T19:32:03.957Z",
     "moldovaemployer::кладовщик11000лей": "2026-12-30T19:32:03.957Z",
-    "moldovaemployer::ofercurierininternetmagazin11000lei": "2026-12-30T19:32:03.957Z"
+    "moldovaemployer::ofercurierininternetmagazin11000lei": "2026-12-30T19:32:03.957Z",
+    "moldovaemployer::lefuitorlafabricadeuiorsngera": "2026-12-30T20:02:13.431Z",
+    "maltaemployer::technicianbrewingbeerprocessingandwatertreatment": "2026-12-30T20:02:13.431Z",
+    "maltaemployer::accountsexecutiveaiprocessimprovement": "2026-12-30T20:02:13.431Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15291,16 +15294,19 @@
     "https://www.rabota.md/ru/locuri-de-munca/sofer-curier-11000-lei/75561": "2026-12-30T19:32:03.957Z",
     "https://www.rabota.md/ru/locuri-de-munca/voditel-kurer-11000-ley/111809": "2026-12-30T19:32:03.957Z",
     "https://www.rabota.md/ru/locuri-de-munca/kladovschik-11000-ley/90509": "2026-12-30T19:32:03.957Z",
-    "https://www.rabota.md/ru/locuri-de-munca/sofer-curier-in-internet-magazin-11000-lei/110866": "2026-12-30T19:32:03.957Z"
+    "https://www.rabota.md/ru/locuri-de-munca/sofer-curier-in-internet-magazin-11000-lei/110866": "2026-12-30T19:32:03.957Z",
+    "https://www.rabota.md/ru/locuri-de-munca/slefuitor-la-fabrica-de-usi-or-singera/147484": "2026-12-30T20:02:13.431Z",
+    "https://jobsinmalta.com/job/operations/technician-brewing-beer-processing-and-water-treatment-100928": "2026-12-30T20:02:13.431Z",
+    "https://jobsinmalta.com/job/accounting/accounts-executive-ai-process-improvement-100830": "2026-12-30T20:02:13.431Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-30T19:32:03.958Z",
+  "lastRunAt": "2026-12-30T20:02:13.433Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 42,
+      "fetched": 36,
       "matched": 0
     },
     "skillshot": {
@@ -15324,7 +15330,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 260,
+      "fetched": 276,
       "matched": 0
     },
     "cv_ee": {
@@ -15352,7 +15358,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 115,
+      "fetched": 116,
       "matched": 0
     },
     "bulldogjob_pl": {
