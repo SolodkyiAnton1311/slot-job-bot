@@ -7573,7 +7573,10 @@
     "maltaemployer::crewmember": "2026-12-30T11:02:26.857Z",
     "augmenta::aithreatdetectionengineer": "2026-12-30T11:32:03.665Z",
     "makeitrightspzoo::senioritprojectmanager": "2026-12-30T11:32:03.665Z",
-    "moldovaemployer::specialistspecialistmerchandisingorchiinu": "2026-12-30T11:32:03.666Z"
+    "moldovaemployer::specialistspecialistmerchandisingorchiinu": "2026-12-30T11:32:03.666Z",
+    "10lines::seniorroboticsdeveloper": "2026-12-30T12:01:59.802Z",
+    "technicalqatesterforblooberteaminkrakworremote::technicalqatester": "2026-12-30T12:01:59.802Z",
+    "doueuemployer::businessdevelopmentmanager": "2026-12-30T12:01:59.803Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15149,16 +15152,19 @@
     "https://jobsinmalta.com/job/hospitality-leisure/crew-member-97907": "2026-12-30T11:02:26.857Z",
     "https://nofluffjobs.com/job/ai-threat-detection-engineer-augmenta-remote": "2026-12-30T11:32:03.665Z",
     "https://nofluffjobs.com/job/senior-it-project-manager-makeitright-gdynia": "2026-12-30T11:32:03.665Z",
-    "https://www.rabota.md/ru/locuri-de-munca/specialist-specialista-merchandising-or-chisinau/90395": "2026-12-30T11:32:03.666Z"
+    "https://www.rabota.md/ru/locuri-de-munca/specialist-specialista-merchandising-or-chisinau/90395": "2026-12-30T11:32:03.666Z",
+    "https://ee.linkedin.com/jobs/view/senior-robotics-developer-at-10lines-4505365009": "2026-12-30T12:01:59.802Z",
+    "https://www.skillshot.pl/jobs/40214-technical-qa-tester-at-bloober-team": "2026-12-30T12:01:59.802Z",
+    "https://dou.eu/jobs/1798631040fc91": "2026-12-30T12:01:59.803Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-30T11:32:03.666Z",
+  "lastRunAt": "2026-12-30T12:01:59.805Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 41,
+      "fetched": 51,
       "matched": 0
     },
     "skillshot": {
@@ -15182,7 +15188,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 76,
+      "fetched": 190,
       "matched": 0
     },
     "cv_ee": {
@@ -15210,7 +15216,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 111,
       "matched": 0
     },
     "bulldogjob_pl": {
