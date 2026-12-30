@@ -7647,7 +7647,11 @@
     "moldovaemployer::ofercurierininternetmagazin11000lei": "2026-12-30T19:32:03.957Z",
     "moldovaemployer::lefuitorlafabricadeuiorsngera": "2026-12-30T20:02:13.431Z",
     "maltaemployer::technicianbrewingbeerprocessingandwatertreatment": "2026-12-30T20:02:13.431Z",
-    "maltaemployer::accountsexecutiveaiprocessimprovement": "2026-12-30T20:02:13.431Z"
+    "maltaemployer::accountsexecutiveaiprocessimprovement": "2026-12-30T20:02:13.431Z",
+    "humbility::softwareengineer": "2026-12-30T21:02:07.936Z",
+    "maltaemployer::frontofficehost": "2026-12-30T21:02:07.938Z",
+    "maltaemployer::headofcleaningservices": "2026-12-30T21:02:07.938Z",
+    "maltaemployer::processleaderpwt": "2026-12-30T21:02:07.938Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15297,16 +15301,20 @@
     "https://www.rabota.md/ru/locuri-de-munca/sofer-curier-in-internet-magazin-11000-lei/110866": "2026-12-30T19:32:03.957Z",
     "https://www.rabota.md/ru/locuri-de-munca/slefuitor-la-fabrica-de-usi-or-singera/147484": "2026-12-30T20:02:13.431Z",
     "https://jobsinmalta.com/job/operations/technician-brewing-beer-processing-and-water-treatment-100928": "2026-12-30T20:02:13.431Z",
-    "https://jobsinmalta.com/job/accounting/accounts-executive-ai-process-improvement-100830": "2026-12-30T20:02:13.431Z"
+    "https://jobsinmalta.com/job/accounting/accounts-executive-ai-process-improvement-100830": "2026-12-30T20:02:13.431Z",
+    "https://lt.linkedin.com/jobs/view/software-engineer-at-humbility-4475546162": "2026-12-30T21:02:07.936Z",
+    "https://jobsinmalta.com/job/administrative/front-office-host-101281": "2026-12-30T21:02:07.938Z",
+    "https://jobsinmalta.com/job/operations/head-of-cleaning-services-103685": "2026-12-30T21:02:07.938Z",
+    "https://jobsinmalta.com/job/operations/process-leader-pwt-103703": "2026-12-30T21:02:07.938Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-30T20:32:02.964Z",
+  "lastRunAt": "2026-12-30T21:02:07.938Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 38,
+      "fetched": 37,
       "matched": 0
     },
     "skillshot": {
