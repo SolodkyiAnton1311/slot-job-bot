@@ -7627,7 +7627,10 @@
     "moldovaemployer::менеджермагазинаклиматическойтехникиmanagermagazindeclimatizare": "2026-12-30T16:08:27.948Z",
     "moldovaemployer::продавецклиматическойтехникиconsultantvnzriclimatizare": "2026-12-30T16:08:27.948Z",
     "moldovaemployer::specialistmetaadspublicitatepefacebookiinstagram": "2026-12-30T16:08:27.948Z",
-    "mindpalspzoo::juniorbackenddeveloper": "2026-12-30T16:32:19.729Z"
+    "mindpalspzoo::juniorbackenddeveloper": "2026-12-30T16:32:19.729Z",
+    "nordeus::juniorgameplayengineer": "2026-12-30T17:02:21.733Z",
+    "moldovaemployer::vnztorconsultantmagazinmuncitorulmdororhei": "2026-12-30T17:02:21.735Z",
+    "bulldogjobemployer::lowcoderpadeveloperwebconuipath": "2026-12-30T17:02:21.735Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15257,16 +15260,19 @@
     "https://www.rabota.md/ru/locuri-de-munca/menedzher-magazina-klimaticheskoy-tehniki-manager-magazin-de-climatizare/30554": "2026-12-30T16:08:27.948Z",
     "https://www.rabota.md/ru/locuri-de-munca/prodavec-klimaticheskoy-tehniki-consultant-vanzari-climatizare/132067": "2026-12-30T16:08:27.948Z",
     "https://www.rabota.md/ru/locuri-de-munca/specialist-meta-ads-publicitate-pe-facebook-si-instagram/121399": "2026-12-30T16:08:27.948Z",
-    "https://nofluffjobs.com/job/junior-backend-developer-mindpal-gliwice-5": "2026-12-30T16:32:19.729Z"
+    "https://nofluffjobs.com/job/junior-backend-developer-mindpal-gliwice-5": "2026-12-30T16:32:19.729Z",
+    "https://rs.linkedin.com/jobs/view/junior-gameplay-engineer-at-nordeus-4505368637": "2026-12-30T17:02:21.733Z",
+    "https://www.rabota.md/ru/locuri-de-munca/vanzator-consultant-magazin-muncitorulmd-or-orhei/130987": "2026-12-30T17:02:21.735Z",
+    "https://bulldogjob.pl/companies/jobs/291861-low-code-rpa-developer-webcon-uipath-warszawa-empik": "2026-12-30T17:02:21.735Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-30T16:32:19.731Z",
+  "lastRunAt": "2026-12-30T17:02:21.736Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 18,
+      "fetched": 28,
       "matched": 0
     },
     "skillshot": {
@@ -15290,7 +15296,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 184,
+      "fetched": 235,
       "matched": 0
     },
     "cv_ee": {
@@ -15318,11 +15324,11 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 113,
+      "fetched": 111,
       "matched": 0
     },
     "bulldogjob_pl": {
-      "fetched": 30,
+      "fetched": 31,
       "matched": 0
     },
     "jobsinmalta_mt": {
