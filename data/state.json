@@ -7608,7 +7608,11 @@
     "archesolutions::seniormachinelearningengineermf": "2026-12-30T14:32:01.293Z",
     "spyrosoft::seniorbusinessanalystwithmanufacturingproductionexperience": "2026-12-30T14:32:01.293Z",
     "tclresearcheuropespzoo::businessdevelopmentleadfactoryroboticsandaieurope": "2026-12-30T14:32:01.293Z",
-    "estoniaemployer::chiefinformationsecurityofficer": "2026-12-30T14:32:01.294Z"
+    "estoniaemployer::chiefinformationsecurityofficer": "2026-12-30T14:32:01.294Z",
+    "archesolutions::uxdesignermf": "2026-12-30T15:02:47.847Z",
+    "pkofinatspzoo::analityksystemowygcphurtowniedanych": "2026-12-30T15:02:47.847Z",
+    "webellian::seniorbusinessanalyst": "2026-12-30T15:02:47.847Z",
+    "itconnect::seniorfullstackdeveloperjavaangular": "2026-12-30T15:02:47.847Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15219,16 +15223,20 @@
     "https://nofluffjobs.com/job/senior-machine-learning-engineer-m-f-arche-solutions-remote": "2026-12-30T14:32:01.293Z",
     "https://nofluffjobs.com/job/senior-business-analyst-with-manufacturing-production-experience-spyrosoft-remote-1": "2026-12-30T14:32:01.293Z",
     "https://nofluffjobs.com/job/business-development-lead-factory-robotics-and-ai-europe-tcl-research-europe-warsaw": "2026-12-30T14:32:01.293Z",
-    "https://www.cvkeskus.ee/chief-information-security-officer-tallinnas-esto-as-1072604": "2026-12-30T14:32:01.294Z"
+    "https://www.cvkeskus.ee/chief-information-security-officer-tallinnas-esto-as-1072604": "2026-12-30T14:32:01.294Z",
+    "https://nofluffjobs.com/job/ux-designer-m-f-arche-solutions-remote": "2026-12-30T15:02:47.847Z",
+    "https://nofluffjobs.com/job/analityk-systemowy-gcp-hurtownie-danych-pko-finat-warszawa": "2026-12-30T15:02:47.847Z",
+    "https://nofluffjobs.com/job/senior-business-analyst-webellian-warszawa": "2026-12-30T15:02:47.847Z",
+    "https://nofluffjobs.com/job/senior-fullstack-developer-java-angular-itconnect-warszawa": "2026-12-30T15:02:47.847Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-30T14:32:01.294Z",
+  "lastRunAt": "2026-12-30T15:02:47.848Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 35,
+      "fetched": 15,
       "matched": 0
     },
     "skillshot": {
@@ -15252,7 +15260,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 189,
+      "fetched": 70,
       "matched": 0
     },
     "cv_ee": {
@@ -15280,7 +15288,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 113,
+      "fetched": 111,
       "matched": 0
     },
     "bulldogjob_pl": {
