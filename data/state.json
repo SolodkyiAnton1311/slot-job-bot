@@ -7597,7 +7597,14 @@
     "itfsspzoo::itproductownertechnicalsolutionowner": "2026-12-30T13:32:11.390Z",
     "neontri::programmanagerkm": "2026-12-30T13:32:11.390Z",
     "grupapracuj::aifullstackdevelopernetmf": "2026-12-30T13:32:11.390Z",
-    "moldovaemployer::consilierjuridicncadruldirecieisupraveghereaaltorinstituiipo2605530psp": "2026-12-30T13:32:11.390Z"
+    "moldovaemployer::consilierjuridicncadruldirecieisupraveghereaaltorinstituiipo2605530psp": "2026-12-30T13:32:11.390Z",
+    "neontri::androiddeveloperkm": "2026-12-30T14:02:34.932Z",
+    "inovatecdoo::productdesignanalyst": "2026-12-30T14:02:34.932Z",
+    "moldovaemployer::cmoheadofaimarketinggrowth": "2026-12-30T14:02:34.932Z",
+    "moldovaemployer::ctoheadofaiengineering": "2026-12-30T14:02:34.932Z",
+    "moldovaemployer::juniorproductmanagerecommerce": "2026-12-30T14:02:34.932Z",
+    "moldovaemployer::ngrijitorteritoriugrdinar": "2026-12-30T14:02:34.932Z",
+    "maltaemployer::professionalofficercommunications": "2026-12-30T14:02:34.932Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15197,16 +15204,23 @@
     "https://nofluffjobs.com/job/it-product-owner-technical-solution-owner-itfs-remote": "2026-12-30T13:32:11.390Z",
     "https://nofluffjobs.com/job/program-manager-k-m-neontri-warszawa": "2026-12-30T13:32:11.390Z",
     "https://nofluffjobs.com/job/ai-fullstack-developer-net-m-f-grupa-pracuj-warszawa": "2026-12-30T13:32:11.390Z",
-    "https://www.rabota.md/ru/locuri-de-munca/consilier-a-juridic-a-in-cadrul-directiei-supravegherea-altor-institutii-po-26-05-530-psp/147536": "2026-12-30T13:32:11.390Z"
+    "https://www.rabota.md/ru/locuri-de-munca/consilier-a-juridic-a-in-cadrul-directiei-supravegherea-altor-institutii-po-26-05-530-psp/147536": "2026-12-30T13:32:11.390Z",
+    "https://nofluffjobs.com/job/android-developer-k-m-neontri-warszawa": "2026-12-30T14:02:34.932Z",
+    "https://www.helloworld.rs/posao/Product-Design-Analyst/Inovatec-d.o.o/773110": "2026-12-30T14:02:34.932Z",
+    "https://www.rabota.md/ru/locuri-de-munca/cmo-head-of-ai-marketing-growth/141086": "2026-12-30T14:02:34.932Z",
+    "https://www.rabota.md/ru/locuri-de-munca/cto-head-of-ai-engineering/146833": "2026-12-30T14:02:34.932Z",
+    "https://www.rabota.md/ru/locuri-de-munca/junior-product-manager-e-commerce/147475": "2026-12-30T14:02:34.932Z",
+    "https://www.rabota.md/ru/locuri-de-munca/ingrijitor-teritoriu-gradinar/147489": "2026-12-30T14:02:34.932Z",
+    "https://jobsinmalta.com/job/marketing-pr/professional-officer-communications-103700": "2026-12-30T14:02:34.932Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-30T13:32:11.391Z",
+  "lastRunAt": "2026-12-30T14:02:34.933Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 39,
+      "fetched": 28,
       "matched": 0
     },
     "skillshot": {
@@ -15230,7 +15244,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 286,
+      "fetched": 116,
       "matched": 0
     },
     "cv_ee": {
@@ -15258,7 +15272,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 114,
       "matched": 0
     },
     "bulldogjob_pl": {
@@ -15278,7 +15292,7 @@
       "matched": 0
     },
     "cvkeskus_ee": {
-      "fetched": 4,
+      "fetched": 6,
       "matched": 0
     }
   }
