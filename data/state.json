@@ -7590,7 +7590,14 @@
     "moldovaemployer::reglorutilajenindustriaconfeciilor": "2026-12-30T13:02:10.244Z",
     "maltaemployer::accountantfoodretail": "2026-12-30T13:02:10.245Z",
     "maltaemployer::dataengineer": "2026-12-30T13:02:10.245Z",
-    "maltaemployer::distributionadministratorfmcg": "2026-12-30T13:02:10.245Z"
+    "maltaemployer::distributionadministratorfmcg": "2026-12-30T13:02:10.245Z",
+    "connectis::securityconsultant": "2026-12-30T13:32:11.390Z",
+    "scalo::testerferryt": "2026-12-30T13:32:11.390Z",
+    "siipolska::inynierdsstandaryzacjicadfmx": "2026-12-30T13:32:11.390Z",
+    "itfsspzoo::itproductownertechnicalsolutionowner": "2026-12-30T13:32:11.390Z",
+    "neontri::programmanagerkm": "2026-12-30T13:32:11.390Z",
+    "grupapracuj::aifullstackdevelopernetmf": "2026-12-30T13:32:11.390Z",
+    "moldovaemployer::consilierjuridicncadruldirecieisupraveghereaaltorinstituiipo2605530psp": "2026-12-30T13:32:11.390Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15183,16 +15190,23 @@
     "https://www.rabota.md/ru/locuri-de-munca/reglor-utilaje-in-industria-confectiilor/128458": "2026-12-30T13:02:10.244Z",
     "https://jobsinmalta.com/job/accounting/accountant-food-retail-102966": "2026-12-30T13:02:10.245Z",
     "https://jobsinmalta.com/job/data/data-engineer-103688": "2026-12-30T13:02:10.245Z",
-    "https://jobsinmalta.com/job/supply-chain-warehousing/distribution-administrator-fmcg-102117": "2026-12-30T13:02:10.245Z"
+    "https://jobsinmalta.com/job/supply-chain-warehousing/distribution-administrator-fmcg-102117": "2026-12-30T13:02:10.245Z",
+    "https://nofluffjobs.com/job/security-consultant-connectis--warszawa": "2026-12-30T13:32:11.390Z",
+    "https://nofluffjobs.com/job/tester-ferryt-scalo-warszawa": "2026-12-30T13:32:11.390Z",
+    "https://nofluffjobs.com/job/inzynier-ds-standaryzacji-cad-f-m-x-sii-polska-tychy": "2026-12-30T13:32:11.390Z",
+    "https://nofluffjobs.com/job/it-product-owner-technical-solution-owner-itfs-remote": "2026-12-30T13:32:11.390Z",
+    "https://nofluffjobs.com/job/program-manager-k-m-neontri-warszawa": "2026-12-30T13:32:11.390Z",
+    "https://nofluffjobs.com/job/ai-fullstack-developer-net-m-f-grupa-pracuj-warszawa": "2026-12-30T13:32:11.390Z",
+    "https://www.rabota.md/ru/locuri-de-munca/consilier-a-juridic-a-in-cadrul-directiei-supravegherea-altor-institutii-po-26-05-530-psp/147536": "2026-12-30T13:32:11.390Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-30T13:02:10.245Z",
+  "lastRunAt": "2026-12-30T13:32:11.391Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 41,
+      "fetched": 39,
       "matched": 0
     },
     "skillshot": {
@@ -15216,7 +15230,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 119,
+      "fetched": 286,
       "matched": 0
     },
     "cv_ee": {
