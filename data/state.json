@@ -7524,7 +7524,19 @@
     "moldovaemployer::remoteseniorsysadmindevopsengineer": "2026-12-30T04:31:50.435Z",
     "moldovaemployer::seospecialist": "2026-12-30T04:31:50.435Z",
     "moldovaemployer::socialmediamarketingspecialist": "2026-12-30T04:31:50.435Z",
-    "moldovaemployer::мерчандайзер": "2026-12-30T05:02:08.283Z"
+    "moldovaemployer::мерчандайзер": "2026-12-30T05:02:08.283Z",
+    "moldovaemployer::фармацевтбульвартраян13": "2026-12-30T06:02:04.432Z",
+    "moldovaemployer::фармацевткишиневмосковскийпроспект8арышкановка": "2026-12-30T06:02:04.432Z",
+    "moldovaemployer::фармацевтstrkiev16": "2026-12-30T06:02:04.432Z",
+    "moldovaemployer::farmacistnmunchiinubdulmoscova5": "2026-12-30T06:02:04.432Z",
+    "moldovaemployer::farmacistnchiinustrsocoleni191": "2026-12-30T06:02:04.432Z",
+    "moldovaemployer::farmacistnmunchiinustrzadnipru21": "2026-12-30T06:02:04.432Z",
+    "moldovaemployer::farmacistncimiliabarbulautaru5": "2026-12-30T06:02:04.432Z",
+    "moldovaemployer::фармацевттеленештыstr31august": "2026-12-30T06:02:04.432Z",
+    "moldovaemployer::фармацевткишиневулицаизмаил47": "2026-12-30T06:02:04.432Z",
+    "moldovaemployer::farmacistnleovastefancelmare563": "2026-12-30T06:02:04.432Z",
+    "moldovaemployer::montatorferestreuiroletepori": "2026-12-30T06:02:04.432Z",
+    "maltaemployer::corporateservicesexecutivelegalfirm": "2026-12-30T06:02:04.432Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15051,16 +15063,28 @@
     "https://www.rabota.md/ru/locuri-de-munca/remote-senior-sysadmin-devops-engineer/146024": "2026-12-30T04:31:50.435Z",
     "https://www.rabota.md/ru/locuri-de-munca/seo-specialist/141226": "2026-12-30T04:31:50.435Z",
     "https://www.rabota.md/ru/locuri-de-munca/social-media-marketing-specialist/141418": "2026-12-30T04:31:50.435Z",
-    "https://www.rabota.md/ru/locuri-de-munca/merchandayzer/100272": "2026-12-30T05:02:08.283Z"
+    "https://www.rabota.md/ru/locuri-de-munca/merchandayzer/100272": "2026-12-30T05:02:08.283Z",
+    "https://www.rabota.md/ru/locuri-de-munca/farmacevt-bulvar-trayan-1-3/147504": "2026-12-30T06:02:04.432Z",
+    "https://www.rabota.md/ru/locuri-de-munca/farmacevt-kishinev-moskovskiy-prospekt-8a-ryshkanovka/147506": "2026-12-30T06:02:04.432Z",
+    "https://www.rabota.md/ru/locuri-de-munca/farmacevt-str-kiev-16/97781": "2026-12-30T06:02:04.432Z",
+    "https://www.rabota.md/ru/locuri-de-munca/farmacist-a-in-mun-chisinau-b-dul-moscova-5/102620": "2026-12-30T06:02:04.432Z",
+    "https://www.rabota.md/ru/locuri-de-munca/farmacista-in-chisinau-str-socoleni-19-1/89045": "2026-12-30T06:02:04.432Z",
+    "https://www.rabota.md/ru/locuri-de-munca/farmacista-in-mun-chisinau-str-zadnipru-2-1/102826": "2026-12-30T06:02:04.432Z",
+    "https://www.rabota.md/ru/locuri-de-munca/farmacist-a-in-cimislia-barbu-lautaru-5/12387": "2026-12-30T06:02:04.432Z",
+    "https://www.rabota.md/ru/locuri-de-munca/farmacevt-teleneshty-str-31-august/147508": "2026-12-30T06:02:04.432Z",
+    "https://www.rabota.md/ru/locuri-de-munca/farmacevt-kishinev-ulica-izmail-47/147503": "2026-12-30T06:02:04.432Z",
+    "https://www.rabota.md/ru/locuri-de-munca/farmacist-a-in-leova-stefan-cel-mare-56-3/89043": "2026-12-30T06:02:04.432Z",
+    "https://www.rabota.md/ru/locuri-de-munca/montator-ferestre-usi-rolete-porti/76492": "2026-12-30T06:02:04.432Z",
+    "https://jobsinmalta.com/job/corporate-services/corporate-services-executive-legal-firm-102970": "2026-12-30T06:02:04.432Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-30T05:32:03.018Z",
+  "lastRunAt": "2026-12-30T06:02:04.433Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 60,
+      "fetched": 41,
       "matched": 0
     },
     "skillshot": {
@@ -15112,7 +15136,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 111,
+      "fetched": 115,
       "matched": 0
     },
     "bulldogjob_pl": {
