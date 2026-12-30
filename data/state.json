@@ -7523,7 +7523,8 @@
     "moldovaemployer::operatordedate": "2026-12-30T04:31:50.435Z",
     "moldovaemployer::remoteseniorsysadmindevopsengineer": "2026-12-30T04:31:50.435Z",
     "moldovaemployer::seospecialist": "2026-12-30T04:31:50.435Z",
-    "moldovaemployer::socialmediamarketingspecialist": "2026-12-30T04:31:50.435Z"
+    "moldovaemployer::socialmediamarketingspecialist": "2026-12-30T04:31:50.435Z",
+    "moldovaemployer::мерчандайзер": "2026-12-30T05:02:08.283Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15049,16 +15050,17 @@
     "https://www.rabota.md/ru/locuri-de-munca/operator-de-date/66551": "2026-12-30T04:31:50.435Z",
     "https://www.rabota.md/ru/locuri-de-munca/remote-senior-sysadmin-devops-engineer/146024": "2026-12-30T04:31:50.435Z",
     "https://www.rabota.md/ru/locuri-de-munca/seo-specialist/141226": "2026-12-30T04:31:50.435Z",
-    "https://www.rabota.md/ru/locuri-de-munca/social-media-marketing-specialist/141418": "2026-12-30T04:31:50.435Z"
+    "https://www.rabota.md/ru/locuri-de-munca/social-media-marketing-specialist/141418": "2026-12-30T04:31:50.435Z",
+    "https://www.rabota.md/ru/locuri-de-munca/merchandayzer/100272": "2026-12-30T05:02:08.283Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-30T04:31:50.435Z",
+  "lastRunAt": "2026-12-30T05:02:08.284Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 40,
+      "fetched": 41,
       "matched": 0
     },
     "skillshot": {
@@ -15082,7 +15084,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 119,
+      "fetched": 150,
       "matched": 0
     },
     "cv_ee": {
@@ -15110,7 +15112,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 111,
+      "fetched": 115,
       "matched": 0
     },
     "bulldogjob_pl": {
