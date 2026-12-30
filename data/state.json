@@ -7626,7 +7626,8 @@
     "moldovaemployer::таргетологmetaadsрекламавfacebookиinstagram": "2026-12-30T16:08:27.948Z",
     "moldovaemployer::менеджермагазинаклиматическойтехникиmanagermagazindeclimatizare": "2026-12-30T16:08:27.948Z",
     "moldovaemployer::продавецклиматическойтехникиconsultantvnzriclimatizare": "2026-12-30T16:08:27.948Z",
-    "moldovaemployer::specialistmetaadspublicitatepefacebookiinstagram": "2026-12-30T16:08:27.948Z"
+    "moldovaemployer::specialistmetaadspublicitatepefacebookiinstagram": "2026-12-30T16:08:27.948Z",
+    "mindpalspzoo::juniorbackenddeveloper": "2026-12-30T16:32:19.729Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15255,16 +15256,17 @@
     "https://www.rabota.md/ru/locuri-de-munca/targetolog-meta-ads-reklama-v-facebook-i-instagram/132143": "2026-12-30T16:08:27.948Z",
     "https://www.rabota.md/ru/locuri-de-munca/menedzher-magazina-klimaticheskoy-tehniki-manager-magazin-de-climatizare/30554": "2026-12-30T16:08:27.948Z",
     "https://www.rabota.md/ru/locuri-de-munca/prodavec-klimaticheskoy-tehniki-consultant-vanzari-climatizare/132067": "2026-12-30T16:08:27.948Z",
-    "https://www.rabota.md/ru/locuri-de-munca/specialist-meta-ads-publicitate-pe-facebook-si-instagram/121399": "2026-12-30T16:08:27.948Z"
+    "https://www.rabota.md/ru/locuri-de-munca/specialist-meta-ads-publicitate-pe-facebook-si-instagram/121399": "2026-12-30T16:08:27.948Z",
+    "https://nofluffjobs.com/job/junior-backend-developer-mindpal-gliwice-5": "2026-12-30T16:32:19.729Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-30T16:08:27.949Z",
+  "lastRunAt": "2026-12-30T16:32:19.731Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 23,
+      "fetched": 18,
       "matched": 0
     },
     "skillshot": {
@@ -15288,7 +15290,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 186,
+      "fetched": 184,
       "matched": 0
     },
     "cv_ee": {
@@ -15316,7 +15318,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 108,
+      "fetched": 113,
       "matched": 0
     },
     "bulldogjob_pl": {
