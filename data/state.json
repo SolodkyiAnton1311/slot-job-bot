@@ -7617,7 +7617,16 @@
     "vexynta::associateunitydeveloper": "2026-12-30T15:32:15.855Z",
     "moldovaemployer::мастерпоремонтукрупнойбытовойтехникивсервисныйцентр": "2026-12-30T16:02:03.134Z",
     "maltaemployer::operationscoordinatorcleaningservices": "2026-12-30T16:02:03.134Z",
-    "maltaemployer::operationsmanagercleaningservices": "2026-12-30T16:02:03.134Z"
+    "maltaemployer::operationsmanagercleaningservices": "2026-12-30T16:02:03.134Z",
+    "moldovaemployer::стартвпродажахклиматическойтехникиconsultantjuniornclimatizare": "2026-12-30T16:08:27.948Z",
+    "moldovaemployer::специалистпорозничнымпродажамhvacconsultantretailclimatizare": "2026-12-30T16:08:27.948Z",
+    "moldovaemployer::b2bменеджерпопродажамклиматическойтехникиmanagerb2bdevnzrideechipamentedeclimatizare": "2026-12-30T16:08:27.948Z",
+    "moldovaemployer::b2bменеджерпооптовымпродажамклиматическойтехникиmanagerb2bdevnzriangrodeechipamentedeclimatizare": "2026-12-30T16:08:27.948Z",
+    "moldovaemployer::консультантпоподборукондиционеровconsultantnalegereaclimatizrii": "2026-12-30T16:08:27.948Z",
+    "moldovaemployer::таргетологmetaadsрекламавfacebookиinstagram": "2026-12-30T16:08:27.948Z",
+    "moldovaemployer::менеджермагазинаклиматическойтехникиmanagermagazindeclimatizare": "2026-12-30T16:08:27.948Z",
+    "moldovaemployer::продавецклиматическойтехникиconsultantvnzriclimatizare": "2026-12-30T16:08:27.948Z",
+    "moldovaemployer::specialistmetaadspublicitatepefacebookiinstagram": "2026-12-30T16:08:27.948Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15237,16 +15246,25 @@
     "https://it.linkedin.com/jobs/view/associate-unity-developer-at-vexynta-4506113242": "2026-12-30T15:32:15.855Z",
     "https://www.rabota.md/ru/locuri-de-munca/master-po-remontu-krupnoy-bytovoy-tehniki-v-servisnyy-centr/147512": "2026-12-30T16:02:03.134Z",
     "https://jobsinmalta.com/job/operations/operations-coordinator-cleaning-services-103686": "2026-12-30T16:02:03.134Z",
-    "https://jobsinmalta.com/job/operations/operations-manager-cleaning-services-103684": "2026-12-30T16:02:03.134Z"
+    "https://jobsinmalta.com/job/operations/operations-manager-cleaning-services-103684": "2026-12-30T16:02:03.134Z",
+    "https://www.rabota.md/ru/locuri-de-munca/start-v-prodazhah-klimaticheskoy-tehniki-consultant-junior-in-climatizare/41044": "2026-12-30T16:08:27.948Z",
+    "https://www.rabota.md/ru/locuri-de-munca/specialist-po-roznichnym-prodazham-hvac-consultant-retail-climatizare/132063": "2026-12-30T16:08:27.948Z",
+    "https://www.rabota.md/ru/locuri-de-munca/b2b-menedzher-po-prodazham-klimaticheskoy-tehniki-manager-b2b-de-vanzari-de-echipamente-de-climatizare/41043": "2026-12-30T16:08:27.948Z",
+    "https://www.rabota.md/ru/locuri-de-munca/b2b-menedzher-po-optovym-prodazham-klimaticheskoy-tehniki-manager-b2b-de-vanzari-angro-de-echipamente-de-climatizare/41039": "2026-12-30T16:08:27.948Z",
+    "https://www.rabota.md/ru/locuri-de-munca/konsultant-po-podboru-kondicionerov-consultant-in-alegerea-climatizarii/132065": "2026-12-30T16:08:27.948Z",
+    "https://www.rabota.md/ru/locuri-de-munca/targetolog-meta-ads-reklama-v-facebook-i-instagram/132143": "2026-12-30T16:08:27.948Z",
+    "https://www.rabota.md/ru/locuri-de-munca/menedzher-magazina-klimaticheskoy-tehniki-manager-magazin-de-climatizare/30554": "2026-12-30T16:08:27.948Z",
+    "https://www.rabota.md/ru/locuri-de-munca/prodavec-klimaticheskoy-tehniki-consultant-vanzari-climatizare/132067": "2026-12-30T16:08:27.948Z",
+    "https://www.rabota.md/ru/locuri-de-munca/specialist-meta-ads-publicitate-pe-facebook-si-instagram/121399": "2026-12-30T16:08:27.948Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-30T16:02:03.135Z",
+  "lastRunAt": "2026-12-30T16:08:27.949Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 39,
+      "fetched": 23,
       "matched": 0
     },
     "skillshot": {
@@ -15270,7 +15288,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 184,
+      "fetched": 186,
       "matched": 0
     },
     "cv_ee": {
@@ -15298,7 +15316,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 114,
+      "fetched": 108,
       "matched": 0
     },
     "bulldogjob_pl": {
