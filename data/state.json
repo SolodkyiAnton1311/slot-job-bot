@@ -7604,7 +7604,11 @@
     "moldovaemployer::ctoheadofaiengineering": "2026-12-30T14:02:34.932Z",
     "moldovaemployer::juniorproductmanagerecommerce": "2026-12-30T14:02:34.932Z",
     "moldovaemployer::ngrijitorteritoriugrdinar": "2026-12-30T14:02:34.932Z",
-    "maltaemployer::professionalofficercommunications": "2026-12-30T14:02:34.932Z"
+    "maltaemployer::professionalofficercommunications": "2026-12-30T14:02:34.932Z",
+    "archesolutions::seniormachinelearningengineermf": "2026-12-30T14:32:01.293Z",
+    "spyrosoft::seniorbusinessanalystwithmanufacturingproductionexperience": "2026-12-30T14:32:01.293Z",
+    "tclresearcheuropespzoo::businessdevelopmentleadfactoryroboticsandaieurope": "2026-12-30T14:32:01.293Z",
+    "estoniaemployer::chiefinformationsecurityofficer": "2026-12-30T14:32:01.294Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15211,16 +15215,20 @@
     "https://www.rabota.md/ru/locuri-de-munca/cto-head-of-ai-engineering/146833": "2026-12-30T14:02:34.932Z",
     "https://www.rabota.md/ru/locuri-de-munca/junior-product-manager-e-commerce/147475": "2026-12-30T14:02:34.932Z",
     "https://www.rabota.md/ru/locuri-de-munca/ingrijitor-teritoriu-gradinar/147489": "2026-12-30T14:02:34.932Z",
-    "https://jobsinmalta.com/job/marketing-pr/professional-officer-communications-103700": "2026-12-30T14:02:34.932Z"
+    "https://jobsinmalta.com/job/marketing-pr/professional-officer-communications-103700": "2026-12-30T14:02:34.932Z",
+    "https://nofluffjobs.com/job/senior-machine-learning-engineer-m-f-arche-solutions-remote": "2026-12-30T14:32:01.293Z",
+    "https://nofluffjobs.com/job/senior-business-analyst-with-manufacturing-production-experience-spyrosoft-remote-1": "2026-12-30T14:32:01.293Z",
+    "https://nofluffjobs.com/job/business-development-lead-factory-robotics-and-ai-europe-tcl-research-europe-warsaw": "2026-12-30T14:32:01.293Z",
+    "https://www.cvkeskus.ee/chief-information-security-officer-tallinnas-esto-as-1072604": "2026-12-30T14:32:01.294Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-30T14:02:34.933Z",
+  "lastRunAt": "2026-12-30T14:32:01.294Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 28,
+      "fetched": 35,
       "matched": 0
     },
     "skillshot": {
@@ -15244,7 +15252,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 116,
+      "fetched": 189,
       "matched": 0
     },
     "cv_ee": {
@@ -15272,7 +15280,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 114,
+      "fetched": 113,
       "matched": 0
     },
     "bulldogjob_pl": {
@@ -15292,7 +15300,7 @@
       "matched": 0
     },
     "cvkeskus_ee": {
-      "fetched": 6,
+      "fetched": 7,
       "matched": 0
     }
   }
