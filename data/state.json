@@ -7515,7 +7515,8 @@
     "maltaemployer::juniortaxaccountant": "2026-12-29T22:31:49.227Z",
     "evotym::fullstackengineer": "2026-12-29T23:02:02.134Z",
     "codilime::uiautomationengineerwithpythonandnetworking": "2026-12-29T23:02:02.135Z",
-    "nbsoftagencijazaprogramiranje::menaderprodaje": "2026-12-29T23:02:02.135Z"
+    "nbsoftagencijazaprogramiranje::menaderprodaje": "2026-12-29T23:02:02.135Z",
+    "maltaemployer::headofaccountscompliancecsp": "2026-12-30T00:32:10.494Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15033,16 +15034,17 @@
     "https://jobsinmalta.com/job/accounting/junior-tax-accountant-102962": "2026-12-29T22:31:49.227Z",
     "https://ee.linkedin.com/jobs/view/full-stack-engineer-at-evotym-4502317807": "2026-12-29T23:02:02.134Z",
     "https://nofluffjobs.com/job/ui-automation-engineer-with-python-and-networking-codilime-remote": "2026-12-29T23:02:02.135Z",
-    "https://www.helloworld.rs/posao/Menadzer-prodaje/NB-SOFT-Agencija-za-programiranje/772894": "2026-12-29T23:02:02.135Z"
+    "https://www.helloworld.rs/posao/Menadzer-prodaje/NB-SOFT-Agencija-za-programiranje/772894": "2026-12-29T23:02:02.135Z",
+    "https://jobsinmalta.com/job/accounting/head-of-accounts-compliance-csp-102985": "2026-12-30T00:32:10.494Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-30T00:02:25.541Z",
+  "lastRunAt": "2026-12-30T00:32:10.495Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 30,
+      "fetched": 28,
       "matched": 0
     },
     "skillshot": {
