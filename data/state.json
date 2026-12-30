@@ -7560,7 +7560,11 @@
     "moldovaemployer::operatorcipsplareutilaje": "2026-12-30T09:31:40.806Z",
     "itfsspzoo::programistafullstack": "2026-12-30T10:02:08.591Z",
     "maltaemployer::planetplayfrontdeskagent": "2026-12-30T10:02:08.592Z",
-    "maltaemployer::accountsreceivablefinanceassistant": "2026-12-30T10:02:08.592Z"
+    "maltaemployer::accountsreceivablefinanceassistant": "2026-12-30T10:02:08.592Z",
+    "3dartistgeneralistuiuxstylized3danimacjaforrespondoaiinzdalnie::3dartistgeneralistuiuxstylized3danimacja": "2026-12-30T10:31:46.035Z",
+    "dcg::seniorfullstackdeveloper": "2026-12-30T10:31:46.036Z",
+    "siipolska::kotlindeveloper": "2026-12-30T10:31:46.036Z",
+    "mindboxspzoo::dataarchitect": "2026-12-30T10:31:46.036Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15123,16 +15127,20 @@
     "https://www.rabota.md/ru/locuri-de-munca/operator-cip-spalare-utilaje/142584": "2026-12-30T09:31:40.806Z",
     "https://nofluffjobs.com/job/programista-fullstack-itfs-warszawa-1": "2026-12-30T10:02:08.591Z",
     "https://jobsinmalta.com/job/customer-service/planet-play-front-desk-agent-103687": "2026-12-30T10:02:08.592Z",
-    "https://jobsinmalta.com/job/accounting/accounts-receivable-finance-assistant-96699": "2026-12-30T10:02:08.592Z"
+    "https://jobsinmalta.com/job/accounting/accounts-receivable-finance-assistant-96699": "2026-12-30T10:02:08.592Z",
+    "https://www.skillshot.pl/jobs/40213-3d-artist-generalist-ui-ux-stylized-3d-animacja-at": "2026-12-30T10:31:46.035Z",
+    "https://nofluffjobs.com/job/senior-full-stack-developer-dcg-warszawa": "2026-12-30T10:31:46.036Z",
+    "https://nofluffjobs.com/job/kotlin-developer-sii-polska-remote": "2026-12-30T10:31:46.036Z",
+    "https://nofluffjobs.com/job/data-architect-mindbox-warszawa-2": "2026-12-30T10:31:46.036Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-30T10:02:08.592Z",
+  "lastRunAt": "2026-12-30T10:31:46.037Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 40,
+      "fetched": 32,
       "matched": 0
     },
     "skillshot": {
@@ -15156,7 +15164,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 89,
+      "fetched": 168,
       "matched": 0
     },
     "cv_ee": {
@@ -15184,7 +15192,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 114,
+      "fetched": 115,
       "matched": 0
     },
     "bulldogjob_pl": {
