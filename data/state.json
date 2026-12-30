@@ -7536,7 +7536,12 @@
     "moldovaemployer::фармацевткишиневулицаизмаил47": "2026-12-30T06:02:04.432Z",
     "moldovaemployer::farmacistnleovastefancelmare563": "2026-12-30T06:02:04.432Z",
     "moldovaemployer::montatorferestreuiroletepori": "2026-12-30T06:02:04.432Z",
-    "maltaemployer::corporateservicesexecutivelegalfirm": "2026-12-30T06:02:04.432Z"
+    "maltaemployer::corporateservicesexecutivelegalfirm": "2026-12-30T06:02:04.432Z",
+    "moldovaemployer::specialistitautomatizriiintegrriai1csql": "2026-12-30T07:02:06.598Z",
+    "moldovaemployer::specialistcontinuitateaafacerii": "2026-12-30T07:02:06.598Z",
+    "moldovaemployer::inginersecuritateciberneticinfrastructuriaplicaii": "2026-12-30T07:02:06.598Z",
+    "moldovaemployer::specialistnriscticiconformitatedesecuritate": "2026-12-30T07:02:06.598Z",
+    "moldovaemployer::vnztorconsultantshoppingmalldova": "2026-12-30T07:02:06.598Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15075,16 +15080,21 @@
     "https://www.rabota.md/ru/locuri-de-munca/farmacevt-kishinev-ulica-izmail-47/147503": "2026-12-30T06:02:04.432Z",
     "https://www.rabota.md/ru/locuri-de-munca/farmacist-a-in-leova-stefan-cel-mare-56-3/89043": "2026-12-30T06:02:04.432Z",
     "https://www.rabota.md/ru/locuri-de-munca/montator-ferestre-usi-rolete-porti/76492": "2026-12-30T06:02:04.432Z",
-    "https://jobsinmalta.com/job/corporate-services/corporate-services-executive-legal-firm-102970": "2026-12-30T06:02:04.432Z"
+    "https://jobsinmalta.com/job/corporate-services/corporate-services-executive-legal-firm-102970": "2026-12-30T06:02:04.432Z",
+    "https://www.rabota.md/ru/locuri-de-munca/specialist-it-automatizari-si-integrari-ai-1c-sql/147522": "2026-12-30T07:02:06.598Z",
+    "https://www.rabota.md/ru/locuri-de-munca/specialist-continuitatea-afacerii/147213": "2026-12-30T07:02:06.598Z",
+    "https://www.rabota.md/ru/locuri-de-munca/inginer-securitate-cibernetica-infrastructura-si-aplicatii/147449": "2026-12-30T07:02:06.598Z",
+    "https://www.rabota.md/ru/locuri-de-munca/specialist-in-risc-tic-si-conformitate-de-securitate/147450": "2026-12-30T07:02:06.598Z",
+    "https://www.rabota.md/ru/locuri-de-munca/vinzator-consultant-shopping-malldova/101318": "2026-12-30T07:02:06.598Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-30T06:32:06.701Z",
+  "lastRunAt": "2026-12-30T07:02:06.599Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 54,
+      "fetched": 42,
       "matched": 0
     },
     "skillshot": {
@@ -15136,7 +15146,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 115,
+      "fetched": 116,
       "matched": 0
     },
     "bulldogjob_pl": {
