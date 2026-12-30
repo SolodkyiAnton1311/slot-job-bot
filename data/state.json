@@ -7564,7 +7564,13 @@
     "3dartistgeneralistuiuxstylized3danimacjaforrespondoaiinzdalnie::3dartistgeneralistuiuxstylized3danimacja": "2026-12-30T10:31:46.035Z",
     "dcg::seniorfullstackdeveloper": "2026-12-30T10:31:46.036Z",
     "siipolska::kotlindeveloper": "2026-12-30T10:31:46.036Z",
-    "mindboxspzoo::dataarchitect": "2026-12-30T10:31:46.036Z"
+    "mindboxspzoo::dataarchitect": "2026-12-30T10:31:46.036Z",
+    "ritscenter::changemanagementspecialist": "2026-12-30T11:02:26.856Z",
+    "scalo::cloudsitereliabilityengineernetwork": "2026-12-30T11:02:26.856Z",
+    "scalo::fullstackdeveloperjavareact": "2026-12-30T11:02:26.856Z",
+    "siipolska::seniorservicenowdeveloper": "2026-12-30T11:02:26.856Z",
+    "maltaemployer::mixologist": "2026-12-30T11:02:26.857Z",
+    "maltaemployer::crewmember": "2026-12-30T11:02:26.857Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15131,16 +15137,22 @@
     "https://www.skillshot.pl/jobs/40213-3d-artist-generalist-ui-ux-stylized-3d-animacja-at": "2026-12-30T10:31:46.035Z",
     "https://nofluffjobs.com/job/senior-full-stack-developer-dcg-warszawa": "2026-12-30T10:31:46.036Z",
     "https://nofluffjobs.com/job/kotlin-developer-sii-polska-remote": "2026-12-30T10:31:46.036Z",
-    "https://nofluffjobs.com/job/data-architect-mindbox-warszawa-2": "2026-12-30T10:31:46.036Z"
+    "https://nofluffjobs.com/job/data-architect-mindbox-warszawa-2": "2026-12-30T10:31:46.036Z",
+    "https://nofluffjobs.com/job/change-management-specialist-rits-center-remote": "2026-12-30T11:02:26.856Z",
+    "https://nofluffjobs.com/job/cloud-site-reliability-engineer-network-scalo-remote": "2026-12-30T11:02:26.856Z",
+    "https://nofluffjobs.com/job/fullstack-developer-java-react-scalo-warszawa-4": "2026-12-30T11:02:26.856Z",
+    "https://nofluffjobs.com/job/senior-servicenow-developer-sii-polska-poznan": "2026-12-30T11:02:26.856Z",
+    "https://jobsinmalta.com/job/hospitality-leisure/mixologist-99704": "2026-12-30T11:02:26.857Z",
+    "https://jobsinmalta.com/job/hospitality-leisure/crew-member-97907": "2026-12-30T11:02:26.857Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-30T10:31:46.037Z",
+  "lastRunAt": "2026-12-30T11:02:26.857Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 32,
+      "fetched": 39,
       "matched": 0
     },
     "skillshot": {
@@ -15164,7 +15176,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 168,
+      "fetched": 106,
       "matched": 0
     },
     "cv_ee": {
@@ -15192,7 +15204,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 115,
+      "fetched": 112,
       "matched": 0
     },
     "bulldogjob_pl": {
