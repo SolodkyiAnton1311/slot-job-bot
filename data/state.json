@@ -7582,7 +7582,15 @@
     "connectis::seniorpythondeveloper": "2026-12-30T12:32:01.445Z",
     "eygds::iamsecureaccessengineer": "2026-12-30T12:32:01.445Z",
     "grscyprusmalta::customersupportofficer": "2026-12-30T12:32:01.446Z",
-    "grscyprusmalta::operationsspecialist": "2026-12-30T12:32:01.446Z"
+    "grscyprusmalta::operationsspecialist": "2026-12-30T12:32:01.446Z",
+    "yardcorporate::frontenddeveloperreact": "2026-12-30T13:02:10.243Z",
+    "bayer::leaddataarchitect": "2026-12-30T13:02:10.243Z",
+    "astekpolska::testcoordinatorinfrastructurerecoverykm": "2026-12-30T13:02:10.243Z",
+    "neontri::juniormarketingspecialistkm": "2026-12-30T13:02:10.243Z",
+    "moldovaemployer::reglorutilajenindustriaconfeciilor": "2026-12-30T13:02:10.244Z",
+    "maltaemployer::accountantfoodretail": "2026-12-30T13:02:10.245Z",
+    "maltaemployer::dataengineer": "2026-12-30T13:02:10.245Z",
+    "maltaemployer::distributionadministratorfmcg": "2026-12-30T13:02:10.245Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15167,16 +15175,24 @@
     "https://nofluffjobs.com/job/senior-python-developer-connectis--remote-1": "2026-12-30T12:32:01.445Z",
     "https://nofluffjobs.com/job/iam-secure-access-engineer-ey-gds-katowice": "2026-12-30T12:32:01.445Z",
     "https://jobs.grsrecruitment.com/job/customer-support-officer-12027.aspx": "2026-12-30T12:32:01.446Z",
-    "https://jobs.grsrecruitment.com/job/operations-specialist-12025.aspx": "2026-12-30T12:32:01.446Z"
+    "https://jobs.grsrecruitment.com/job/operations-specialist-12025.aspx": "2026-12-30T12:32:01.446Z",
+    "https://nofluffjobs.com/job/frontend-developer-react-yard-corporate-remote-1": "2026-12-30T13:02:10.243Z",
+    "https://nofluffjobs.com/job/lead-data-architect-bayer-warszawa-4": "2026-12-30T13:02:10.243Z",
+    "https://nofluffjobs.com/job/test-coordinator-infrastructure-recovery-k-m-astek-polska-warszawa": "2026-12-30T13:02:10.243Z",
+    "https://nofluffjobs.com/job/junior-marketing-specialist-k-m-neontri-warszawa": "2026-12-30T13:02:10.243Z",
+    "https://www.rabota.md/ru/locuri-de-munca/reglor-utilaje-in-industria-confectiilor/128458": "2026-12-30T13:02:10.244Z",
+    "https://jobsinmalta.com/job/accounting/accountant-food-retail-102966": "2026-12-30T13:02:10.245Z",
+    "https://jobsinmalta.com/job/data/data-engineer-103688": "2026-12-30T13:02:10.245Z",
+    "https://jobsinmalta.com/job/supply-chain-warehousing/distribution-administrator-fmcg-102117": "2026-12-30T13:02:10.245Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-30T12:32:01.446Z",
+  "lastRunAt": "2026-12-30T13:02:10.245Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 39,
+      "fetched": 41,
       "matched": 0
     },
     "skillshot": {
@@ -15200,7 +15216,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 135,
+      "fetched": 119,
       "matched": 0
     },
     "cv_ee": {
@@ -15240,7 +15256,7 @@
       "matched": 0
     },
     "grs_cy_mt": {
-      "fetched": 235,
+      "fetched": 230,
       "matched": 0
     },
     "cvbankas_lt": {
