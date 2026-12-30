@@ -7651,7 +7651,8 @@
     "humbility::softwareengineer": "2026-12-30T21:02:07.936Z",
     "maltaemployer::frontofficehost": "2026-12-30T21:02:07.938Z",
     "maltaemployer::headofcleaningservices": "2026-12-30T21:02:07.938Z",
-    "maltaemployer::processleaderpwt": "2026-12-30T21:02:07.938Z"
+    "maltaemployer::processleaderpwt": "2026-12-30T21:02:07.938Z",
+    "maltaemployer::logisticsclerk": "2026-12-30T22:02:21.489Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15305,16 +15306,17 @@
     "https://lt.linkedin.com/jobs/view/software-engineer-at-humbility-4475546162": "2026-12-30T21:02:07.936Z",
     "https://jobsinmalta.com/job/administrative/front-office-host-101281": "2026-12-30T21:02:07.938Z",
     "https://jobsinmalta.com/job/operations/head-of-cleaning-services-103685": "2026-12-30T21:02:07.938Z",
-    "https://jobsinmalta.com/job/operations/process-leader-pwt-103703": "2026-12-30T21:02:07.938Z"
+    "https://jobsinmalta.com/job/operations/process-leader-pwt-103703": "2026-12-30T21:02:07.938Z",
+    "https://jobsinmalta.com/job/supply-chain-warehousing/logistics-clerk-100921": "2026-12-30T22:02:21.489Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-30T21:31:47.121Z",
+  "lastRunAt": "2026-12-30T22:02:21.489Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 49,
+      "fetched": 10,
       "matched": 0
     },
     "skillshot": {
