@@ -7553,7 +7553,11 @@
     "doueuemployer::socialmediamanageremployerbrand": "2026-12-30T09:02:22.755Z",
     "linkgroup::itprojectmanagermdmdatamanagement": "2026-12-30T09:02:22.756Z",
     "linkgroup::industrialcybersecurityspecialistotics": "2026-12-30T09:02:22.756Z",
-    "lufthansasystemspoland::businessintelligencedevelopermidsenior": "2026-12-30T09:02:22.756Z"
+    "lufthansasystemspoland::businessintelligencedevelopermidsenior": "2026-12-30T09:02:22.756Z",
+    "linkgroup::pamengineercyberark": "2026-12-30T09:31:40.806Z",
+    "moldovaemployer::specialistbackofficeculimbagermanb2100deacas": "2026-12-30T09:31:40.806Z",
+    "moldovaemployer::сотрудникбэкофисаснемецкимязыкомb2100удалённо": "2026-12-30T09:31:40.806Z",
+    "moldovaemployer::operatorcipsplareutilaje": "2026-12-30T09:31:40.806Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15109,16 +15113,20 @@
     "https://dou.eu/jobs/17986208530740": "2026-12-30T09:02:22.755Z",
     "https://nofluffjobs.com/job/it-project-manager-mdm-data-management-link-group-remote": "2026-12-30T09:02:22.756Z",
     "https://nofluffjobs.com/job/industrial-cybersecurity-specialist-ot-ics-link-group-warszawa": "2026-12-30T09:02:22.756Z",
-    "https://nofluffjobs.com/job/business-intelligence-developer-mid-senior-lufthansa-systems-poland-gdansk": "2026-12-30T09:02:22.756Z"
+    "https://nofluffjobs.com/job/business-intelligence-developer-mid-senior-lufthansa-systems-poland-gdansk": "2026-12-30T09:02:22.756Z",
+    "https://nofluffjobs.com/job/pam-engineer-cyberark-link-group-warszawa": "2026-12-30T09:31:40.806Z",
+    "https://www.rabota.md/ru/locuri-de-munca/specialist-back-office-cu-limba-germana-b2-100-de-acasa/147510": "2026-12-30T09:31:40.806Z",
+    "https://www.rabota.md/ru/locuri-de-munca/sotrudnik-bek-ofisa-s-nemeckim-yazykom-b2-100-udalenno/147509": "2026-12-30T09:31:40.806Z",
+    "https://www.rabota.md/ru/locuri-de-munca/operator-cip-spalare-utilaje/142584": "2026-12-30T09:31:40.806Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-30T09:02:22.757Z",
+  "lastRunAt": "2026-12-30T09:31:40.807Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 46,
+      "fetched": 53,
       "matched": 0
     },
     "skillshot": {
@@ -15142,7 +15150,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 276,
+      "fetched": 248,
       "matched": 0
     },
     "cv_ee": {
@@ -15170,7 +15178,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 112,
+      "fetched": 116,
       "matched": 0
     },
     "bulldogjob_pl": {
