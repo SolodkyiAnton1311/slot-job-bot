@@ -7541,7 +7541,13 @@
     "moldovaemployer::specialistcontinuitateaafacerii": "2026-12-30T07:02:06.598Z",
     "moldovaemployer::inginersecuritateciberneticinfrastructuriaplicaii": "2026-12-30T07:02:06.598Z",
     "moldovaemployer::specialistnriscticiconformitatedesecuritate": "2026-12-30T07:02:06.598Z",
-    "moldovaemployer::vnztorconsultantshoppingmalldova": "2026-12-30T07:02:06.598Z"
+    "moldovaemployer::vnztorconsultantshoppingmalldova": "2026-12-30T07:02:06.598Z",
+    "moldovaemployer::managervnzriapartamente500comisiondinvnzri": "2026-12-30T08:02:28.979Z",
+    "moldovaemployer::водителикатегорииceвчехии26002900": "2026-12-30T08:02:28.979Z",
+    "maltaemployer::foodbeverageserver": "2026-12-30T08:02:28.980Z",
+    "maltaemployer::electricalsystemstechnician": "2026-12-30T08:02:28.980Z",
+    "maltaemployer::housekeepingattendantpublicareageneral": "2026-12-30T08:02:28.980Z",
+    "lithuaniaemployer::marketingcommunicationmanager": "2026-12-30T08:02:28.980Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15085,16 +15091,22 @@
     "https://www.rabota.md/ru/locuri-de-munca/specialist-continuitatea-afacerii/147213": "2026-12-30T07:02:06.598Z",
     "https://www.rabota.md/ru/locuri-de-munca/inginer-securitate-cibernetica-infrastructura-si-aplicatii/147449": "2026-12-30T07:02:06.598Z",
     "https://www.rabota.md/ru/locuri-de-munca/specialist-in-risc-tic-si-conformitate-de-securitate/147450": "2026-12-30T07:02:06.598Z",
-    "https://www.rabota.md/ru/locuri-de-munca/vinzator-consultant-shopping-malldova/101318": "2026-12-30T07:02:06.598Z"
+    "https://www.rabota.md/ru/locuri-de-munca/vinzator-consultant-shopping-malldova/101318": "2026-12-30T07:02:06.598Z",
+    "https://www.rabota.md/ru/locuri-de-munca/manager-vanzari-apartamente-500-comision-din-vanzari/147524": "2026-12-30T08:02:28.979Z",
+    "https://www.rabota.md/ru/locuri-de-munca/voditeli-kategorii-ce-v-chehii-2600-2900-/145596": "2026-12-30T08:02:28.979Z",
+    "https://jobsinmalta.com/job/hospitality-leisure/food-beverage-server-97906": "2026-12-30T08:02:28.980Z",
+    "https://jobsinmalta.com/job/skilled-work/electrical-systems-technician-102976": "2026-12-30T08:02:28.980Z",
+    "https://jobsinmalta.com/job/cleaning-housekeeping/housekeeping-attendant-public-area-general-97904": "2026-12-30T08:02:28.980Z",
+    "https://www.cvbankas.lt/marketing-communication-manager-vilniuje/1-14205200": "2026-12-30T08:02:28.980Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 44,
-  "lastRunAt": "2026-12-30T07:31:51.201Z",
+  "lastRunAt": "2026-12-30T08:02:28.980Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 58,
+      "fetched": 54,
       "matched": 0
     },
     "skillshot": {
@@ -15118,7 +15130,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 168,
+      "fetched": 181,
       "matched": 0
     },
     "cv_ee": {
@@ -15146,7 +15158,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 113,
+      "fetched": 112,
       "matched": 0
     },
     "bulldogjob_pl": {
@@ -15162,7 +15174,7 @@
       "matched": 0
     },
     "cvbankas_lt": {
-      "fetched": 15,
+      "fetched": 16,
       "matched": 0
     },
     "cvkeskus_ee": {
