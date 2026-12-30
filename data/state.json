@@ -7639,7 +7639,12 @@
     "ilustratorilustratorkadogrykarcianejdladzieciforheroicdreamsintoruzdalnie::ilustratorilustratorkadogrykarcianejdladzieci": "2026-12-30T18:32:00.342Z",
     "moldovaemployer::persoanadeserviciuservitoare": "2026-12-30T18:32:00.345Z",
     "maltaemployer::salesmarketingexecutive": "2026-12-30T19:02:29.835Z",
-    "maltaemployer::watervendor": "2026-12-30T19:02:29.835Z"
+    "maltaemployer::watervendor": "2026-12-30T19:02:29.835Z",
+    "moldovaemployer::depozitar11000lei": "2026-12-30T19:32:03.957Z",
+    "moldovaemployer::ofercurier11000lei": "2026-12-30T19:32:03.957Z",
+    "moldovaemployer::водителькурьер11000лей": "2026-12-30T19:32:03.957Z",
+    "moldovaemployer::кладовщик11000лей": "2026-12-30T19:32:03.957Z",
+    "moldovaemployer::ofercurierininternetmagazin11000lei": "2026-12-30T19:32:03.957Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15281,16 +15286,21 @@
     "https://www.skillshot.pl/jobs/40216-ilustrator-ilustratorka-do-gry-karcianej-dla-dziec": "2026-12-30T18:32:00.342Z",
     "https://www.rabota.md/ru/locuri-de-munca/persoana-de-serviciu-servitoare/147516": "2026-12-30T18:32:00.345Z",
     "https://jobsinmalta.com/job/marketing-pr/sales-marketing-executive-100927": "2026-12-30T19:02:29.835Z",
-    "https://jobsinmalta.com/job/sales-business-development/water-vendor-100929": "2026-12-30T19:02:29.835Z"
+    "https://jobsinmalta.com/job/sales-business-development/water-vendor-100929": "2026-12-30T19:02:29.835Z",
+    "https://www.rabota.md/ru/locuri-de-munca/depozitar-11000-lei/110338": "2026-12-30T19:32:03.957Z",
+    "https://www.rabota.md/ru/locuri-de-munca/sofer-curier-11000-lei/75561": "2026-12-30T19:32:03.957Z",
+    "https://www.rabota.md/ru/locuri-de-munca/voditel-kurer-11000-ley/111809": "2026-12-30T19:32:03.957Z",
+    "https://www.rabota.md/ru/locuri-de-munca/kladovschik-11000-ley/90509": "2026-12-30T19:32:03.957Z",
+    "https://www.rabota.md/ru/locuri-de-munca/sofer-curier-in-internet-magazin-11000-lei/110866": "2026-12-30T19:32:03.957Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-30T19:02:29.835Z",
+  "lastRunAt": "2026-12-30T19:32:03.958Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 17,
+      "fetched": 42,
       "matched": 0
     },
     "skillshot": {
@@ -15314,7 +15324,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 264,
+      "fetched": 260,
       "matched": 0
     },
     "cv_ee": {
@@ -15342,7 +15352,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 95,
+      "fetched": 115,
       "matched": 0
     },
     "bulldogjob_pl": {
