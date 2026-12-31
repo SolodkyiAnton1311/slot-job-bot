@@ -7663,7 +7663,13 @@
     "maltaemployer::headofficepatothechiefprocurementofficergroupcfo": "2026-12-31T04:02:42.317Z",
     "mindboxspzoo::developerhddataengineer": "2026-12-31T04:32:16.233Z",
     "moldovaemployer::colectorcomenzi": "2026-12-31T06:02:23.710Z",
-    "moldovaemployer::oferexpeditorcahul": "2026-12-31T06:02:23.710Z"
+    "moldovaemployer::oferexpeditorcahul": "2026-12-31T06:02:23.710Z",
+    "moldovaemployer::hrtruckdriver": "2026-12-31T08:32:20.814Z",
+    "moldovaemployer::managerregional": "2026-12-31T08:32:20.814Z",
+    "moldovaemployer::ofierdecrediteclrai": "2026-12-31T08:32:20.814Z",
+    "moldovaemployer::ofierdecreditebli": "2026-12-31T08:32:20.814Z",
+    "moldovaemployer::efdepartamentrecuperarecreane": "2026-12-31T08:32:20.814Z",
+    "moldovaemployer::coordonatorcallcenter": "2026-12-31T08:32:20.814Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15329,16 +15335,22 @@
     "https://jobsinmalta.com/job/administrative/head-office-pa-to-the-chief-procurement-officer-group-cfo-103044": "2026-12-31T04:02:42.317Z",
     "https://nofluffjobs.com/job/developer-hd-data-engineer-mindbox-warszawa": "2026-12-31T04:32:16.233Z",
     "https://www.rabota.md/ru/locuri-de-munca/colector-comenzi/65964": "2026-12-31T06:02:23.710Z",
-    "https://www.rabota.md/ru/locuri-de-munca/sofer-expeditor-cahul/127010": "2026-12-31T06:02:23.710Z"
+    "https://www.rabota.md/ru/locuri-de-munca/sofer-expeditor-cahul/127010": "2026-12-31T06:02:23.710Z",
+    "https://www.rabota.md/ru/locuri-de-munca/hr-truck-driver/130704": "2026-12-31T08:32:20.814Z",
+    "https://www.rabota.md/ru/locuri-de-munca/manager-regional/146215": "2026-12-31T08:32:20.814Z",
+    "https://www.rabota.md/ru/locuri-de-munca/ofiter-de-credite-calarasi/143167": "2026-12-31T08:32:20.814Z",
+    "https://www.rabota.md/ru/locuri-de-munca/ofiter-de-credite-balti/141792": "2026-12-31T08:32:20.814Z",
+    "https://www.rabota.md/ru/locuri-de-munca/sef-departament-recuperare-creante/147385": "2026-12-31T08:32:20.814Z",
+    "https://www.rabota.md/ru/locuri-de-munca/coordonator-call-center/147150": "2026-12-31T08:32:20.814Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-31T08:02:23.401Z",
+  "lastRunAt": "2026-12-31T08:32:20.815Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 18,
+      "fetched": 0,
       "matched": 0
     },
     "skillshot": {
@@ -15362,7 +15374,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 242,
+      "fetched": 195,
       "matched": 0
     },
     "cv_ee": {
@@ -15390,11 +15402,11 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 114,
+      "fetched": 111,
       "matched": 0
     },
     "bulldogjob_pl": {
-      "fetched": 31,
+      "fetched": 32,
       "matched": 0
     },
     "jobsinmalta_mt": {
