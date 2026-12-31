@@ -7718,7 +7718,11 @@
     "astekpolska::seniorcloudazureengineerkmkm": "2026-12-31T15:32:19.345Z",
     "astekpolska::fullstackdeveloperjavaangularkm": "2026-12-31T15:32:19.345Z",
     "devire::pmospecialist": "2026-12-31T15:32:19.345Z",
-    "devire::technicalprojectmanagercapexmanufacturing": "2026-12-31T15:32:19.345Z"
+    "devire::technicalprojectmanagercapexmanufacturing": "2026-12-31T15:32:19.345Z",
+    "sixvalues::affiliatemanager": "2026-12-31T16:02:39.786Z",
+    "maltaemployer::spraypainter": "2026-12-31T16:02:39.788Z",
+    "maltaemployer::accountsassistantparttime": "2026-12-31T16:02:39.788Z",
+    "maltaemployer::elnfbsupervisor": "2026-12-31T16:02:39.788Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15439,16 +15443,20 @@
     "https://nofluffjobs.com/job/senior-cloud-azure-engineer-k-m-k-m-astek-polska-warszawa": "2026-12-31T15:32:19.345Z",
     "https://nofluffjobs.com/job/fullstack-developer-java-angular-k-m-astek-polska-lodz": "2026-12-31T15:32:19.345Z",
     "https://nofluffjobs.com/job/pmo-specialist-devire-tarnowopodgorne": "2026-12-31T15:32:19.345Z",
-    "https://nofluffjobs.com/job/technical-project-manager-capex-manufacturing-devire-tarnowopodgorne": "2026-12-31T15:32:19.345Z"
+    "https://nofluffjobs.com/job/technical-project-manager-capex-manufacturing-devire-tarnowopodgorne": "2026-12-31T15:32:19.345Z",
+    "https://cy.linkedin.com/jobs/view/affiliate-manager-at-six-values-4500310055": "2026-12-31T16:02:39.786Z",
+    "https://jobsinmalta.com/job/skilled-work/spray-painter-103705": "2026-12-31T16:02:39.788Z",
+    "https://jobsinmalta.com/job/administrative/accounts-assistant-part-time-103702": "2026-12-31T16:02:39.788Z",
+    "https://jobsinmalta.com/job/general-management/el-n-f-b-supervisor-103701": "2026-12-31T16:02:39.788Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-31T15:32:19.346Z",
+  "lastRunAt": "2026-12-31T16:02:39.788Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 12,
+      "fetched": 28,
       "matched": 0
     },
     "skillshot": {
@@ -15472,7 +15480,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 100,
+      "fetched": 103,
       "matched": 0
     },
     "cv_ee": {
@@ -15496,11 +15504,11 @@
       "matched": 0
     },
     "hr_ge": {
-      "fetched": 36,
+      "fetched": 17,
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 113,
       "matched": 0
     },
     "bulldogjob_pl": {
