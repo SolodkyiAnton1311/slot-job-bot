@@ -7722,7 +7722,10 @@
     "sixvalues::affiliatemanager": "2026-12-31T16:02:39.786Z",
     "maltaemployer::spraypainter": "2026-12-31T16:02:39.788Z",
     "maltaemployer::accountsassistantparttime": "2026-12-31T16:02:39.788Z",
-    "maltaemployer::elnfbsupervisor": "2026-12-31T16:02:39.788Z"
+    "maltaemployer::elnfbsupervisor": "2026-12-31T16:02:39.788Z",
+    "voodoo::gamedeveloperjuniorprofile02yearsexperience": "2026-12-31T16:27:11.774Z",
+    "careerspace::androidtrainee": "2026-12-31T16:27:11.774Z",
+    "moldovaemployer::reglorprogramatorsistemedeautomatizaresecuritateпрораммистналадчиксистемавтоматизациикипиабезопасности": "2026-12-31T16:27:11.776Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15447,16 +15450,19 @@
     "https://cy.linkedin.com/jobs/view/affiliate-manager-at-six-values-4500310055": "2026-12-31T16:02:39.786Z",
     "https://jobsinmalta.com/job/skilled-work/spray-painter-103705": "2026-12-31T16:02:39.788Z",
     "https://jobsinmalta.com/job/administrative/accounts-assistant-part-time-103702": "2026-12-31T16:02:39.788Z",
-    "https://jobsinmalta.com/job/general-management/el-n-f-b-supervisor-103701": "2026-12-31T16:02:39.788Z"
+    "https://jobsinmalta.com/job/general-management/el-n-f-b-supervisor-103701": "2026-12-31T16:02:39.788Z",
+    "https://fr.linkedin.com/jobs/view/game-developer-junior-profile-0-2-years-experience-at-voodoo-4507803844": "2026-12-31T16:27:11.774Z",
+    "https://kz.linkedin.com/jobs/view/android-trainee-at-careerspace-4506719770": "2026-12-31T16:27:11.774Z",
+    "https://www.rabota.md/ru/locuri-de-munca/reglor-programator-sisteme-de-automatizare-securitate-prorammist-naladchik-sistem-avtomatizacii-kipia-bezopasnosti/147493": "2026-12-31T16:27:11.776Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-31T16:02:39.788Z",
+  "lastRunAt": "2026-12-31T16:27:11.777Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 28,
+      "fetched": 24,
       "matched": 0
     },
     "skillshot": {
@@ -15480,7 +15486,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 103,
+      "fetched": 54,
       "matched": 0
     },
     "cv_ee": {
@@ -15504,11 +15510,11 @@
       "matched": 0
     },
     "hr_ge": {
-      "fetched": 17,
+      "fetched": 36,
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 113,
+      "fetched": 116,
       "matched": 0
     },
     "bulldogjob_pl": {
