@@ -7691,7 +7691,12 @@
     "scalo::releasemanager": "2026-12-31T12:02:37.874Z",
     "scalo::cdeveloper": "2026-12-31T12:02:37.874Z",
     "maltaemployer::marketingmanager": "2026-12-31T12:02:37.874Z",
-    "surfshark::frontendengineerincogni": "2026-12-31T12:32:14.880Z"
+    "surfshark::frontendengineerincogni": "2026-12-31T12:32:14.880Z",
+    "vinted::senioriosengineerkycandonboarding": "2026-12-31T13:02:15.720Z",
+    "maltaemployer::regulatoryreportingofficer": "2026-12-31T13:02:15.721Z",
+    "grscyprusmalta::affiliatemanagereurope": "2026-12-31T13:02:15.721Z",
+    "grscyprusmalta::marketingofficer": "2026-12-31T13:02:15.721Z",
+    "grscyprusmalta::globalfoodprocurementspecialist": "2026-12-31T13:02:15.721Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15385,13 +15390,18 @@
     "https://nofluffjobs.com/job/release-manager-scalo-warszawa": "2026-12-31T12:02:37.874Z",
     "https://nofluffjobs.com/job/c-developer-scalo-krakow-3": "2026-12-31T12:02:37.874Z",
     "https://jobsinmalta.com/job/marketing-pr/marketing-manager-103706": "2026-12-31T12:02:37.874Z",
-    "https://pl.linkedin.com/jobs/view/front-end-engineer-incogni-at-surfshark-4507597002": "2026-12-31T12:32:14.880Z"
+    "https://pl.linkedin.com/jobs/view/front-end-engineer-incogni-at-surfshark-4507597002": "2026-12-31T12:32:14.880Z",
+    "https://lt.linkedin.com/jobs/view/senior-ios-engineer-kyc-and-onboarding-at-vinted-4507064919": "2026-12-31T13:02:15.720Z",
+    "https://jobsinmalta.com/job/compliance/regulatory-reporting-officer-103007": "2026-12-31T13:02:15.721Z",
+    "https://jobs.grsrecruitment.com/job/affiliate-manager-europe-12030.aspx": "2026-12-31T13:02:15.721Z",
+    "https://jobs.grsrecruitment.com/job/marketing-officer-12029.aspx": "2026-12-31T13:02:15.721Z",
+    "https://jobs.grsrecruitment.com/job/global-food-and-procurement-specialist-12028.aspx": "2026-12-31T13:02:15.721Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-31T12:32:14.882Z",
+  "lastRunAt": "2026-12-31T13:02:15.722Z",
   "lastRunStats": {
     "linkedin": {
       "fetched": 28,
@@ -15418,7 +15428,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 87,
+      "fetched": 52,
       "matched": 0
     },
     "cv_ee": {
@@ -15446,7 +15456,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 114,
+      "fetched": 116,
       "matched": 0
     },
     "bulldogjob_pl": {
@@ -15458,7 +15468,7 @@
       "matched": 0
     },
     "grs_cy_mt": {
-      "fetched": 230,
+      "fetched": 233,
       "matched": 0
     },
     "cvbankas_lt": {
