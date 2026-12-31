@@ -7705,7 +7705,11 @@
     "moldovaemployer::efadjunctaladirecieimonitorizareinfrastructurireglementareilicenierepo2601127rac": "2026-12-31T13:32:12.226Z",
     "moldovaemployer::specialistserviciiclienichiinu": "2026-12-31T13:32:12.226Z",
     "techdoquest::techlead": "2026-12-31T14:02:13.482Z",
-    "replypolska::juniornetworkengineer": "2026-12-31T14:02:13.484Z"
+    "replypolska::juniornetworkengineer": "2026-12-31T14:02:13.484Z",
+    "boxinc::seniorsoftwareengineeradminexperiences": "2026-12-31T14:32:04.133Z",
+    "replypolska::ranconfigurationengineer": "2026-12-31T14:32:04.133Z",
+    "siipolska::azureintegrationplatformdeveloper": "2026-12-31T14:32:04.133Z",
+    "grantthorntonglobaldeliverycenterpoland::vulnerabilitymanagementseniorassociatepoznahybrid": "2026-12-31T14:32:04.133Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15413,16 +15417,20 @@
     "https://www.rabota.md/ru/locuri-de-munca/sef-a-adjunct-a-al-a-directiei-monitorizare-infrastructuri-reglementare-si-licentiere-po-26-01-127-rac/147545": "2026-12-31T13:32:12.226Z",
     "https://www.rabota.md/ru/locuri-de-munca/specialist-servicii-clienti-chisinau/137779": "2026-12-31T13:32:12.226Z",
     "https://www.linkedin.com/jobs/view/tech-lead-at-techdoquest-4505313564": "2026-12-31T14:02:13.482Z",
-    "https://nofluffjobs.com/job/junior-network-engineer-reply-polska-katowice": "2026-12-31T14:02:13.484Z"
+    "https://nofluffjobs.com/job/junior-network-engineer-reply-polska-katowice": "2026-12-31T14:02:13.484Z",
+    "https://nofluffjobs.com/job/senior-software-engineer-admin-experiences-box-warsaw": "2026-12-31T14:32:04.133Z",
+    "https://nofluffjobs.com/job/ran-configuration-engineer-reply-polska-katowice": "2026-12-31T14:32:04.133Z",
+    "https://nofluffjobs.com/job/azure-integration-platform-developer-sii-polska-remote": "2026-12-31T14:32:04.133Z",
+    "https://nofluffjobs.com/job/vulnerability-management-senior-associate-poznan-hybrid-grant-thornton-global-delivery-center-poland-poznan": "2026-12-31T14:32:04.133Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-31T14:02:13.485Z",
+  "lastRunAt": "2026-12-31T14:32:04.135Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 33,
+      "fetched": 46,
       "matched": 0
     },
     "skillshot": {
@@ -15446,7 +15454,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 92,
+      "fetched": 86,
       "matched": 0
     },
     "cv_ee": {
@@ -15474,7 +15482,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 115,
       "matched": 0
     },
     "bulldogjob_pl": {
