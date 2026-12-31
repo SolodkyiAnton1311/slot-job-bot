@@ -7751,7 +7751,16 @@
     "3denvironmentpropsartistforinformersaginzdalnie::3denvironmentpropsartist": "2026-12-31T22:02:19.004Z",
     "unitydevelopergeneralistforgdemyspzooinzdalnielubwarszawa::unitydevelopergeneralist": "2026-12-31T22:32:13.722Z",
     "animator3dforgdemyspzooinzdalnielubwarszawa::animator3d": "2026-12-31T22:32:13.722Z",
-    "emagine::senioruiuxfrontendengineer": "2026-12-31T22:41:19.674Z"
+    "emagine::senioruiuxfrontendengineer": "2026-12-31T22:41:19.674Z",
+    "bluebinary::juniorsocialmediaspecialist": "2026-12-31T23:02:06.762Z",
+    "bluebinary::gameeconomydesigner": "2026-12-31T23:02:06.762Z",
+    "bluebinary::influencermarketingmanager": "2026-12-31T23:02:06.762Z",
+    "bluebinary::socialmediagraphicdesigner": "2026-12-31T23:02:06.762Z",
+    "bluebinary::specjalistadsbezpieczestwacloudflarekmn": "2026-12-31T23:02:06.762Z",
+    "bluebinary::testermanualny": "2026-12-31T23:02:06.762Z",
+    "bluebinary::productgrowthmanager": "2026-12-31T23:02:06.762Z",
+    "maltaemployer::hardrockcafeshiftsupervisor": "2026-12-31T23:02:06.763Z",
+    "maltaemployer::businessdevelopmentmanagerfreightservices": "2026-12-31T23:02:06.763Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15505,16 +15514,25 @@
     "https://www.skillshot.pl/jobs/40219-3d-environment-props-artist-at-informers-ag": "2026-12-31T22:02:19.004Z",
     "https://www.skillshot.pl/jobs/40221-unity-developer-generalist-at-gdemy-sp-z-o-o": "2026-12-31T22:32:13.722Z",
     "https://www.skillshot.pl/jobs/40220-animator-3d-at-gdemy-sp-z-o-o": "2026-12-31T22:32:13.722Z",
-    "https://pt.linkedin.com/jobs/view/senior-ui-ux-front-end-engineer-at-emagine-4487318058": "2026-12-31T22:41:19.674Z"
+    "https://pt.linkedin.com/jobs/view/senior-ui-ux-front-end-engineer-at-emagine-4487318058": "2026-12-31T22:41:19.674Z",
+    "https://nofluffjobs.com/job/junior-social-media-specialist-bluebinary-remote-1": "2026-12-31T23:02:06.762Z",
+    "https://nofluffjobs.com/job/game-economy-designer-bluebinary-remote-1": "2026-12-31T23:02:06.762Z",
+    "https://nofluffjobs.com/job/influencer-marketing-manager-bluebinary-remote": "2026-12-31T23:02:06.762Z",
+    "https://nofluffjobs.com/job/social-media-graphic-designer-bluebinary-remote": "2026-12-31T23:02:06.762Z",
+    "https://nofluffjobs.com/job/specjalista-ds-bezpieczenstwa-cloudflare-k-m-n-bluebinary-remote": "2026-12-31T23:02:06.762Z",
+    "https://nofluffjobs.com/job/tester-manualny-bluebinary-remote": "2026-12-31T23:02:06.762Z",
+    "https://nofluffjobs.com/job/product-growth-manager-bluebinary-remote-1": "2026-12-31T23:02:06.762Z",
+    "https://jobsinmalta.com/job/general-management/hard-rock-cafe-shift-supervisor-103704": "2026-12-31T23:02:06.763Z",
+    "https://jobsinmalta.com/job/sales-business-development/business-development-manager-freight-services-100940": "2026-12-31T23:02:06.763Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-31T22:41:19.676Z",
+  "lastRunAt": "2026-12-31T23:02:06.764Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 25,
+      "fetched": 40,
       "matched": 0
     },
     "skillshot": {
@@ -15538,7 +15556,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 86,
+      "fetched": 196,
       "matched": 0
     },
     "cv_ee": {
