@@ -7703,7 +7703,9 @@
     "moldovaemployer::economistcoordonatorarealadirecieiconsolidareasupravegheriifinanciarepo0902201ssa": "2026-12-31T13:32:12.226Z",
     "moldovaemployer::expertprincipalncadruldirecieifintechan3300532dfd": "2026-12-31T13:32:12.226Z",
     "moldovaemployer::efadjunctaladirecieimonitorizareinfrastructurireglementareilicenierepo2601127rac": "2026-12-31T13:32:12.226Z",
-    "moldovaemployer::specialistserviciiclienichiinu": "2026-12-31T13:32:12.226Z"
+    "moldovaemployer::specialistserviciiclienichiinu": "2026-12-31T13:32:12.226Z",
+    "techdoquest::techlead": "2026-12-31T14:02:13.482Z",
+    "replypolska::juniornetworkengineer": "2026-12-31T14:02:13.484Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15409,16 +15411,18 @@
     "https://www.rabota.md/ru/locuri-de-munca/economista-coordonatorare-al-a-directiei-consolidarea-supravegherii-financiare-po-09-02-201-ssa/147548": "2026-12-31T13:32:12.226Z",
     "https://www.rabota.md/ru/locuri-de-munca/expert-a-principal-a-in-cadrul-directiei-fintech-an-33-00-532-dfd/147547": "2026-12-31T13:32:12.226Z",
     "https://www.rabota.md/ru/locuri-de-munca/sef-a-adjunct-a-al-a-directiei-monitorizare-infrastructuri-reglementare-si-licentiere-po-26-01-127-rac/147545": "2026-12-31T13:32:12.226Z",
-    "https://www.rabota.md/ru/locuri-de-munca/specialist-servicii-clienti-chisinau/137779": "2026-12-31T13:32:12.226Z"
+    "https://www.rabota.md/ru/locuri-de-munca/specialist-servicii-clienti-chisinau/137779": "2026-12-31T13:32:12.226Z",
+    "https://www.linkedin.com/jobs/view/tech-lead-at-techdoquest-4505313564": "2026-12-31T14:02:13.482Z",
+    "https://nofluffjobs.com/job/junior-network-engineer-reply-polska-katowice": "2026-12-31T14:02:13.484Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-31T13:32:12.227Z",
+  "lastRunAt": "2026-12-31T14:02:13.485Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 19,
+      "fetched": 33,
       "matched": 0
     },
     "skillshot": {
@@ -15442,7 +15446,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 125,
+      "fetched": 92,
       "matched": 0
     },
     "cv_ee": {
@@ -15470,7 +15474,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 112,
+      "fetched": 116,
       "matched": 0
     },
     "bulldogjob_pl": {
