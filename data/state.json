@@ -7728,7 +7728,12 @@
     "moldovaemployer::reglorprogramatorsistemedeautomatizaresecuritateпрораммистналадчиксистемавтоматизациикипиабезопасности": "2026-12-31T16:27:11.776Z",
     "moldovaemployer::videoeditorvideocontentadvertising": "2026-12-31T16:32:19.817Z",
     "moldovaemployer::clientmanagermediaadvertising": "2026-12-31T16:32:19.817Z",
-    "moldovaemployer::operatorvideocontentadvertising": "2026-12-31T16:32:19.817Z"
+    "moldovaemployer::operatorvideocontentadvertising": "2026-12-31T16:32:19.817Z",
+    "moldovaemployer::redactordetexte": "2026-12-31T17:02:09.715Z",
+    "moldovaemployer::начальниксклада": "2026-12-31T17:02:09.715Z",
+    "moldovaemployer::consultantvnztorciocanatelecentru": "2026-12-31T17:02:09.715Z",
+    "moldovaemployer::грузчикjyskplazahamal": "2026-12-31T17:02:09.715Z",
+    "moldovaemployer::directormagazinjyskдиректормагазинаjysk": "2026-12-31T17:02:09.715Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15459,16 +15464,21 @@
     "https://www.rabota.md/ru/locuri-de-munca/reglor-programator-sisteme-de-automatizare-securitate-prorammist-naladchik-sistem-avtomatizacii-kipia-bezopasnosti/147493": "2026-12-31T16:27:11.776Z",
     "https://www.rabota.md/ru/locuri-de-munca/video-editor-video-content-advertising/147539": "2026-12-31T16:32:19.817Z",
     "https://www.rabota.md/ru/locuri-de-munca/client-manager-media-advertising/147537": "2026-12-31T16:32:19.817Z",
-    "https://www.rabota.md/ru/locuri-de-munca/operator-video-content-advertising/147543": "2026-12-31T16:32:19.817Z"
+    "https://www.rabota.md/ru/locuri-de-munca/operator-video-content-advertising/147543": "2026-12-31T16:32:19.817Z",
+    "https://www.rabota.md/ru/locuri-de-munca/redactor-de-texte/88230": "2026-12-31T17:02:09.715Z",
+    "https://www.rabota.md/ru/locuri-de-munca/nachalnik-sklada/117740": "2026-12-31T17:02:09.715Z",
+    "https://www.rabota.md/ru/locuri-de-munca/consultant-vanzator-ciocana-telecentru/58254": "2026-12-31T17:02:09.715Z",
+    "https://www.rabota.md/ru/locuri-de-munca/gruzchik-jysk-plaza-hamal/123252": "2026-12-31T17:02:09.715Z",
+    "https://www.rabota.md/ru/locuri-de-munca/director-magazin-jysk-direktor-magazina-jysk/120428": "2026-12-31T17:02:09.715Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-31T16:32:19.818Z",
+  "lastRunAt": "2026-12-31T17:02:09.716Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 20,
+      "fetched": 30,
       "matched": 0
     },
     "skillshot": {
@@ -15520,7 +15530,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 115,
+      "fetched": 113,
       "matched": 0
     },
     "bulldogjob_pl": {
