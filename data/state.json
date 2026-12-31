@@ -7678,7 +7678,12 @@
     "moldovaemployer::inginerprincipalndomeniulgestionareserviciideinfrastructurticscp2502565asb": "2026-12-31T09:32:30.567Z",
     "moldovaemployer::junioraisoftwaredeveloper": "2026-12-31T09:32:30.568Z",
     "linkgroup::fullstackengineernetreactazure": "2026-12-31T10:02:30.665Z",
-    "moldovaemployer::ngrijitoarengrijitordencpericurenie": "2026-12-31T10:32:22.454Z"
+    "moldovaemployer::ngrijitoarengrijitordencpericurenie": "2026-12-31T10:32:22.454Z",
+    "pressfiregames::leadgamedesignergameplay": "2026-12-31T11:02:15.017Z",
+    "itfsspzoo::tester": "2026-12-31T11:02:15.018Z",
+    "mediaexpert::specjalistadsrozwojuproceswlogistycznychkm": "2026-12-31T11:02:15.019Z",
+    "johnleggy::webanalyticsspecialist": "2026-12-31T11:02:15.019Z",
+    "ritscenter::azuredevopsengineer": "2026-12-31T11:02:15.019Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15359,16 +15364,21 @@
     "https://www.rabota.md/ru/locuri-de-munca/inginer-principal-in-domeniul-gestionare-servicii-de-infrastructura-tic-scp-25-02-565-asb/147546": "2026-12-31T09:32:30.567Z",
     "https://www.rabota.md/ru/locuri-de-munca/junior-ai-software-developer/147549": "2026-12-31T09:32:30.568Z",
     "https://nofluffjobs.com/job/full-stack-engineer-net-react-azure-link-group-remote": "2026-12-31T10:02:30.665Z",
-    "https://www.rabota.md/ru/locuri-de-munca/ingrijitoare-ingrijitor-de-incaperi-curatenie/136333": "2026-12-31T10:32:22.454Z"
+    "https://www.rabota.md/ru/locuri-de-munca/ingrijitoare-ingrijitor-de-incaperi-curatenie/136333": "2026-12-31T10:32:22.454Z",
+    "https://cy.linkedin.com/jobs/view/lead-game-designer-gameplay-at-press-fire-games-4506109380": "2026-12-31T11:02:15.017Z",
+    "https://nofluffjobs.com/job/tester-itfs-lublin-4": "2026-12-31T11:02:15.018Z",
+    "https://nofluffjobs.com/job/specjalista-ds-rozwoju-procesow-logistycznych-k-m-mediaexpert-lodz": "2026-12-31T11:02:15.019Z",
+    "https://nofluffjobs.com/job/web-analytics-specialist-john-leggy-remote": "2026-12-31T11:02:15.019Z",
+    "https://nofluffjobs.com/job/azure-devops-engineer-rits-center-remote": "2026-12-31T11:02:15.019Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-31T10:32:22.454Z",
+  "lastRunAt": "2026-12-31T11:02:15.020Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 31,
+      "fetched": 40,
       "matched": 0
     },
     "skillshot": {
@@ -15392,7 +15402,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 92,
+      "fetched": 113,
       "matched": 0
     },
     "cv_ee": {
@@ -15420,7 +15430,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 112,
+      "fetched": 114,
       "matched": 0
     },
     "bulldogjob_pl": {
