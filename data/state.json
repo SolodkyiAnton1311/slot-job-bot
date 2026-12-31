@@ -7690,7 +7690,8 @@
     "webeeline::technicalprojectmanager": "2026-12-31T12:02:37.874Z",
     "scalo::releasemanager": "2026-12-31T12:02:37.874Z",
     "scalo::cdeveloper": "2026-12-31T12:02:37.874Z",
-    "maltaemployer::marketingmanager": "2026-12-31T12:02:37.874Z"
+    "maltaemployer::marketingmanager": "2026-12-31T12:02:37.874Z",
+    "surfshark::frontendengineerincogni": "2026-12-31T12:32:14.880Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15383,16 +15384,17 @@
     "https://nofluffjobs.com/job/technical-project-manager-webeeline-remote": "2026-12-31T12:02:37.874Z",
     "https://nofluffjobs.com/job/release-manager-scalo-warszawa": "2026-12-31T12:02:37.874Z",
     "https://nofluffjobs.com/job/c-developer-scalo-krakow-3": "2026-12-31T12:02:37.874Z",
-    "https://jobsinmalta.com/job/marketing-pr/marketing-manager-103706": "2026-12-31T12:02:37.874Z"
+    "https://jobsinmalta.com/job/marketing-pr/marketing-manager-103706": "2026-12-31T12:02:37.874Z",
+    "https://pl.linkedin.com/jobs/view/front-end-engineer-incogni-at-surfshark-4507597002": "2026-12-31T12:32:14.880Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-31T12:02:37.875Z",
+  "lastRunAt": "2026-12-31T12:32:14.882Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 0,
+      "fetched": 28,
       "matched": 0
     },
     "skillshot": {
@@ -15416,7 +15418,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 121,
+      "fetched": 87,
       "matched": 0
     },
     "cv_ee": {
@@ -15444,7 +15446,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 112,
+      "fetched": 114,
       "matched": 0
     },
     "bulldogjob_pl": {
