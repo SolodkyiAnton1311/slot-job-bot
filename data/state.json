@@ -7714,7 +7714,11 @@
     "dcg::analitykbiznesowosystemowyanalityczkabiznesowosystemowahurtowniadanychibi": "2026-12-31T15:02:28.171Z",
     "moldovaemployer::casiernmagazinorhncetistrchiinu26a": "2026-12-31T15:02:28.171Z",
     "moldovaemployer::brigadiersectoragricolalcuza": "2026-12-31T15:02:28.171Z",
-    "maltaemployer::juniordatascientist": "2026-12-31T15:02:28.171Z"
+    "maltaemployer::juniordatascientist": "2026-12-31T15:02:28.171Z",
+    "astekpolska::seniorcloudazureengineerkmkm": "2026-12-31T15:32:19.345Z",
+    "astekpolska::fullstackdeveloperjavaangularkm": "2026-12-31T15:32:19.345Z",
+    "devire::pmospecialist": "2026-12-31T15:32:19.345Z",
+    "devire::technicalprojectmanagercapexmanufacturing": "2026-12-31T15:32:19.345Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15431,16 +15435,20 @@
     "https://nofluffjobs.com/job/analityk-biznesowo-systemowy-analityczka-biznesowo-systemowa-hurtownia-danych-i-bi-dcg-wroclaw": "2026-12-31T15:02:28.171Z",
     "https://www.rabota.md/ru/locuri-de-munca/casiera-in-magazin-or-hincesti-str-chisinau-26-a/147486": "2026-12-31T15:02:28.171Z",
     "https://www.rabota.md/ru/locuri-de-munca/brigadier-sector-agricol-al-cuza/99420": "2026-12-31T15:02:28.171Z",
-    "https://jobsinmalta.com/job/finance/junior-data-scientist-103710": "2026-12-31T15:02:28.171Z"
+    "https://jobsinmalta.com/job/finance/junior-data-scientist-103710": "2026-12-31T15:02:28.171Z",
+    "https://nofluffjobs.com/job/senior-cloud-azure-engineer-k-m-k-m-astek-polska-warszawa": "2026-12-31T15:32:19.345Z",
+    "https://nofluffjobs.com/job/fullstack-developer-java-angular-k-m-astek-polska-lodz": "2026-12-31T15:32:19.345Z",
+    "https://nofluffjobs.com/job/pmo-specialist-devire-tarnowopodgorne": "2026-12-31T15:32:19.345Z",
+    "https://nofluffjobs.com/job/technical-project-manager-capex-manufacturing-devire-tarnowopodgorne": "2026-12-31T15:32:19.345Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-31T15:02:28.172Z",
+  "lastRunAt": "2026-12-31T15:32:19.346Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 22,
+      "fetched": 12,
       "matched": 0
     },
     "skillshot": {
@@ -15464,7 +15472,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 117,
+      "fetched": 100,
       "matched": 0
     },
     "cv_ee": {
@@ -15492,7 +15500,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 111,
+      "fetched": 116,
       "matched": 0
     },
     "bulldogjob_pl": {
