@@ -7658,7 +7658,8 @@
     "maltaemployer::deliverydriver": "2026-12-30T23:02:58.050Z",
     "grscyprusmalta::salesaccountmanagerbusinessdevelopment": "2026-12-31T00:32:24.718Z",
     "maltaemployer::processleaderbrewingbeerprocessingwatertreatment": "2026-12-31T01:02:19.757Z",
-    "totalizatorsportowy::specjalistkaspecjalistadsrozwojuproduktu": "2026-12-31T01:31:54.136Z"
+    "totalizatorsportowy::specjalistkaspecjalistadsrozwojuproduktu": "2026-12-31T01:31:54.136Z",
+    "maltaemployer::generalstoresofficer": "2026-12-31T03:02:36.730Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15319,16 +15320,17 @@
     "https://jobsinmalta.com/job/supply-chain-warehousing/delivery-driver-100920": "2026-12-30T23:02:58.050Z",
     "https://jobs.grsrecruitment.com/job/sales-account-manager-business-development-11951.aspx": "2026-12-31T00:32:24.718Z",
     "https://jobsinmalta.com/job/operations/process-leader-brewing-beer-processing-water-treatment-100924": "2026-12-31T01:02:19.757Z",
-    "https://pl.linkedin.com/jobs/view/specjalistka-specjalista-ds-rozwoju-produktu-at-totalizator-sportowy-4507549506": "2026-12-31T01:31:54.136Z"
+    "https://pl.linkedin.com/jobs/view/specjalistka-specjalista-ds-rozwoju-produktu-at-totalizator-sportowy-4507549506": "2026-12-31T01:31:54.136Z",
+    "https://jobsinmalta.com/job/supply-chain-warehousing/general-stores-officer-101276": "2026-12-31T03:02:36.730Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-31T02:32:11.869Z",
+  "lastRunAt": "2026-12-31T03:02:36.730Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 10,
+      "fetched": 18,
       "matched": 0
     },
     "skillshot": {
