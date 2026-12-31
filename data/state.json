@@ -7736,7 +7736,12 @@
     "moldovaemployer::directormagazinjyskдиректормагазинаjysk": "2026-12-31T17:02:09.715Z",
     "moldovaemployer::buctarseciafierbinte": "2026-12-31T17:32:13.229Z",
     "vinted::seniorandroidengineerkycandonboarding": "2026-12-31T18:02:20.892Z",
-    "maltaemployer::networkssystemsadministrator": "2026-12-31T19:01:49.597Z"
+    "maltaemployer::networkssystemsadministrator": "2026-12-31T19:01:49.597Z",
+    "easports::technicalinterfacedesignereasportsfc": "2026-12-31T19:32:05.755Z",
+    "jitteam::seniorfrontenddeveloperangular": "2026-12-31T19:32:05.755Z",
+    "moldovaemployer::administratormagazinnouoraneniinoi": "2026-12-31T19:32:05.756Z",
+    "moldovaemployer::casierinsaladecomerorfloreti": "2026-12-31T19:32:05.756Z",
+    "moldovaemployer::managermagazinnouoraneniinoi": "2026-12-31T19:32:05.756Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15475,16 +15480,21 @@
     "https://www.rabota.md/ru/locuri-de-munca/director-magazin-jysk-direktor-magazina-jysk/120428": "2026-12-31T17:02:09.715Z",
     "https://www.rabota.md/ru/locuri-de-munca/bucatar-sectia-fierbinte/143187": "2026-12-31T17:32:13.229Z",
     "https://lt.linkedin.com/jobs/view/senior-android-engineer-kyc-and-onboarding-at-vinted-4507082040": "2026-12-31T18:02:20.892Z",
-    "https://jobsinmalta.com/job/technical-infrastructure/networks-systems-administrator-102323": "2026-12-31T19:01:49.597Z"
+    "https://jobsinmalta.com/job/technical-infrastructure/networks-systems-administrator-102323": "2026-12-31T19:01:49.597Z",
+    "https://ro.linkedin.com/jobs/view/technical-interface-designer-%40-ea-sports-fc-at-ea-sports-4480663696": "2026-12-31T19:32:05.755Z",
+    "https://pl.linkedin.com/jobs/view/senior-frontend-developer-angular-at-jit-team-4507596918": "2026-12-31T19:32:05.755Z",
+    "https://www.rabota.md/ru/locuri-de-munca/administrator-magazin-nou-or-anenii-noi/147263": "2026-12-31T19:32:05.756Z",
+    "https://www.rabota.md/ru/locuri-de-munca/casieri-in-sala-de-comert-or-floresti/147261": "2026-12-31T19:32:05.756Z",
+    "https://www.rabota.md/ru/locuri-de-munca/manager-magazin-nou-or-anenii-noi/147254": "2026-12-31T19:32:05.756Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-31T19:01:49.598Z",
+  "lastRunAt": "2026-12-31T19:32:05.758Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 51,
+      "fetched": 27,
       "matched": 0
     },
     "skillshot": {
@@ -15536,7 +15546,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 100,
+      "fetched": 115,
       "matched": 0
     },
     "bulldogjob_pl": {
