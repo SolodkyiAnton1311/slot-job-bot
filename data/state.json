@@ -7696,7 +7696,14 @@
     "maltaemployer::regulatoryreportingofficer": "2026-12-31T13:02:15.721Z",
     "grscyprusmalta::affiliatemanagereurope": "2026-12-31T13:02:15.721Z",
     "grscyprusmalta::marketingofficer": "2026-12-31T13:02:15.721Z",
-    "grscyprusmalta::globalfoodprocurementspecialist": "2026-12-31T13:02:15.721Z"
+    "grscyprusmalta::globalfoodprocurementspecialist": "2026-12-31T13:02:15.721Z",
+    "spyrosoft::enterprisearchitectdefencesecurity": "2026-12-31T13:32:12.225Z",
+    "spyrosoft::projectproductmanagerembeddedemobility": "2026-12-31T13:32:12.225Z",
+    "tpay::analitykczkafinansowya": "2026-12-31T13:32:12.226Z",
+    "moldovaemployer::economistcoordonatorarealadirecieiconsolidareasupravegheriifinanciarepo0902201ssa": "2026-12-31T13:32:12.226Z",
+    "moldovaemployer::expertprincipalncadruldirecieifintechan3300532dfd": "2026-12-31T13:32:12.226Z",
+    "moldovaemployer::efadjunctaladirecieimonitorizareinfrastructurireglementareilicenierepo2601127rac": "2026-12-31T13:32:12.226Z",
+    "moldovaemployer::specialistserviciiclienichiinu": "2026-12-31T13:32:12.226Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15395,16 +15402,23 @@
     "https://jobsinmalta.com/job/compliance/regulatory-reporting-officer-103007": "2026-12-31T13:02:15.721Z",
     "https://jobs.grsrecruitment.com/job/affiliate-manager-europe-12030.aspx": "2026-12-31T13:02:15.721Z",
     "https://jobs.grsrecruitment.com/job/marketing-officer-12029.aspx": "2026-12-31T13:02:15.721Z",
-    "https://jobs.grsrecruitment.com/job/global-food-and-procurement-specialist-12028.aspx": "2026-12-31T13:02:15.721Z"
+    "https://jobs.grsrecruitment.com/job/global-food-and-procurement-specialist-12028.aspx": "2026-12-31T13:02:15.721Z",
+    "https://nofluffjobs.com/job/enterprise-architect-defence-security-spyrosoft-wroclaw": "2026-12-31T13:32:12.225Z",
+    "https://nofluffjobs.com/job/project-product-manager-embedded-e-mobility-spyrosoft-wroclaw": "2026-12-31T13:32:12.225Z",
+    "https://nofluffjobs.com/job/analityk-czka-finansowy-a-tpay-poznan": "2026-12-31T13:32:12.226Z",
+    "https://www.rabota.md/ru/locuri-de-munca/economista-coordonatorare-al-a-directiei-consolidarea-supravegherii-financiare-po-09-02-201-ssa/147548": "2026-12-31T13:32:12.226Z",
+    "https://www.rabota.md/ru/locuri-de-munca/expert-a-principal-a-in-cadrul-directiei-fintech-an-33-00-532-dfd/147547": "2026-12-31T13:32:12.226Z",
+    "https://www.rabota.md/ru/locuri-de-munca/sef-a-adjunct-a-al-a-directiei-monitorizare-infrastructuri-reglementare-si-licentiere-po-26-01-127-rac/147545": "2026-12-31T13:32:12.226Z",
+    "https://www.rabota.md/ru/locuri-de-munca/specialist-servicii-clienti-chisinau/137779": "2026-12-31T13:32:12.226Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-31T13:02:15.722Z",
+  "lastRunAt": "2026-12-31T13:32:12.227Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 28,
+      "fetched": 19,
       "matched": 0
     },
     "skillshot": {
@@ -15428,7 +15442,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 52,
+      "fetched": 125,
       "matched": 0
     },
     "cv_ee": {
@@ -15456,7 +15470,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 112,
       "matched": 0
     },
     "bulldogjob_pl": {
