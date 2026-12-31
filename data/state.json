@@ -7669,7 +7669,10 @@
     "moldovaemployer::ofierdecrediteclrai": "2026-12-31T08:32:20.814Z",
     "moldovaemployer::ofierdecreditebli": "2026-12-31T08:32:20.814Z",
     "moldovaemployer::efdepartamentrecuperarecreane": "2026-12-31T08:32:20.814Z",
-    "moldovaemployer::coordonatorcallcenter": "2026-12-31T08:32:20.814Z"
+    "moldovaemployer::coordonatorcallcenter": "2026-12-31T08:32:20.814Z",
+    "audiodesignermusiccomposerforwaffelinteractiveinzdalnie::audiodesignermusiccomposer": "2026-12-31T09:02:26.383Z",
+    "soprasteriapoland::infrastructureengineerm365withfrench": "2026-12-31T09:02:26.384Z",
+    "edgeonesolutionsspzoo::senioruxdesigner": "2026-12-31T09:02:26.384Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15341,16 +15344,19 @@
     "https://www.rabota.md/ru/locuri-de-munca/ofiter-de-credite-calarasi/143167": "2026-12-31T08:32:20.814Z",
     "https://www.rabota.md/ru/locuri-de-munca/ofiter-de-credite-balti/141792": "2026-12-31T08:32:20.814Z",
     "https://www.rabota.md/ru/locuri-de-munca/sef-departament-recuperare-creante/147385": "2026-12-31T08:32:20.814Z",
-    "https://www.rabota.md/ru/locuri-de-munca/coordonator-call-center/147150": "2026-12-31T08:32:20.814Z"
+    "https://www.rabota.md/ru/locuri-de-munca/coordonator-call-center/147150": "2026-12-31T08:32:20.814Z",
+    "https://www.skillshot.pl/jobs/40212-audio-designer-music-composer-at-waffel-interactiv": "2026-12-31T09:02:26.383Z",
+    "https://nofluffjobs.com/job/infrastructure-engineer-m365-with-french-sopra-steria-poland-katowice": "2026-12-31T09:02:26.384Z",
+    "https://nofluffjobs.com/job/senior-ux-designer-edge-one-solutions-krakow": "2026-12-31T09:02:26.384Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-31T08:32:20.815Z",
+  "lastRunAt": "2026-12-31T09:02:26.385Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 0,
+      "fetched": 38,
       "matched": 0
     },
     "skillshot": {
@@ -15374,7 +15380,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 195,
+      "fetched": 200,
       "matched": 0
     },
     "cv_ee": {
@@ -15402,7 +15408,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 111,
+      "fetched": 112,
       "matched": 0
     },
     "bulldogjob_pl": {
