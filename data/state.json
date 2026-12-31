@@ -7746,7 +7746,9 @@
     "maltaemployer::senioraiengineer": "2026-12-31T20:02:25.387Z",
     "artdirectorformarmotstudiosinzdalnie::artdirector": "2026-12-31T20:32:12.532Z",
     "animator2dvfxformarmotstudiosinzdalnie::animator2dvfx": "2026-12-31T21:02:16.215Z",
-    "maltaemployer::bagatellesouschef": "2026-12-31T21:02:16.218Z"
+    "maltaemployer::bagatellesouschef": "2026-12-31T21:02:16.218Z",
+    "3dcharacterartistforinformersaginzdalnie::3dcharacterartist": "2026-12-31T22:02:19.004Z",
+    "3denvironmentpropsartistforinformersaginzdalnie::3denvironmentpropsartist": "2026-12-31T22:02:19.004Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15495,16 +15497,18 @@
     "https://jobsinmalta.com/job/data/senior-ai-engineer-103711": "2026-12-31T20:02:25.387Z",
     "https://www.skillshot.pl/jobs/40217-art-director-at-marmot-studios": "2026-12-31T20:32:12.532Z",
     "https://www.skillshot.pl/jobs/40218-animator-2d-vfx-at-marmot-studios": "2026-12-31T21:02:16.215Z",
-    "https://jobsinmalta.com/job/hospitality-leisure/bagatelle-sous-chef-103708": "2026-12-31T21:02:16.218Z"
+    "https://jobsinmalta.com/job/hospitality-leisure/bagatelle-sous-chef-103708": "2026-12-31T21:02:16.218Z",
+    "https://www.skillshot.pl/jobs/39663-3d-character-artist-at-informers-ag": "2026-12-31T22:02:19.004Z",
+    "https://www.skillshot.pl/jobs/40219-3d-environment-props-artist-at-informers-ag": "2026-12-31T22:02:19.004Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-31T21:32:17.831Z",
+  "lastRunAt": "2026-12-31T22:02:19.006Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 8,
+      "fetched": 30,
       "matched": 0
     },
     "skillshot": {
@@ -15572,7 +15576,7 @@
       "matched": 0
     },
     "cvbankas_lt": {
-      "fetched": 16,
+      "fetched": 15,
       "matched": 0
     },
     "cvkeskus_ee": {
