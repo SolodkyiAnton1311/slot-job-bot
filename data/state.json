@@ -7744,7 +7744,9 @@
     "moldovaemployer::managermagazinnouoraneniinoi": "2026-12-31T19:32:05.756Z",
     "blexity::martechtrackingengineerigamingaffiliatemarketing": "2026-12-31T20:02:25.386Z",
     "maltaemployer::senioraiengineer": "2026-12-31T20:02:25.387Z",
-    "artdirectorformarmotstudiosinzdalnie::artdirector": "2026-12-31T20:32:12.532Z"
+    "artdirectorformarmotstudiosinzdalnie::artdirector": "2026-12-31T20:32:12.532Z",
+    "animator2dvfxformarmotstudiosinzdalnie::animator2dvfx": "2026-12-31T21:02:16.215Z",
+    "maltaemployer::bagatellesouschef": "2026-12-31T21:02:16.218Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15491,16 +15493,18 @@
     "https://www.rabota.md/ru/locuri-de-munca/manager-magazin-nou-or-anenii-noi/147254": "2026-12-31T19:32:05.756Z",
     "https://gr.linkedin.com/jobs/view/martech-tracking-engineer-%E2%80%93-igaming-affiliate-marketing-at-blexity-4505274377": "2026-12-31T20:02:25.386Z",
     "https://jobsinmalta.com/job/data/senior-ai-engineer-103711": "2026-12-31T20:02:25.387Z",
-    "https://www.skillshot.pl/jobs/40217-art-director-at-marmot-studios": "2026-12-31T20:32:12.532Z"
+    "https://www.skillshot.pl/jobs/40217-art-director-at-marmot-studios": "2026-12-31T20:32:12.532Z",
+    "https://www.skillshot.pl/jobs/40218-animator-2d-vfx-at-marmot-studios": "2026-12-31T21:02:16.215Z",
+    "https://jobsinmalta.com/job/hospitality-leisure/bagatelle-sous-chef-103708": "2026-12-31T21:02:16.218Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-31T20:32:12.534Z",
+  "lastRunAt": "2026-12-31T21:02:16.219Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 20,
+      "fetched": 39,
       "matched": 0
     },
     "skillshot": {
