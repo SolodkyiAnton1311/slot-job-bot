@@ -7672,7 +7672,11 @@
     "moldovaemployer::coordonatorcallcenter": "2026-12-31T08:32:20.814Z",
     "audiodesignermusiccomposerforwaffelinteractiveinzdalnie::audiodesignermusiccomposer": "2026-12-31T09:02:26.383Z",
     "soprasteriapoland::infrastructureengineerm365withfrench": "2026-12-31T09:02:26.384Z",
-    "edgeonesolutionsspzoo::senioruxdesigner": "2026-12-31T09:02:26.384Z"
+    "edgeonesolutionsspzoo::senioruxdesigner": "2026-12-31T09:02:26.384Z",
+    "linkgroup::forwarddeployedengineer": "2026-12-31T09:32:30.566Z",
+    "linkgroup::fullstackdeveloperpythonreactmultiagent": "2026-12-31T09:32:30.566Z",
+    "moldovaemployer::inginerprincipalndomeniulgestionareserviciideinfrastructurticscp2502565asb": "2026-12-31T09:32:30.567Z",
+    "moldovaemployer::junioraisoftwaredeveloper": "2026-12-31T09:32:30.568Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15347,16 +15351,20 @@
     "https://www.rabota.md/ru/locuri-de-munca/coordonator-call-center/147150": "2026-12-31T08:32:20.814Z",
     "https://www.skillshot.pl/jobs/40212-audio-designer-music-composer-at-waffel-interactiv": "2026-12-31T09:02:26.383Z",
     "https://nofluffjobs.com/job/infrastructure-engineer-m365-with-french-sopra-steria-poland-katowice": "2026-12-31T09:02:26.384Z",
-    "https://nofluffjobs.com/job/senior-ux-designer-edge-one-solutions-krakow": "2026-12-31T09:02:26.384Z"
+    "https://nofluffjobs.com/job/senior-ux-designer-edge-one-solutions-krakow": "2026-12-31T09:02:26.384Z",
+    "https://nofluffjobs.com/job/forward-deployed-engineer-link-group-remote-1": "2026-12-31T09:32:30.566Z",
+    "https://nofluffjobs.com/job/fullstack-developer-python-react-multi-agent-link-group-remote": "2026-12-31T09:32:30.566Z",
+    "https://www.rabota.md/ru/locuri-de-munca/inginer-principal-in-domeniul-gestionare-servicii-de-infrastructura-tic-scp-25-02-565-asb/147546": "2026-12-31T09:32:30.567Z",
+    "https://www.rabota.md/ru/locuri-de-munca/junior-ai-software-developer/147549": "2026-12-31T09:32:30.568Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-31T09:02:26.385Z",
+  "lastRunAt": "2026-12-31T09:32:30.569Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 38,
+      "fetched": 20,
       "matched": 0
     },
     "skillshot": {
@@ -15380,7 +15388,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 200,
+      "fetched": 172,
       "matched": 0
     },
     "cv_ee": {
@@ -15408,7 +15416,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 112,
+      "fetched": 114,
       "matched": 0
     },
     "bulldogjob_pl": {
