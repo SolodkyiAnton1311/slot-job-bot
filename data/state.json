@@ -7683,7 +7683,8 @@
     "itfsspzoo::tester": "2026-12-31T11:02:15.018Z",
     "mediaexpert::specjalistadsrozwojuproceswlogistycznychkm": "2026-12-31T11:02:15.019Z",
     "johnleggy::webanalyticsspecialist": "2026-12-31T11:02:15.019Z",
-    "ritscenter::azuredevopsengineer": "2026-12-31T11:02:15.019Z"
+    "ritscenter::azuredevopsengineer": "2026-12-31T11:02:15.019Z",
+    "scalo::penetrationtester": "2026-12-31T11:32:22.477Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15369,16 +15370,17 @@
     "https://nofluffjobs.com/job/tester-itfs-lublin-4": "2026-12-31T11:02:15.018Z",
     "https://nofluffjobs.com/job/specjalista-ds-rozwoju-procesow-logistycznych-k-m-mediaexpert-lodz": "2026-12-31T11:02:15.019Z",
     "https://nofluffjobs.com/job/web-analytics-specialist-john-leggy-remote": "2026-12-31T11:02:15.019Z",
-    "https://nofluffjobs.com/job/azure-devops-engineer-rits-center-remote": "2026-12-31T11:02:15.019Z"
+    "https://nofluffjobs.com/job/azure-devops-engineer-rits-center-remote": "2026-12-31T11:02:15.019Z",
+    "https://nofluffjobs.com/job/penetration-tester-scalo-warszawa": "2026-12-31T11:32:22.477Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-31T11:02:15.020Z",
+  "lastRunAt": "2026-12-31T11:32:22.478Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 40,
+      "fetched": 30,
       "matched": 0
     },
     "skillshot": {
@@ -15402,7 +15404,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 113,
+      "fetched": 156,
       "matched": 0
     },
     "cv_ee": {
@@ -15430,7 +15432,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 114,
+      "fetched": 116,
       "matched": 0
     },
     "bulldogjob_pl": {
