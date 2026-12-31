@@ -7741,7 +7741,9 @@
     "jitteam::seniorfrontenddeveloperangular": "2026-12-31T19:32:05.755Z",
     "moldovaemployer::administratormagazinnouoraneniinoi": "2026-12-31T19:32:05.756Z",
     "moldovaemployer::casierinsaladecomerorfloreti": "2026-12-31T19:32:05.756Z",
-    "moldovaemployer::managermagazinnouoraneniinoi": "2026-12-31T19:32:05.756Z"
+    "moldovaemployer::managermagazinnouoraneniinoi": "2026-12-31T19:32:05.756Z",
+    "blexity::martechtrackingengineerigamingaffiliatemarketing": "2026-12-31T20:02:25.386Z",
+    "maltaemployer::senioraiengineer": "2026-12-31T20:02:25.387Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15485,16 +15487,18 @@
     "https://pl.linkedin.com/jobs/view/senior-frontend-developer-angular-at-jit-team-4507596918": "2026-12-31T19:32:05.755Z",
     "https://www.rabota.md/ru/locuri-de-munca/administrator-magazin-nou-or-anenii-noi/147263": "2026-12-31T19:32:05.756Z",
     "https://www.rabota.md/ru/locuri-de-munca/casieri-in-sala-de-comert-or-floresti/147261": "2026-12-31T19:32:05.756Z",
-    "https://www.rabota.md/ru/locuri-de-munca/manager-magazin-nou-or-anenii-noi/147254": "2026-12-31T19:32:05.756Z"
+    "https://www.rabota.md/ru/locuri-de-munca/manager-magazin-nou-or-anenii-noi/147254": "2026-12-31T19:32:05.756Z",
+    "https://gr.linkedin.com/jobs/view/martech-tracking-engineer-%E2%80%93-igaming-affiliate-marketing-at-blexity-4505274377": "2026-12-31T20:02:25.386Z",
+    "https://jobsinmalta.com/job/data/senior-ai-engineer-103711": "2026-12-31T20:02:25.387Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-31T19:32:05.758Z",
+  "lastRunAt": "2026-12-31T20:02:25.387Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 27,
+      "fetched": 44,
       "matched": 0
     },
     "skillshot": {
@@ -15542,11 +15546,11 @@
       "matched": 0
     },
     "hr_ge": {
-      "fetched": 36,
+      "fetched": 33,
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 115,
+      "fetched": 114,
       "matched": 0
     },
     "bulldogjob_pl": {
