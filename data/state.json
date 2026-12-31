@@ -7760,7 +7760,8 @@
     "bluebinary::testermanualny": "2026-12-31T23:02:06.762Z",
     "bluebinary::productgrowthmanager": "2026-12-31T23:02:06.762Z",
     "maltaemployer::hardrockcafeshiftsupervisor": "2026-12-31T23:02:06.763Z",
-    "maltaemployer::businessdevelopmentmanagerfreightservices": "2026-12-31T23:02:06.763Z"
+    "maltaemployer::businessdevelopmentmanagerfreightservices": "2026-12-31T23:02:06.763Z",
+    "outokumpu::cybersecurityspecialist": "2026-12-31T23:32:03.712Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15523,16 +15524,17 @@
     "https://nofluffjobs.com/job/tester-manualny-bluebinary-remote": "2026-12-31T23:02:06.762Z",
     "https://nofluffjobs.com/job/product-growth-manager-bluebinary-remote-1": "2026-12-31T23:02:06.762Z",
     "https://jobsinmalta.com/job/general-management/hard-rock-cafe-shift-supervisor-103704": "2026-12-31T23:02:06.763Z",
-    "https://jobsinmalta.com/job/sales-business-development/business-development-manager-freight-services-100940": "2026-12-31T23:02:06.763Z"
+    "https://jobsinmalta.com/job/sales-business-development/business-development-manager-freight-services-100940": "2026-12-31T23:02:06.763Z",
+    "https://nofluffjobs.com/job/cyber-security-specialist-outokumpu-katowice": "2026-12-31T23:32:03.712Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-31T23:02:06.764Z",
+  "lastRunAt": "2026-12-31T23:32:03.713Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 40,
+      "fetched": 24,
       "matched": 0
     },
     "skillshot": {
@@ -15556,7 +15558,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 196,
+      "fetched": 149,
       "matched": 0
     },
     "cv_ee": {
