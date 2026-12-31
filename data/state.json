@@ -7733,7 +7733,8 @@
     "moldovaemployer::начальниксклада": "2026-12-31T17:02:09.715Z",
     "moldovaemployer::consultantvnztorciocanatelecentru": "2026-12-31T17:02:09.715Z",
     "moldovaemployer::грузчикjyskplazahamal": "2026-12-31T17:02:09.715Z",
-    "moldovaemployer::directormagazinjyskдиректормагазинаjysk": "2026-12-31T17:02:09.715Z"
+    "moldovaemployer::directormagazinjyskдиректормагазинаjysk": "2026-12-31T17:02:09.715Z",
+    "moldovaemployer::buctarseciafierbinte": "2026-12-31T17:32:13.229Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15469,16 +15470,17 @@
     "https://www.rabota.md/ru/locuri-de-munca/nachalnik-sklada/117740": "2026-12-31T17:02:09.715Z",
     "https://www.rabota.md/ru/locuri-de-munca/consultant-vanzator-ciocana-telecentru/58254": "2026-12-31T17:02:09.715Z",
     "https://www.rabota.md/ru/locuri-de-munca/gruzchik-jysk-plaza-hamal/123252": "2026-12-31T17:02:09.715Z",
-    "https://www.rabota.md/ru/locuri-de-munca/director-magazin-jysk-direktor-magazina-jysk/120428": "2026-12-31T17:02:09.715Z"
+    "https://www.rabota.md/ru/locuri-de-munca/director-magazin-jysk-direktor-magazina-jysk/120428": "2026-12-31T17:02:09.715Z",
+    "https://www.rabota.md/ru/locuri-de-munca/bucatar-sectia-fierbinte/143187": "2026-12-31T17:32:13.229Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-31T17:02:09.716Z",
+  "lastRunAt": "2026-12-31T17:32:13.229Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 30,
+      "fetched": 27,
       "matched": 0
     },
     "skillshot": {
@@ -15502,7 +15504,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 54,
+      "fetched": 86,
       "matched": 0
     },
     "cv_ee": {
@@ -15530,7 +15532,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 113,
+      "fetched": 116,
       "matched": 0
     },
     "bulldogjob_pl": {
