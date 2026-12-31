@@ -7655,7 +7655,8 @@
     "maltaemployer::logisticsclerk": "2026-12-30T22:02:21.489Z",
     "allegro::frontendsoftwareengineer2react": "2026-12-30T22:06:54.938Z",
     "baksonltd::aiengineer": "2026-12-30T23:02:58.049Z",
-    "maltaemployer::deliverydriver": "2026-12-30T23:02:58.050Z"
+    "maltaemployer::deliverydriver": "2026-12-30T23:02:58.050Z",
+    "grscyprusmalta::salesaccountmanagerbusinessdevelopment": "2026-12-31T00:32:24.718Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15313,16 +15314,17 @@
     "https://jobsinmalta.com/job/supply-chain-warehousing/logistics-clerk-100921": "2026-12-30T22:02:21.489Z",
     "https://pl.linkedin.com/jobs/view/front-end-software-engineer-2-react-at-allegro-4503989959": "2026-12-30T22:06:54.938Z",
     "https://www.helloworld.rs/posao/AI-Engineer/Bakson-LTD/772836": "2026-12-30T23:02:58.049Z",
-    "https://jobsinmalta.com/job/supply-chain-warehousing/delivery-driver-100920": "2026-12-30T23:02:58.050Z"
+    "https://jobsinmalta.com/job/supply-chain-warehousing/delivery-driver-100920": "2026-12-30T23:02:58.050Z",
+    "https://jobs.grsrecruitment.com/job/sales-account-manager-business-development-11951.aspx": "2026-12-31T00:32:24.718Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-31T00:02:16.344Z",
+  "lastRunAt": "2026-12-31T00:32:24.719Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 38,
+      "fetched": 36,
       "matched": 0
     },
     "skillshot": {
