@@ -7684,7 +7684,13 @@
     "mediaexpert::specjalistadsrozwojuproceswlogistycznychkm": "2026-12-31T11:02:15.019Z",
     "johnleggy::webanalyticsspecialist": "2026-12-31T11:02:15.019Z",
     "ritscenter::azuredevopsengineer": "2026-12-31T11:02:15.019Z",
-    "scalo::penetrationtester": "2026-12-31T11:32:22.477Z"
+    "scalo::penetrationtester": "2026-12-31T11:32:22.477Z",
+    "siipolska::cembeddeddeveloperwithrust": "2026-12-31T12:02:37.873Z",
+    "scalo::principalsoftwareengineernodejsai": "2026-12-31T12:02:37.874Z",
+    "webeeline::technicalprojectmanager": "2026-12-31T12:02:37.874Z",
+    "scalo::releasemanager": "2026-12-31T12:02:37.874Z",
+    "scalo::cdeveloper": "2026-12-31T12:02:37.874Z",
+    "maltaemployer::marketingmanager": "2026-12-31T12:02:37.874Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15371,16 +15377,22 @@
     "https://nofluffjobs.com/job/specjalista-ds-rozwoju-procesow-logistycznych-k-m-mediaexpert-lodz": "2026-12-31T11:02:15.019Z",
     "https://nofluffjobs.com/job/web-analytics-specialist-john-leggy-remote": "2026-12-31T11:02:15.019Z",
     "https://nofluffjobs.com/job/azure-devops-engineer-rits-center-remote": "2026-12-31T11:02:15.019Z",
-    "https://nofluffjobs.com/job/penetration-tester-scalo-warszawa": "2026-12-31T11:32:22.477Z"
+    "https://nofluffjobs.com/job/penetration-tester-scalo-warszawa": "2026-12-31T11:32:22.477Z",
+    "https://nofluffjobs.com/job/c-embedded-developer-with-rust-sii-polska-remote": "2026-12-31T12:02:37.873Z",
+    "https://nofluffjobs.com/job/principal-software-engineer-node-js-ai-scalo-remote": "2026-12-31T12:02:37.874Z",
+    "https://nofluffjobs.com/job/technical-project-manager-webeeline-remote": "2026-12-31T12:02:37.874Z",
+    "https://nofluffjobs.com/job/release-manager-scalo-warszawa": "2026-12-31T12:02:37.874Z",
+    "https://nofluffjobs.com/job/c-developer-scalo-krakow-3": "2026-12-31T12:02:37.874Z",
+    "https://jobsinmalta.com/job/marketing-pr/marketing-manager-103706": "2026-12-31T12:02:37.874Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-31T11:32:22.478Z",
+  "lastRunAt": "2026-12-31T12:02:37.875Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 30,
+      "fetched": 0,
       "matched": 0
     },
     "skillshot": {
@@ -15404,7 +15416,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 156,
+      "fetched": 121,
       "matched": 0
     },
     "cv_ee": {
@@ -15432,7 +15444,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 112,
       "matched": 0
     },
     "bulldogjob_pl": {
