@@ -7709,7 +7709,12 @@
     "boxinc::seniorsoftwareengineeradminexperiences": "2026-12-31T14:32:04.133Z",
     "replypolska::ranconfigurationengineer": "2026-12-31T14:32:04.133Z",
     "siipolska::azureintegrationplatformdeveloper": "2026-12-31T14:32:04.133Z",
-    "grantthorntonglobaldeliverycenterpoland::vulnerabilitymanagementseniorassociatepoznahybrid": "2026-12-31T14:32:04.133Z"
+    "grantthorntonglobaldeliverycenterpoland::vulnerabilitymanagementseniorassociatepoznahybrid": "2026-12-31T14:32:04.133Z",
+    "scalo::seniorbusinesssystemanalyst": "2026-12-31T15:02:28.170Z",
+    "dcg::analitykbiznesowosystemowyanalityczkabiznesowosystemowahurtowniadanychibi": "2026-12-31T15:02:28.171Z",
+    "moldovaemployer::casiernmagazinorhncetistrchiinu26a": "2026-12-31T15:02:28.171Z",
+    "moldovaemployer::brigadiersectoragricolalcuza": "2026-12-31T15:02:28.171Z",
+    "maltaemployer::juniordatascientist": "2026-12-31T15:02:28.171Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15421,16 +15426,21 @@
     "https://nofluffjobs.com/job/senior-software-engineer-admin-experiences-box-warsaw": "2026-12-31T14:32:04.133Z",
     "https://nofluffjobs.com/job/ran-configuration-engineer-reply-polska-katowice": "2026-12-31T14:32:04.133Z",
     "https://nofluffjobs.com/job/azure-integration-platform-developer-sii-polska-remote": "2026-12-31T14:32:04.133Z",
-    "https://nofluffjobs.com/job/vulnerability-management-senior-associate-poznan-hybrid-grant-thornton-global-delivery-center-poland-poznan": "2026-12-31T14:32:04.133Z"
+    "https://nofluffjobs.com/job/vulnerability-management-senior-associate-poznan-hybrid-grant-thornton-global-delivery-center-poland-poznan": "2026-12-31T14:32:04.133Z",
+    "https://nofluffjobs.com/job/senior-business-system-analyst-scalo-warszawa": "2026-12-31T15:02:28.170Z",
+    "https://nofluffjobs.com/job/analityk-biznesowo-systemowy-analityczka-biznesowo-systemowa-hurtownia-danych-i-bi-dcg-wroclaw": "2026-12-31T15:02:28.171Z",
+    "https://www.rabota.md/ru/locuri-de-munca/casiera-in-magazin-or-hincesti-str-chisinau-26-a/147486": "2026-12-31T15:02:28.171Z",
+    "https://www.rabota.md/ru/locuri-de-munca/brigadier-sector-agricol-al-cuza/99420": "2026-12-31T15:02:28.171Z",
+    "https://jobsinmalta.com/job/finance/junior-data-scientist-103710": "2026-12-31T15:02:28.171Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-31T14:32:04.135Z",
+  "lastRunAt": "2026-12-31T15:02:28.172Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 46,
+      "fetched": 22,
       "matched": 0
     },
     "skillshot": {
@@ -15454,7 +15464,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 86,
+      "fetched": 117,
       "matched": 0
     },
     "cv_ee": {
@@ -15482,7 +15492,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 115,
+      "fetched": 111,
       "matched": 0
     },
     "bulldogjob_pl": {
