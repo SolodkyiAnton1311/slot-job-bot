@@ -7661,7 +7661,9 @@
     "totalizatorsportowy::specjalistkaspecjalistadsrozwojuproduktu": "2026-12-31T01:31:54.136Z",
     "maltaemployer::generalstoresofficer": "2026-12-31T03:02:36.730Z",
     "maltaemployer::headofficepatothechiefprocurementofficergroupcfo": "2026-12-31T04:02:42.317Z",
-    "mindboxspzoo::developerhddataengineer": "2026-12-31T04:32:16.233Z"
+    "mindboxspzoo::developerhddataengineer": "2026-12-31T04:32:16.233Z",
+    "moldovaemployer::colectorcomenzi": "2026-12-31T06:02:23.710Z",
+    "moldovaemployer::oferexpeditorcahul": "2026-12-31T06:02:23.710Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15325,16 +15327,18 @@
     "https://pl.linkedin.com/jobs/view/specjalistka-specjalista-ds-rozwoju-produktu-at-totalizator-sportowy-4507549506": "2026-12-31T01:31:54.136Z",
     "https://jobsinmalta.com/job/supply-chain-warehousing/general-stores-officer-101276": "2026-12-31T03:02:36.730Z",
     "https://jobsinmalta.com/job/administrative/head-office-pa-to-the-chief-procurement-officer-group-cfo-103044": "2026-12-31T04:02:42.317Z",
-    "https://nofluffjobs.com/job/developer-hd-data-engineer-mindbox-warszawa": "2026-12-31T04:32:16.233Z"
+    "https://nofluffjobs.com/job/developer-hd-data-engineer-mindbox-warszawa": "2026-12-31T04:32:16.233Z",
+    "https://www.rabota.md/ru/locuri-de-munca/colector-comenzi/65964": "2026-12-31T06:02:23.710Z",
+    "https://www.rabota.md/ru/locuri-de-munca/sofer-expeditor-cahul/127010": "2026-12-31T06:02:23.710Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-31T05:32:23.586Z",
+  "lastRunAt": "2026-12-31T06:02:23.711Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 19,
+      "fetched": 28,
       "matched": 0
     },
     "skillshot": {
@@ -15346,7 +15350,7 @@
       "matched": 0
     },
     "djinni": {
-      "fetched": 146,
+      "fetched": 145,
       "matched": 0
     },
     "dou_ua": {
@@ -15386,7 +15390,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 115,
+      "fetched": 108,
       "matched": 0
     },
     "bulldogjob_pl": {
