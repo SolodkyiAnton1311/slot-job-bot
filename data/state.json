@@ -7660,7 +7660,8 @@
     "maltaemployer::processleaderbrewingbeerprocessingwatertreatment": "2026-12-31T01:02:19.757Z",
     "totalizatorsportowy::specjalistkaspecjalistadsrozwojuproduktu": "2026-12-31T01:31:54.136Z",
     "maltaemployer::generalstoresofficer": "2026-12-31T03:02:36.730Z",
-    "maltaemployer::headofficepatothechiefprocurementofficergroupcfo": "2026-12-31T04:02:42.317Z"
+    "maltaemployer::headofficepatothechiefprocurementofficergroupcfo": "2026-12-31T04:02:42.317Z",
+    "mindboxspzoo::developerhddataengineer": "2026-12-31T04:32:16.233Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15323,16 +15324,17 @@
     "https://jobsinmalta.com/job/operations/process-leader-brewing-beer-processing-water-treatment-100924": "2026-12-31T01:02:19.757Z",
     "https://pl.linkedin.com/jobs/view/specjalistka-specjalista-ds-rozwoju-produktu-at-totalizator-sportowy-4507549506": "2026-12-31T01:31:54.136Z",
     "https://jobsinmalta.com/job/supply-chain-warehousing/general-stores-officer-101276": "2026-12-31T03:02:36.730Z",
-    "https://jobsinmalta.com/job/administrative/head-office-pa-to-the-chief-procurement-officer-group-cfo-103044": "2026-12-31T04:02:42.317Z"
+    "https://jobsinmalta.com/job/administrative/head-office-pa-to-the-chief-procurement-officer-group-cfo-103044": "2026-12-31T04:02:42.317Z",
+    "https://nofluffjobs.com/job/developer-hd-data-engineer-mindbox-warszawa": "2026-12-31T04:32:16.233Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-31T04:02:42.318Z",
+  "lastRunAt": "2026-12-31T04:32:16.234Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 10,
+      "fetched": 9,
       "matched": 0
     },
     "skillshot": {
@@ -15356,7 +15358,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 309,
+      "fetched": 293,
       "matched": 0
     },
     "cv_ee": {
