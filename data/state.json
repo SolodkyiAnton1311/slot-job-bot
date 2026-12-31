@@ -7676,7 +7676,8 @@
     "linkgroup::forwarddeployedengineer": "2026-12-31T09:32:30.566Z",
     "linkgroup::fullstackdeveloperpythonreactmultiagent": "2026-12-31T09:32:30.566Z",
     "moldovaemployer::inginerprincipalndomeniulgestionareserviciideinfrastructurticscp2502565asb": "2026-12-31T09:32:30.567Z",
-    "moldovaemployer::junioraisoftwaredeveloper": "2026-12-31T09:32:30.568Z"
+    "moldovaemployer::junioraisoftwaredeveloper": "2026-12-31T09:32:30.568Z",
+    "linkgroup::fullstackengineernetreactazure": "2026-12-31T10:02:30.665Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15355,16 +15356,17 @@
     "https://nofluffjobs.com/job/forward-deployed-engineer-link-group-remote-1": "2026-12-31T09:32:30.566Z",
     "https://nofluffjobs.com/job/fullstack-developer-python-react-multi-agent-link-group-remote": "2026-12-31T09:32:30.566Z",
     "https://www.rabota.md/ru/locuri-de-munca/inginer-principal-in-domeniul-gestionare-servicii-de-infrastructura-tic-scp-25-02-565-asb/147546": "2026-12-31T09:32:30.567Z",
-    "https://www.rabota.md/ru/locuri-de-munca/junior-ai-software-developer/147549": "2026-12-31T09:32:30.568Z"
+    "https://www.rabota.md/ru/locuri-de-munca/junior-ai-software-developer/147549": "2026-12-31T09:32:30.568Z",
+    "https://nofluffjobs.com/job/full-stack-engineer-net-react-azure-link-group-remote": "2026-12-31T10:02:30.665Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-31T09:32:30.569Z",
+  "lastRunAt": "2026-12-31T10:02:30.667Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 20,
+      "fetched": 25,
       "matched": 0
     },
     "skillshot": {
@@ -15388,7 +15390,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 172,
+      "fetched": 181,
       "matched": 0
     },
     "cv_ee": {
@@ -15416,7 +15418,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 114,
+      "fetched": 113,
       "matched": 0
     },
     "bulldogjob_pl": {
