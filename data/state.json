@@ -7734,7 +7734,8 @@
     "moldovaemployer::consultantvnztorciocanatelecentru": "2026-12-31T17:02:09.715Z",
     "moldovaemployer::грузчикjyskplazahamal": "2026-12-31T17:02:09.715Z",
     "moldovaemployer::directormagazinjyskдиректормагазинаjysk": "2026-12-31T17:02:09.715Z",
-    "moldovaemployer::buctarseciafierbinte": "2026-12-31T17:32:13.229Z"
+    "moldovaemployer::buctarseciafierbinte": "2026-12-31T17:32:13.229Z",
+    "vinted::seniorandroidengineerkycandonboarding": "2026-12-31T18:02:20.892Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15471,16 +15472,17 @@
     "https://www.rabota.md/ru/locuri-de-munca/consultant-vanzator-ciocana-telecentru/58254": "2026-12-31T17:02:09.715Z",
     "https://www.rabota.md/ru/locuri-de-munca/gruzchik-jysk-plaza-hamal/123252": "2026-12-31T17:02:09.715Z",
     "https://www.rabota.md/ru/locuri-de-munca/director-magazin-jysk-direktor-magazina-jysk/120428": "2026-12-31T17:02:09.715Z",
-    "https://www.rabota.md/ru/locuri-de-munca/bucatar-sectia-fierbinte/143187": "2026-12-31T17:32:13.229Z"
+    "https://www.rabota.md/ru/locuri-de-munca/bucatar-sectia-fierbinte/143187": "2026-12-31T17:32:13.229Z",
+    "https://lt.linkedin.com/jobs/view/senior-android-engineer-kyc-and-onboarding-at-vinted-4507082040": "2026-12-31T18:02:20.892Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-31T17:32:13.229Z",
+  "lastRunAt": "2026-12-31T18:02:20.894Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 27,
+      "fetched": 22,
       "matched": 0
     },
     "skillshot": {
@@ -15532,7 +15534,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 115,
       "matched": 0
     },
     "bulldogjob_pl": {
