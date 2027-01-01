@@ -7802,7 +7802,11 @@
     "mindboxspzoo::cybereducationcontroloperationsmanager": "2027-01-01T13:02:24.761Z",
     "itconnect::applicationpackagingengineer": "2027-01-01T13:02:24.761Z",
     "itconnect::activedirectoryexpert": "2027-01-01T13:02:24.761Z",
-    "moldovaemployer::expertcreditarenfilialaorheiinvestcredit": "2027-01-01T13:02:24.761Z"
+    "moldovaemployer::expertcreditarenfilialaorheiinvestcredit": "2027-01-01T13:02:24.761Z",
+    "infomediji::mobileproductengineer": "2027-01-01T13:31:49.078Z",
+    "avengaagencjapracynrkraz8448::testermanualnytesterkamanualna": "2027-01-01T13:31:49.079Z",
+    "connectis::testautomationengineer": "2027-01-01T13:31:49.079Z",
+    "circlekpolska::sprzedawcasprzedawczynipracanastacjipaliwcirclekprzemyl": "2027-01-01T13:31:49.079Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15607,16 +15611,20 @@
     "https://nofluffjobs.com/job/cyber-education-control-operations-manager-mindbox-krakow": "2027-01-01T13:02:24.761Z",
     "https://nofluffjobs.com/job/application-packaging-engineer-itconnect-warszawa": "2027-01-01T13:02:24.761Z",
     "https://nofluffjobs.com/job/active-directory-expert-itconnect-warszawa": "2027-01-01T13:02:24.761Z",
-    "https://www.rabota.md/ru/locuri-de-munca/expert-creditare-in-filiala-orhei-invest-credit/118150": "2027-01-01T13:02:24.761Z"
+    "https://www.rabota.md/ru/locuri-de-munca/expert-creditare-in-filiala-orhei-invest-credit/118150": "2027-01-01T13:02:24.761Z",
+    "https://rs.linkedin.com/jobs/view/mobile-product-engineer-at-infomediji-4507382661": "2027-01-01T13:31:49.078Z",
+    "https://nofluffjobs.com/job/tester-manualny-testerka-manualna-avenga-agencja-pracy-nr-kraz-8448-warszawa": "2027-01-01T13:31:49.079Z",
+    "https://nofluffjobs.com/job/test-automation-engineer-connectis--warszawa": "2027-01-01T13:31:49.079Z",
+    "https://nofluffjobs.com/job/sprzedawca-sprzedawczyni-praca-na-stacji-paliw-circle-k-przemysl-circle-k-polska-przemysl": "2027-01-01T13:31:49.079Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2027-01-01T13:02:24.763Z",
+  "lastRunAt": "2027-01-01T13:31:49.080Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 53,
+      "fetched": 40,
       "matched": 0
     },
     "skillshot": {
@@ -15640,7 +15648,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 78,
+      "fetched": 122,
       "matched": 0
     },
     "cv_ee": {
