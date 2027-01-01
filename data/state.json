@@ -7841,7 +7841,9 @@
     "maltaemployer::receptionistquicklets": "2027-01-01T18:02:20.987Z",
     "adentisportugal::mobiledeveloperandroidioscrossplatformfullremote": "2027-01-01T19:02:02.735Z",
     "astek::starszyprogramistafrontendwarszawamazowieckiepolskakm": "2027-01-01T20:02:17.242Z",
-    "tribe::productanalystserbia": "2027-01-01T21:02:28.250Z"
+    "tribe::productanalystserbia": "2027-01-01T21:02:28.250Z",
+    "oag::dataengineer": "2027-01-01T23:02:33.888Z",
+    "fairplaysportsmedia::seniordataengineer": "2027-01-01T23:02:33.888Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15685,16 +15687,18 @@
     "https://jobsinmalta.com/job/administrative/receptionist-quick-lets-103712": "2027-01-01T18:02:20.987Z",
     "https://pt.linkedin.com/jobs/view/mobile-developer-android-ios-cross-platform-full-remote-at-adentis-portugal-4504990493": "2027-01-01T19:02:02.735Z",
     "https://pl.linkedin.com/jobs/view/starszy-programista-frontend-warszawa-mazowieckie-polska-k-m-at-astek-4495178682": "2027-01-01T20:02:17.242Z",
-    "https://rs.linkedin.com/jobs/view/product-analyst-serbia-at-tribe-4483434585": "2027-01-01T21:02:28.250Z"
+    "https://rs.linkedin.com/jobs/view/product-analyst-serbia-at-tribe-4483434585": "2027-01-01T21:02:28.250Z",
+    "https://lt.linkedin.com/jobs/view/data-engineer-at-oag-4501355813": "2027-01-01T23:02:33.888Z",
+    "https://lt.linkedin.com/jobs/view/senior-data-engineer-at-fairplay-sports-media-4494227058": "2027-01-01T23:02:33.888Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2027-01-01T22:47:05.112Z",
+  "lastRunAt": "2027-01-01T23:02:33.890Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 37,
+      "fetched": 20,
       "matched": 0
     },
     "skillshot": {
@@ -15718,7 +15722,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 122,
+      "fetched": 157,
       "matched": 0
     },
     "cv_ee": {
