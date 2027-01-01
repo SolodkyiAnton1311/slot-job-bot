@@ -7838,7 +7838,8 @@
     "maltaemployer::lettingagentportuguesespeaking": "2027-01-01T17:02:06.811Z",
     "bulldogjobemployer::seniorwebcondeveloper": "2027-01-01T17:32:15.805Z",
     "moldovaemployer::afterhourscoordinator": "2027-01-01T18:02:20.987Z",
-    "maltaemployer::receptionistquicklets": "2027-01-01T18:02:20.987Z"
+    "maltaemployer::receptionistquicklets": "2027-01-01T18:02:20.987Z",
+    "adentisportugal::mobiledeveloperandroidioscrossplatformfullremote": "2027-01-01T19:02:02.735Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15679,16 +15680,17 @@
     "https://jobsinmalta.com/job/estate-agent/letting-agent-portuguese-speaking-103716": "2027-01-01T17:02:06.811Z",
     "https://bulldogjob.pl/companies/jobs/293637-senior-webcon-developer-get-it-together": "2027-01-01T17:32:15.805Z",
     "https://www.rabota.md/ru/locuri-de-munca/after-hours-coordinator/90847": "2027-01-01T18:02:20.987Z",
-    "https://jobsinmalta.com/job/administrative/receptionist-quick-lets-103712": "2027-01-01T18:02:20.987Z"
+    "https://jobsinmalta.com/job/administrative/receptionist-quick-lets-103712": "2027-01-01T18:02:20.987Z",
+    "https://pt.linkedin.com/jobs/view/mobile-developer-android-ios-cross-platform-full-remote-at-adentis-portugal-4504990493": "2027-01-01T19:02:02.735Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2027-01-01T18:32:13.723Z",
+  "lastRunAt": "2027-01-01T19:02:02.737Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 27,
+      "fetched": 32,
       "matched": 0
     },
     "skillshot": {
@@ -15712,7 +15714,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 90,
+      "fetched": 122,
       "matched": 0
     },
     "cv_ee": {
@@ -15740,7 +15742,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 115,
+      "fetched": 100,
       "matched": 0
     },
     "bulldogjob_pl": {
