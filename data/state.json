@@ -7771,7 +7771,9 @@
     "bairesdev::androiddeveloperkotlinagenticairemoteworkref309444": "2027-01-01T06:02:22.068Z",
     "moldovaemployer::chelnerhotelmicdejun": "2027-01-01T06:02:22.069Z",
     "moldovaemployer::chelnerhotel": "2027-01-01T06:02:22.069Z",
-    "moldovaemployer::официантвгостинице": "2027-01-01T06:02:22.069Z"
+    "moldovaemployer::официантвгостинице": "2027-01-01T06:02:22.069Z",
+    "moldovaemployer::ofermicrobuz": "2027-01-01T06:31:59.804Z",
+    "moldovaemployer::tehnicianmsurtormobilierlacomandзамерщикмебели": "2027-01-01T06:31:59.804Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15545,16 +15547,18 @@
     "https://co.linkedin.com/jobs/view/android-developer-kotlin-agentic-ai-remote-work-ref%23309444-at-bairesdev-4489664395": "2027-01-01T06:02:22.068Z",
     "https://www.rabota.md/ru/locuri-de-munca/chelner-hotel-mic-dejun/30761": "2027-01-01T06:02:22.069Z",
     "https://www.rabota.md/ru/locuri-de-munca/chelner-hotel/49983": "2027-01-01T06:02:22.069Z",
-    "https://www.rabota.md/ru/locuri-de-munca/oficiant-v-gostinice/26821": "2027-01-01T06:02:22.069Z"
+    "https://www.rabota.md/ru/locuri-de-munca/oficiant-v-gostinice/26821": "2027-01-01T06:02:22.069Z",
+    "https://www.rabota.md/ru/locuri-de-munca/sofer-microbuz/139190": "2027-01-01T06:31:59.804Z",
+    "https://www.rabota.md/ru/locuri-de-munca/tehnician-masurator-mobilier-la-comanda-zamerschik-mebeli/147331": "2027-01-01T06:31:59.804Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2027-01-01T06:02:22.071Z",
+  "lastRunAt": "2027-01-01T06:31:59.805Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 13,
+      "fetched": 12,
       "matched": 0
     },
     "skillshot": {
@@ -15606,7 +15610,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 107,
+      "fetched": 115,
       "matched": 0
     },
     "bulldogjob_pl": {
