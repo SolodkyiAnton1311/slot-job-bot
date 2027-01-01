@@ -7761,7 +7761,12 @@
     "bluebinary::productgrowthmanager": "2026-12-31T23:02:06.762Z",
     "maltaemployer::hardrockcafeshiftsupervisor": "2026-12-31T23:02:06.763Z",
     "maltaemployer::businessdevelopmentmanagerfreightservices": "2026-12-31T23:02:06.763Z",
-    "outokumpu::cybersecurityspecialist": "2026-12-31T23:32:03.712Z"
+    "outokumpu::cybersecurityspecialist": "2026-12-31T23:32:03.712Z",
+    "moldovaemployer::specialistserviciiclienioldneti": "2027-01-01T00:01:56.886Z",
+    "moldovaemployer::specialistresurseumanediviziaariaresurseumane": "2027-01-01T00:01:56.886Z",
+    "moldovaemployer::supraveghetorsupraveghetoarecopii": "2027-01-01T00:01:56.886Z",
+    "moldovaemployer::specialistcustomercarecallcentrudepartamentulsuportclieniretail": "2027-01-01T00:01:56.886Z",
+    "moldovaemployer::managervnzridirectiabandproiectesalarialesivnzriparteneriate": "2027-01-01T00:01:56.886Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15525,16 +15530,21 @@
     "https://nofluffjobs.com/job/product-growth-manager-bluebinary-remote-1": "2026-12-31T23:02:06.762Z",
     "https://jobsinmalta.com/job/general-management/hard-rock-cafe-shift-supervisor-103704": "2026-12-31T23:02:06.763Z",
     "https://jobsinmalta.com/job/sales-business-development/business-development-manager-freight-services-100940": "2026-12-31T23:02:06.763Z",
-    "https://nofluffjobs.com/job/cyber-security-specialist-outokumpu-katowice": "2026-12-31T23:32:03.712Z"
+    "https://nofluffjobs.com/job/cyber-security-specialist-outokumpu-katowice": "2026-12-31T23:32:03.712Z",
+    "https://www.rabota.md/ru/locuri-de-munca/specialist-servicii-clienti-soldanesti/85493": "2027-01-01T00:01:56.886Z",
+    "https://www.rabota.md/ru/locuri-de-munca/specialist-resurse-umane-divizia-aria-resurse-umane/147327": "2027-01-01T00:01:56.886Z",
+    "https://www.rabota.md/ru/locuri-de-munca/supraveghetor-supraveghetoare-copii/147431": "2027-01-01T00:01:56.886Z",
+    "https://www.rabota.md/ru/locuri-de-munca/specialist-customer-care-call-centru-departamentul-suport-clienti-retail/144439": "2027-01-01T00:01:56.886Z",
+    "https://www.rabota.md/ru/locuri-de-munca/manager-vanzari-directia-band-proiecte-salariale-si-vanzari-parteneriate/142661": "2027-01-01T00:01:56.886Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2026-12-31T23:32:03.713Z",
+  "lastRunAt": "2027-01-01T00:01:56.887Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 24,
+      "fetched": 51,
       "matched": 0
     },
     "skillshot": {
@@ -15562,7 +15572,7 @@
       "matched": 0
     },
     "cv_ee": {
-      "fetched": 12,
+      "fetched": 11,
       "matched": 0
     },
     "cv_lv": {
@@ -15586,7 +15596,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 104,
+      "fetched": 107,
       "matched": 0
     },
     "bulldogjob_pl": {
