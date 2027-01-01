@@ -7820,7 +7820,8 @@
     "devire::specjalistakadsmobilnociisprawobsugiklienta": "2027-01-01T15:02:06.611Z",
     "devire::seniorsoftwarearchitectengineerultralowlatencysystems": "2027-01-01T15:02:06.611Z",
     "itfsspzoo::seniortechnicalprojectmanager": "2027-01-01T15:02:06.611Z",
-    "bulldogjobemployer::netengineer": "2027-01-01T15:02:06.612Z"
+    "bulldogjobemployer::netengineer": "2027-01-01T15:02:06.612Z",
+    "gamecompanies::gamedeveloperjuniorprofile02yearsexperience": "2027-01-01T16:32:03.471Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15643,16 +15644,17 @@
     "https://nofluffjobs.com/job/specjalista-ka-ds-mobilnosci-i-spraw-obslugi-klienta-devire-warszawa": "2027-01-01T15:02:06.611Z",
     "https://nofluffjobs.com/job/senior-software-architect-engineer-ultra-low-latency-systems-devire-remote": "2027-01-01T15:02:06.611Z",
     "https://nofluffjobs.com/job/senior-technical-project-manager-itfs-remote": "2027-01-01T15:02:06.611Z",
-    "https://bulldogjob.pl/companies/jobs/292709-net-engineer-warszawa-emagine-polska": "2027-01-01T15:02:06.612Z"
+    "https://bulldogjob.pl/companies/jobs/292709-net-engineer-warszawa-emagine-polska": "2027-01-01T15:02:06.612Z",
+    "https://fr.linkedin.com/jobs/view/game-developer-junior-profile-0-2-years-experience-at-game-companies-4505791941": "2027-01-01T16:32:03.471Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2027-01-01T16:02:24.987Z",
+  "lastRunAt": "2027-01-01T16:32:03.474Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 22,
+      "fetched": 30,
       "matched": 0
     },
     "skillshot": {
@@ -15676,7 +15678,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 70,
+      "fetched": 58,
       "matched": 0
     },
     "cv_ee": {
@@ -15704,7 +15706,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 115,
+      "fetched": 116,
       "matched": 0
     },
     "bulldogjob_pl": {
