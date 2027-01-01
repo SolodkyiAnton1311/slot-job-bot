@@ -7789,7 +7789,10 @@
     "spyrosoft::seniorfunctionalsafetyengineerdefencesecurity": "2027-01-01T10:02:26.663Z",
     "virtusa::servicenowbusinessprocessconsultanthrsd": "2027-01-01T10:02:26.663Z",
     "siipolska::seniormicrosoftdynamics365businesscentralconsultantfmx": "2027-01-01T10:32:10.043Z",
-    "moldovaemployer::продавецконсультанткетросуvinzatorconsultantchetrosu": "2027-01-01T10:32:10.043Z"
+    "moldovaemployer::продавецконсультанткетросуvinzatorconsultantchetrosu": "2027-01-01T10:32:10.043Z",
+    "siipolska::senioroutsystemsdeveloperfmx": "2027-01-01T11:02:16.094Z",
+    "diversecgspzoospk::seniorcsocgovernanceautomationspecialist": "2027-01-01T11:02:16.094Z",
+    "scalo::pythondeveloperairag": "2027-01-01T11:02:16.094Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15581,16 +15584,19 @@
     "https://nofluffjobs.com/job/senior-functional-safety-engineer-defence-security-spyrosoft-wroclaw": "2027-01-01T10:02:26.663Z",
     "https://nofluffjobs.com/job/servicenow-business-process-consultant-hrsd-virtusa-remote": "2027-01-01T10:02:26.663Z",
     "https://nofluffjobs.com/job/senior-microsoft-dynamics-365-business-central-consultant-f-m-x-sii-polska-remote": "2027-01-01T10:32:10.043Z",
-    "https://www.rabota.md/ru/locuri-de-munca/prodavec-konsultant-ketrosu-vinzator-consultant-chetrosu/129006": "2027-01-01T10:32:10.043Z"
+    "https://www.rabota.md/ru/locuri-de-munca/prodavec-konsultant-ketrosu-vinzator-consultant-chetrosu/129006": "2027-01-01T10:32:10.043Z",
+    "https://nofluffjobs.com/job/senior-outsystems-developer-f-m-x-sii-polska-remote": "2027-01-01T11:02:16.094Z",
+    "https://nofluffjobs.com/job/senior-csoc-governance-automation-specialist-diverse-cg-sp-k--warsaw-1": "2027-01-01T11:02:16.094Z",
+    "https://nofluffjobs.com/job/python-developer-ai-rag-scalo-warszawa": "2027-01-01T11:02:16.094Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2027-01-01T10:32:10.045Z",
+  "lastRunAt": "2027-01-01T11:02:16.096Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 38,
+      "fetched": 28,
       "matched": 0
     },
     "skillshot": {
@@ -15614,7 +15620,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 214,
+      "fetched": 122,
       "matched": 0
     },
     "cv_ee": {
