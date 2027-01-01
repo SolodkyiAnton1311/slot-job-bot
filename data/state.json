@@ -7782,7 +7782,12 @@
     "moldovaemployer::слесарьтехнологическихустановок": "2027-01-01T09:02:11.181Z",
     "moldovaemployer::инженертехнологinginertehnolog": "2027-01-01T09:02:11.181Z",
     "virtusa::servicenowdeveloperirm": "2027-01-01T09:32:11.568Z",
-    "ideamotive::midasicphysicaldesignengineerbackend": "2027-01-01T09:32:11.569Z"
+    "ideamotive::midasicphysicaldesignengineerbackend": "2027-01-01T09:32:11.569Z",
+    "spyrosoft::googleclouddataplatformanalystengineer": "2027-01-01T10:02:26.663Z",
+    "spyrosoft::bidataengineer": "2027-01-01T10:02:26.663Z",
+    "spyrosoft::seniorcybersecurityengineerdefencesecurity": "2027-01-01T10:02:26.663Z",
+    "spyrosoft::seniorfunctionalsafetyengineerdefencesecurity": "2027-01-01T10:02:26.663Z",
+    "virtusa::servicenowbusinessprocessconsultanthrsd": "2027-01-01T10:02:26.663Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15567,16 +15572,21 @@
     "https://www.rabota.md/ru/locuri-de-munca/slesar-tehnologicheskih-ustanovok/144494": "2027-01-01T09:02:11.181Z",
     "https://www.rabota.md/ru/locuri-de-munca/inzhener-tehnolog-inginer-tehnolog/147165": "2027-01-01T09:02:11.181Z",
     "https://nofluffjobs.com/job/servicenow-developer-irm-virtusa-remote": "2027-01-01T09:32:11.568Z",
-    "https://nofluffjobs.com/job/mid-asic-physical-design-engineer-back-end-ideamotive-warszawa": "2027-01-01T09:32:11.569Z"
+    "https://nofluffjobs.com/job/mid-asic-physical-design-engineer-back-end-ideamotive-warszawa": "2027-01-01T09:32:11.569Z",
+    "https://nofluffjobs.com/job/google-cloud-data-platform-analyst-engineer-spyrosoft-remote": "2027-01-01T10:02:26.663Z",
+    "https://nofluffjobs.com/job/bi-data-engineer-spyrosoft-remote-1": "2027-01-01T10:02:26.663Z",
+    "https://nofluffjobs.com/job/senior-cybersecurity-engineer-defence-security-spyrosoft-wroclaw": "2027-01-01T10:02:26.663Z",
+    "https://nofluffjobs.com/job/senior-functional-safety-engineer-defence-security-spyrosoft-wroclaw": "2027-01-01T10:02:26.663Z",
+    "https://nofluffjobs.com/job/servicenow-business-process-consultant-hrsd-virtusa-remote": "2027-01-01T10:02:26.663Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2027-01-01T09:32:11.569Z",
+  "lastRunAt": "2027-01-01T10:02:26.664Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 24,
+      "fetched": 28,
       "matched": 0
     },
     "skillshot": {
@@ -15600,7 +15610,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 200,
+      "fetched": 124,
       "matched": 0
     },
     "cv_ee": {
@@ -15628,7 +15638,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 115,
+      "fetched": 113,
       "matched": 0
     },
     "bulldogjob_pl": {
