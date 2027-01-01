@@ -7773,7 +7773,11 @@
     "moldovaemployer::chelnerhotel": "2027-01-01T06:02:22.069Z",
     "moldovaemployer::официантвгостинице": "2027-01-01T06:02:22.069Z",
     "moldovaemployer::ofermicrobuz": "2027-01-01T06:31:59.804Z",
-    "moldovaemployer::tehnicianmsurtormobilierlacomandзамерщикмебели": "2027-01-01T06:31:59.804Z"
+    "moldovaemployer::tehnicianmsurtormobilierlacomandзамерщикмебели": "2027-01-01T06:31:59.804Z",
+    "mindboxspzoo::crypseniorcontrolssme": "2027-01-01T08:31:57.746Z",
+    "mindboxspzoo::backenddeveloper": "2027-01-01T08:31:57.746Z",
+    "mindboxspzoo::seniortechleadfullstack": "2027-01-01T08:31:57.746Z",
+    "mindboxspzoo::seniorbackendengineerjava": "2027-01-01T08:31:57.746Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15549,16 +15553,20 @@
     "https://www.rabota.md/ru/locuri-de-munca/chelner-hotel/49983": "2027-01-01T06:02:22.069Z",
     "https://www.rabota.md/ru/locuri-de-munca/oficiant-v-gostinice/26821": "2027-01-01T06:02:22.069Z",
     "https://www.rabota.md/ru/locuri-de-munca/sofer-microbuz/139190": "2027-01-01T06:31:59.804Z",
-    "https://www.rabota.md/ru/locuri-de-munca/tehnician-masurator-mobilier-la-comanda-zamerschik-mebeli/147331": "2027-01-01T06:31:59.804Z"
+    "https://www.rabota.md/ru/locuri-de-munca/tehnician-masurator-mobilier-la-comanda-zamerschik-mebeli/147331": "2027-01-01T06:31:59.804Z",
+    "https://nofluffjobs.com/job/cryp-senior-controls-sme-mindbox-krakow": "2027-01-01T08:31:57.746Z",
+    "https://nofluffjobs.com/job/backend-developer-mindbox-krakow-2": "2027-01-01T08:31:57.746Z",
+    "https://nofluffjobs.com/job/senior-tech-lead-full-stack-mindbox-krakow": "2027-01-01T08:31:57.746Z",
+    "https://nofluffjobs.com/job/senior-backend-engineer-java-mindbox-warszawa": "2027-01-01T08:31:57.746Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2027-01-01T08:02:18.690Z",
+  "lastRunAt": "2027-01-01T08:31:57.747Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 32,
+      "fetched": 36,
       "matched": 0
     },
     "skillshot": {
@@ -15574,7 +15582,7 @@
       "matched": 0
     },
     "dou_ua": {
-      "fetched": 30,
+      "fetched": 31,
       "matched": 0
     },
     "dou_eu": {
@@ -15582,7 +15590,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 100,
+      "fetched": 38,
       "matched": 0
     },
     "cv_ee": {
@@ -15610,7 +15618,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 112,
+      "fetched": 108,
       "matched": 0
     },
     "bulldogjob_pl": {
