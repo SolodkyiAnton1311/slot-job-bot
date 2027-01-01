@@ -7806,7 +7806,9 @@
     "infomediji::mobileproductengineer": "2027-01-01T13:31:49.078Z",
     "avengaagencjapracynrkraz8448::testermanualnytesterkamanualna": "2027-01-01T13:31:49.079Z",
     "connectis::testautomationengineer": "2027-01-01T13:31:49.079Z",
-    "circlekpolska::sprzedawcasprzedawczynipracanastacjipaliwcirclekprzemyl": "2027-01-01T13:31:49.079Z"
+    "circlekpolska::sprzedawcasprzedawczynipracanastacjipaliwcirclekprzemyl": "2027-01-01T13:31:49.079Z",
+    "miaplazainc::handsonengineeringmanagercvue": "2027-01-01T14:02:24.888Z",
+    "moldovaemployer::depozitarhamal": "2027-01-01T14:02:24.889Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15615,16 +15617,18 @@
     "https://rs.linkedin.com/jobs/view/mobile-product-engineer-at-infomediji-4507382661": "2027-01-01T13:31:49.078Z",
     "https://nofluffjobs.com/job/tester-manualny-testerka-manualna-avenga-agencja-pracy-nr-kraz-8448-warszawa": "2027-01-01T13:31:49.079Z",
     "https://nofluffjobs.com/job/test-automation-engineer-connectis--warszawa": "2027-01-01T13:31:49.079Z",
-    "https://nofluffjobs.com/job/sprzedawca-sprzedawczyni-praca-na-stacji-paliw-circle-k-przemysl-circle-k-polska-przemysl": "2027-01-01T13:31:49.079Z"
+    "https://nofluffjobs.com/job/sprzedawca-sprzedawczyni-praca-na-stacji-paliw-circle-k-przemysl-circle-k-polska-przemysl": "2027-01-01T13:31:49.079Z",
+    "https://nofluffjobs.com/job/hands-on-engineering-manager-c-vue-miaplaza-remote": "2027-01-01T14:02:24.888Z",
+    "https://www.rabota.md/ru/locuri-de-munca/depozitar-hamal/60340": "2027-01-01T14:02:24.889Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2027-01-01T13:31:49.080Z",
+  "lastRunAt": "2027-01-01T14:02:24.890Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 40,
+      "fetched": 28,
       "matched": 0
     },
     "skillshot": {
@@ -15648,7 +15652,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 122,
+      "fetched": 201,
       "matched": 0
     },
     "cv_ee": {
@@ -15676,7 +15680,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 115,
       "matched": 0
     },
     "bulldogjob_pl": {
@@ -15692,7 +15696,7 @@
       "matched": 0
     },
     "cvbankas_lt": {
-      "fetched": 15,
+      "fetched": 0,
       "matched": 0
     },
     "cvkeskus_ee": {
