@@ -15541,10 +15541,10 @@
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2027-01-01T00:32:09.019Z",
+  "lastRunAt": "2027-01-01T01:02:27.493Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 25,
+      "fetched": 20,
       "matched": 0
     },
     "skillshot": {
@@ -15608,7 +15608,7 @@
       "matched": 0
     },
     "grs_cy_mt": {
-      "fetched": 233,
+      "fetched": 231,
       "matched": 0
     },
     "cvbankas_lt": {
