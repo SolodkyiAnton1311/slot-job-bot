@@ -7780,7 +7780,9 @@
     "mindboxspzoo::seniorbackendengineerjava": "2027-01-01T08:31:57.746Z",
     "tribe::crossfunctionalcoordinatorprojectmanager": "2027-01-01T09:02:11.178Z",
     "moldovaemployer::слесарьтехнологическихустановок": "2027-01-01T09:02:11.181Z",
-    "moldovaemployer::инженертехнологinginertehnolog": "2027-01-01T09:02:11.181Z"
+    "moldovaemployer::инженертехнологinginertehnolog": "2027-01-01T09:02:11.181Z",
+    "virtusa::servicenowdeveloperirm": "2027-01-01T09:32:11.568Z",
+    "ideamotive::midasicphysicaldesignengineerbackend": "2027-01-01T09:32:11.569Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15563,16 +15565,18 @@
     "https://nofluffjobs.com/job/senior-backend-engineer-java-mindbox-warszawa": "2027-01-01T08:31:57.746Z",
     "https://cy.linkedin.com/jobs/view/cross-functional-coordinator-project-manager-at-tribe-4493829363": "2027-01-01T09:02:11.178Z",
     "https://www.rabota.md/ru/locuri-de-munca/slesar-tehnologicheskih-ustanovok/144494": "2027-01-01T09:02:11.181Z",
-    "https://www.rabota.md/ru/locuri-de-munca/inzhener-tehnolog-inginer-tehnolog/147165": "2027-01-01T09:02:11.181Z"
+    "https://www.rabota.md/ru/locuri-de-munca/inzhener-tehnolog-inginer-tehnolog/147165": "2027-01-01T09:02:11.181Z",
+    "https://nofluffjobs.com/job/servicenow-developer-irm-virtusa-remote": "2027-01-01T09:32:11.568Z",
+    "https://nofluffjobs.com/job/mid-asic-physical-design-engineer-back-end-ideamotive-warszawa": "2027-01-01T09:32:11.569Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2027-01-01T09:02:11.182Z",
+  "lastRunAt": "2027-01-01T09:32:11.569Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 26,
+      "fetched": 24,
       "matched": 0
     },
     "skillshot": {
@@ -15596,7 +15600,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 244,
+      "fetched": 200,
       "matched": 0
     },
     "cv_ee": {
@@ -15624,7 +15628,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 112,
+      "fetched": 115,
       "matched": 0
     },
     "bulldogjob_pl": {
