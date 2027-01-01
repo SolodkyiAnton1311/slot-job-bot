@@ -7796,7 +7796,13 @@
     "moldovaemployer::операторcallцентрузізнаннямукраїнськоїмови": "2027-01-01T11:32:17.304Z",
     "moldovaemployer::marketingmanager": "2027-01-01T11:32:17.304Z",
     "moldovaemployer::marketingcommunicationsmanager": "2027-01-01T11:32:17.304Z",
-    "scalo::machinelearningengineer": "2027-01-01T12:02:22.351Z"
+    "scalo::machinelearningengineer": "2027-01-01T12:02:22.351Z",
+    "igt::qaengineermanualaitestautomationslotgames": "2027-01-01T13:02:24.760Z",
+    "mindboxspzoo::learningdesigner": "2027-01-01T13:02:24.761Z",
+    "mindboxspzoo::cybereducationcontroloperationsmanager": "2027-01-01T13:02:24.761Z",
+    "itconnect::applicationpackagingengineer": "2027-01-01T13:02:24.761Z",
+    "itconnect::activedirectoryexpert": "2027-01-01T13:02:24.761Z",
+    "moldovaemployer::expertcreditarenfilialaorheiinvestcredit": "2027-01-01T13:02:24.761Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15595,16 +15601,22 @@
     "https://www.rabota.md/ru/locuri-de-munca/operator-call-centru-z-znannyam-ukransko-movi/145840": "2027-01-01T11:32:17.304Z",
     "https://www.rabota.md/ru/locuri-de-munca/marketing-manager/39616": "2027-01-01T11:32:17.304Z",
     "https://www.rabota.md/ru/locuri-de-munca/marketing-communications-manager/147075": "2027-01-01T11:32:17.304Z",
-    "https://nofluffjobs.com/job/machine-learning-engineer-scalo-remote": "2027-01-01T12:02:22.351Z"
+    "https://nofluffjobs.com/job/machine-learning-engineer-scalo-remote": "2027-01-01T12:02:22.351Z",
+    "https://rs.linkedin.com/jobs/view/qa-engineer-manual-ai-test-automation-slot-games-at-igt-4504272439": "2027-01-01T13:02:24.760Z",
+    "https://nofluffjobs.com/job/learning-designer-mindbox-krakow": "2027-01-01T13:02:24.761Z",
+    "https://nofluffjobs.com/job/cyber-education-control-operations-manager-mindbox-krakow": "2027-01-01T13:02:24.761Z",
+    "https://nofluffjobs.com/job/application-packaging-engineer-itconnect-warszawa": "2027-01-01T13:02:24.761Z",
+    "https://nofluffjobs.com/job/active-directory-expert-itconnect-warszawa": "2027-01-01T13:02:24.761Z",
+    "https://www.rabota.md/ru/locuri-de-munca/expert-creditare-in-filiala-orhei-invest-credit/118150": "2027-01-01T13:02:24.761Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2027-01-01T12:31:51.719Z",
+  "lastRunAt": "2027-01-01T13:02:24.763Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 30,
+      "fetched": 53,
       "matched": 0
     },
     "skillshot": {
@@ -15628,7 +15640,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 88,
+      "fetched": 78,
       "matched": 0
     },
     "cv_ee": {
