@@ -15691,10 +15691,10 @@
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2027-01-01T22:31:33.590Z",
+  "lastRunAt": "2027-01-01T22:47:05.112Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 40,
+      "fetched": 37,
       "matched": 0
     },
     "skillshot": {
