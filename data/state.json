@@ -7792,7 +7792,10 @@
     "moldovaemployer::продавецконсультанткетросуvinzatorconsultantchetrosu": "2027-01-01T10:32:10.043Z",
     "siipolska::senioroutsystemsdeveloperfmx": "2027-01-01T11:02:16.094Z",
     "diversecgspzoospk::seniorcsocgovernanceautomationspecialist": "2027-01-01T11:02:16.094Z",
-    "scalo::pythondeveloperairag": "2027-01-01T11:02:16.094Z"
+    "scalo::pythondeveloperairag": "2027-01-01T11:02:16.094Z",
+    "moldovaemployer::операторcallцентрузізнаннямукраїнськоїмови": "2027-01-01T11:32:17.304Z",
+    "moldovaemployer::marketingmanager": "2027-01-01T11:32:17.304Z",
+    "moldovaemployer::marketingcommunicationsmanager": "2027-01-01T11:32:17.304Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15587,13 +15590,16 @@
     "https://www.rabota.md/ru/locuri-de-munca/prodavec-konsultant-ketrosu-vinzator-consultant-chetrosu/129006": "2027-01-01T10:32:10.043Z",
     "https://nofluffjobs.com/job/senior-outsystems-developer-f-m-x-sii-polska-remote": "2027-01-01T11:02:16.094Z",
     "https://nofluffjobs.com/job/senior-csoc-governance-automation-specialist-diverse-cg-sp-k--warsaw-1": "2027-01-01T11:02:16.094Z",
-    "https://nofluffjobs.com/job/python-developer-ai-rag-scalo-warszawa": "2027-01-01T11:02:16.094Z"
+    "https://nofluffjobs.com/job/python-developer-ai-rag-scalo-warszawa": "2027-01-01T11:02:16.094Z",
+    "https://www.rabota.md/ru/locuri-de-munca/operator-call-centru-z-znannyam-ukransko-movi/145840": "2027-01-01T11:32:17.304Z",
+    "https://www.rabota.md/ru/locuri-de-munca/marketing-manager/39616": "2027-01-01T11:32:17.304Z",
+    "https://www.rabota.md/ru/locuri-de-munca/marketing-communications-manager/147075": "2027-01-01T11:32:17.304Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2027-01-01T11:02:16.096Z",
+  "lastRunAt": "2027-01-01T11:32:17.304Z",
   "lastRunStats": {
     "linkedin": {
       "fetched": 28,
@@ -15620,7 +15626,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 122,
+      "fetched": 42,
       "matched": 0
     },
     "cv_ee": {
@@ -15648,7 +15654,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 115,
+      "fetched": 116,
       "matched": 0
     },
     "bulldogjob_pl": {
