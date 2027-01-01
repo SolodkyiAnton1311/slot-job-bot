@@ -7840,7 +7840,8 @@
     "moldovaemployer::afterhourscoordinator": "2027-01-01T18:02:20.987Z",
     "maltaemployer::receptionistquicklets": "2027-01-01T18:02:20.987Z",
     "adentisportugal::mobiledeveloperandroidioscrossplatformfullremote": "2027-01-01T19:02:02.735Z",
-    "astek::starszyprogramistafrontendwarszawamazowieckiepolskakm": "2027-01-01T20:02:17.242Z"
+    "astek::starszyprogramistafrontendwarszawamazowieckiepolskakm": "2027-01-01T20:02:17.242Z",
+    "tribe::productanalystserbia": "2027-01-01T21:02:28.250Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15683,16 +15684,17 @@
     "https://www.rabota.md/ru/locuri-de-munca/after-hours-coordinator/90847": "2027-01-01T18:02:20.987Z",
     "https://jobsinmalta.com/job/administrative/receptionist-quick-lets-103712": "2027-01-01T18:02:20.987Z",
     "https://pt.linkedin.com/jobs/view/mobile-developer-android-ios-cross-platform-full-remote-at-adentis-portugal-4504990493": "2027-01-01T19:02:02.735Z",
-    "https://pl.linkedin.com/jobs/view/starszy-programista-frontend-warszawa-mazowieckie-polska-k-m-at-astek-4495178682": "2027-01-01T20:02:17.242Z"
+    "https://pl.linkedin.com/jobs/view/starszy-programista-frontend-warszawa-mazowieckie-polska-k-m-at-astek-4495178682": "2027-01-01T20:02:17.242Z",
+    "https://rs.linkedin.com/jobs/view/product-analyst-serbia-at-tribe-4483434585": "2027-01-01T21:02:28.250Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2027-01-01T20:31:56.869Z",
+  "lastRunAt": "2027-01-01T21:02:28.252Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 29,
+      "fetched": 24,
       "matched": 0
     },
     "skillshot": {
@@ -15744,7 +15746,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 103,
+      "fetched": 105,
       "matched": 0
     },
     "bulldogjob_pl": {
