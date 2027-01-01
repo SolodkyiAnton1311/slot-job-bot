@@ -15625,10 +15625,10 @@
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2027-01-01T14:02:24.890Z",
+  "lastRunAt": "2027-01-01T14:32:10.520Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 28,
+      "fetched": 27,
       "matched": 0
     },
     "skillshot": {
@@ -15652,7 +15652,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 201,
+      "fetched": 235,
       "matched": 0
     },
     "cv_ee": {
@@ -15696,7 +15696,7 @@
       "matched": 0
     },
     "cvbankas_lt": {
-      "fetched": 0,
+      "fetched": 15,
       "matched": 0
     },
     "cvkeskus_ee": {
