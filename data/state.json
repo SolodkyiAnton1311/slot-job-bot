@@ -7821,7 +7821,19 @@
     "devire::seniorsoftwarearchitectengineerultralowlatencysystems": "2027-01-01T15:02:06.611Z",
     "itfsspzoo::seniortechnicalprojectmanager": "2027-01-01T15:02:06.611Z",
     "bulldogjobemployer::netengineer": "2027-01-01T15:02:06.612Z",
-    "gamecompanies::gamedeveloperjuniorprofile02yearsexperience": "2027-01-01T16:32:03.471Z"
+    "gamecompanies::gamedeveloperjuniorprofile02yearsexperience": "2027-01-01T16:32:03.471Z",
+    "riverty::seniorsoftwareengineerriskdataserviceteammfd": "2027-01-01T16:44:21.346Z",
+    "moldovaemployer::менеджерпроектовmanagerdeproiect1500usdnet": "2027-01-01T16:44:21.348Z",
+    "moldovaemployer::менеджерпопродажамmanagervnzri800usdnet": "2027-01-01T16:44:21.348Z",
+    "moldovaemployer::разнорабочийmuncitorauxiliarбезопыта600700лееввдень": "2027-01-01T16:44:21.348Z",
+    "moldovaemployer::электрикelectrician1200usdnet": "2027-01-01T16:44:21.348Z",
+    "moldovaemployer::бухгалтероперационистcontabiloperatorбезопыта800usdnet": "2027-01-01T16:44:21.348Z",
+    "moldovaemployer::прорабdirigintedeantier1500usdnet": "2027-01-01T16:44:21.348Z",
+    "moldovaemployer::менеджерпозакупкамmanagerdeachiziii1000usdnet": "2027-01-01T16:44:21.348Z",
+    "moldovaemployer::менеджерпроектовтираспольбендеры1500usdnet": "2027-01-01T16:44:21.348Z",
+    "moldovaemployer::рекрутерrecruiterбезопыта800usdnet": "2027-01-01T16:44:21.348Z",
+    "moldovaemployer::прорабтираспольбендеры1500usdnet": "2027-01-01T16:44:21.348Z",
+    "moldovaemployer::бухгалтерcontabil1000usdnet": "2027-01-01T16:44:21.348Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15645,16 +15657,28 @@
     "https://nofluffjobs.com/job/senior-software-architect-engineer-ultra-low-latency-systems-devire-remote": "2027-01-01T15:02:06.611Z",
     "https://nofluffjobs.com/job/senior-technical-project-manager-itfs-remote": "2027-01-01T15:02:06.611Z",
     "https://bulldogjob.pl/companies/jobs/292709-net-engineer-warszawa-emagine-polska": "2027-01-01T15:02:06.612Z",
-    "https://fr.linkedin.com/jobs/view/game-developer-junior-profile-0-2-years-experience-at-game-companies-4505791941": "2027-01-01T16:32:03.471Z"
+    "https://fr.linkedin.com/jobs/view/game-developer-junior-profile-0-2-years-experience-at-game-companies-4505791941": "2027-01-01T16:32:03.471Z",
+    "https://ee.linkedin.com/jobs/view/senior-software-engineer-risk-data-service-team-m-f-d-at-riverty-4498563565": "2027-01-01T16:44:21.346Z",
+    "https://www.rabota.md/ru/locuri-de-munca/menedzher-proektov-manager-de-proiect-1-500-usd-net/101449": "2027-01-01T16:44:21.348Z",
+    "https://www.rabota.md/ru/locuri-de-munca/menedzher-po-prodazham-manager-vanzari-800-usd-net/92671": "2027-01-01T16:44:21.348Z",
+    "https://www.rabota.md/ru/locuri-de-munca/raznorabochiy-muncitor-auxiliar-bez-opyta-600700-leev-v-den/109358": "2027-01-01T16:44:21.348Z",
+    "https://www.rabota.md/ru/locuri-de-munca/elektrik-electrician-1-200-usd-net/92668": "2027-01-01T16:44:21.348Z",
+    "https://www.rabota.md/ru/locuri-de-munca/buhgalter-operacionist-contabil-operator-bez-opyta-800-usd-net/111015": "2027-01-01T16:44:21.348Z",
+    "https://www.rabota.md/ru/locuri-de-munca/prorab-diriginte-de-santier-1-500-usd-net/92665": "2027-01-01T16:44:21.348Z",
+    "https://www.rabota.md/ru/locuri-de-munca/menedzher-po-zakupkam-manager-de-achizitii-1-000-usd-net/105108": "2027-01-01T16:44:21.348Z",
+    "https://www.rabota.md/ru/locuri-de-munca/menedzher-proektov-tiraspol-bendery-1-500-usd-net/113706": "2027-01-01T16:44:21.348Z",
+    "https://www.rabota.md/ru/locuri-de-munca/rekruter-recruiter-bez-opyta-800-usd-net/111473": "2027-01-01T16:44:21.348Z",
+    "https://www.rabota.md/ru/locuri-de-munca/prorab-tiraspol-bendery-1-500-usd-net/113700": "2027-01-01T16:44:21.348Z",
+    "https://www.rabota.md/ru/locuri-de-munca/buhgalter-contabil-1-000-usd-net/92662": "2027-01-01T16:44:21.348Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2027-01-01T16:32:03.474Z",
+  "lastRunAt": "2027-01-01T16:44:21.349Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 30,
+      "fetched": 20,
       "matched": 0
     },
     "skillshot": {
@@ -15706,7 +15730,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 115,
       "matched": 0
     },
     "bulldogjob_pl": {
