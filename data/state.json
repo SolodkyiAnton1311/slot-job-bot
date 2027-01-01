@@ -7808,7 +7808,19 @@
     "connectis::testautomationengineer": "2027-01-01T13:31:49.079Z",
     "circlekpolska::sprzedawcasprzedawczynipracanastacjipaliwcirclekprzemyl": "2027-01-01T13:31:49.079Z",
     "miaplazainc::handsonengineeringmanagercvue": "2027-01-01T14:02:24.888Z",
-    "moldovaemployer::depozitarhamal": "2027-01-01T14:02:24.889Z"
+    "moldovaemployer::depozitarhamal": "2027-01-01T14:02:24.889Z",
+    "primeit::etldeveloper": "2027-01-01T15:02:06.609Z",
+    "itfactory::programistarpa": "2027-01-01T15:02:06.609Z",
+    "itconnect::azureadexpertwithentraid": "2027-01-01T15:02:06.611Z",
+    "itconnect::doracomplianceriskconsultant": "2027-01-01T15:02:06.611Z",
+    "itconnect::seniorreleasemanager": "2027-01-01T15:02:06.611Z",
+    "itconnect::pamoperationsplatformengineer": "2027-01-01T15:02:06.611Z",
+    "vecten::ainativeengineerfullstackagenticaiengineer": "2027-01-01T15:02:06.611Z",
+    "devire::chiefinformationofficerciodyrektorit": "2027-01-01T15:02:06.611Z",
+    "devire::specjalistakadsmobilnociisprawobsugiklienta": "2027-01-01T15:02:06.611Z",
+    "devire::seniorsoftwarearchitectengineerultralowlatencysystems": "2027-01-01T15:02:06.611Z",
+    "itfsspzoo::seniortechnicalprojectmanager": "2027-01-01T15:02:06.611Z",
+    "bulldogjobemployer::netengineer": "2027-01-01T15:02:06.612Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15619,16 +15631,28 @@
     "https://nofluffjobs.com/job/test-automation-engineer-connectis--warszawa": "2027-01-01T13:31:49.079Z",
     "https://nofluffjobs.com/job/sprzedawca-sprzedawczyni-praca-na-stacji-paliw-circle-k-przemysl-circle-k-polska-przemysl": "2027-01-01T13:31:49.079Z",
     "https://nofluffjobs.com/job/hands-on-engineering-manager-c-vue-miaplaza-remote": "2027-01-01T14:02:24.888Z",
-    "https://www.rabota.md/ru/locuri-de-munca/depozitar-hamal/60340": "2027-01-01T14:02:24.889Z"
+    "https://www.rabota.md/ru/locuri-de-munca/depozitar-hamal/60340": "2027-01-01T14:02:24.889Z",
+    "https://pt.linkedin.com/jobs/view/etl-developer-at-primeit-4486245774": "2027-01-01T15:02:06.609Z",
+    "https://pl.linkedin.com/jobs/view/programista-rpa-at-it-factory-4505241987": "2027-01-01T15:02:06.609Z",
+    "https://nofluffjobs.com/job/azure-ad-expert-with-entra-id-itconnect-gdansk": "2027-01-01T15:02:06.611Z",
+    "https://nofluffjobs.com/job/dora-compliance-risk-consultant-itconnect-gdynia": "2027-01-01T15:02:06.611Z",
+    "https://nofluffjobs.com/job/senior-release-manager-itconnect-warszawa": "2027-01-01T15:02:06.611Z",
+    "https://nofluffjobs.com/job/pam-operations-platform-engineer-itconnect-remote": "2027-01-01T15:02:06.611Z",
+    "https://nofluffjobs.com/job/ai-native-engineer-full-stack-agentic-ai-engineer-vecten-remote": "2027-01-01T15:02:06.611Z",
+    "https://nofluffjobs.com/job/chief-information-officer-cio-dyrektor-it-devire-warszawa": "2027-01-01T15:02:06.611Z",
+    "https://nofluffjobs.com/job/specjalista-ka-ds-mobilnosci-i-spraw-obslugi-klienta-devire-warszawa": "2027-01-01T15:02:06.611Z",
+    "https://nofluffjobs.com/job/senior-software-architect-engineer-ultra-low-latency-systems-devire-remote": "2027-01-01T15:02:06.611Z",
+    "https://nofluffjobs.com/job/senior-technical-project-manager-itfs-remote": "2027-01-01T15:02:06.611Z",
+    "https://bulldogjob.pl/companies/jobs/292709-net-engineer-warszawa-emagine-polska": "2027-01-01T15:02:06.612Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2027-01-01T14:32:10.520Z",
+  "lastRunAt": "2027-01-01T15:02:06.612Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 27,
+      "fetched": 28,
       "matched": 0
     },
     "skillshot": {
@@ -15652,7 +15676,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 235,
+      "fetched": 173,
       "matched": 0
     },
     "cv_ee": {
@@ -15680,11 +15704,11 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 115,
+      "fetched": 111,
       "matched": 0
     },
     "bulldogjob_pl": {
-      "fetched": 32,
+      "fetched": 33,
       "matched": 0
     },
     "jobsinmalta_mt": {
