@@ -95,9 +95,8 @@ export class LinkedInScraper implements JobScraper {
     const seenIds = new Set<string>();
     const nowIso = new Date().toISOString();
 
-    // Pick 6 randomized queries per run so every country is checked several times a day
-    // while keeping total GitHub Actions run time under 1 billed minute and avoiding HTTP 429.
-    const queries = shuffle(LINKEDIN_QUERIES).slice(0, 6);
+    // Randomize order of all 14 queries each run (repo has unlimited public CI minutes)
+    const queries = shuffle(LINKEDIN_QUERIES);
 
     for (const q of queries) {
       try {
@@ -158,14 +157,14 @@ export class LinkedInScraper implements JobScraper {
           });
         });
 
-        // Polite delay with jitter (2.2s - 3.0s) to avoid HTTP 429 rate-limiting
-        await sleep(2200 + Math.floor(Math.random() * 800));
+        // Polite delay with jitter (3.0s - 4.0s) to avoid HTTP 429 rate-limiting
+        await sleep(3000 + Math.floor(Math.random() * 1000));
       } catch (err) {
         console.warn(
           `[linkedin] Query "${q.keywords}" (${q.location}) failed:`,
           (err as Error).message
         );
-        await sleep(3000);
+        await sleep(4000);
       }
     }
 
