@@ -7891,7 +7891,8 @@
     "ideamotive::senioranalityksystemowyaiiintegracje": "2027-01-02T15:23:29.550Z",
     "moldovaemployer::managervnzriretail": "2027-01-02T15:23:29.551Z",
     "moldovaemployer::inginerproiectanttehnologhoreca": "2027-01-02T15:23:29.551Z",
-    "moldovaemployer::managervnzrilogistic": "2027-01-02T15:23:29.551Z"
+    "moldovaemployer::managervnzrilogistic": "2027-01-02T15:23:29.551Z",
+    "moldovaemployer::economistcontabil": "2027-01-02T17:04:06.417Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15785,16 +15786,17 @@
     "https://nofluffjobs.com/job/senior-analityk-systemowy-ai-i-integracje-ideamotive-wroclaw": "2027-01-02T15:23:29.550Z",
     "https://www.rabota.md/ru/locuri-de-munca/manager-vanzari-retail/147209": "2027-01-02T15:23:29.551Z",
     "https://www.rabota.md/ru/locuri-de-munca/inginer-proiectant-tehnolog-horeca/147258": "2027-01-02T15:23:29.551Z",
-    "https://www.rabota.md/ru/locuri-de-munca/manager-vanzari-logistica/147210": "2027-01-02T15:23:29.551Z"
+    "https://www.rabota.md/ru/locuri-de-munca/manager-vanzari-logistica/147210": "2027-01-02T15:23:29.551Z",
+    "https://www.rabota.md/ru/locuri-de-munca/economist-contabil/141864": "2027-01-02T17:04:06.417Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2027-01-02T16:33:44.647Z",
+  "lastRunAt": "2027-01-02T17:04:06.418Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 61,
+      "fetched": 15,
       "matched": 0
     },
     "skillshot": {
@@ -15818,7 +15820,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 171,
+      "fetched": 187,
       "matched": 0
     },
     "cv_ee": {
@@ -15846,7 +15848,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 109,
       "matched": 0
     },
     "bulldogjob_pl": {
