@@ -7846,7 +7846,8 @@
     "fairplaysportsmedia::seniordataengineer": "2027-01-01T23:02:33.888Z",
     "maltaemployer::realestateconsultantnoexperienceneeded": "2027-01-02T00:02:29.709Z",
     "moldovaemployer::vanzatorconsultantbuiucanistralbaiulia103": "2027-01-02T04:02:09.077Z",
-    "moldovaemployer::vnztorconsultantbotanicacuzavoda20": "2027-01-02T04:02:09.077Z"
+    "moldovaemployer::vnztorconsultantbotanicacuzavoda20": "2027-01-02T04:02:09.077Z",
+    "moldovaemployer::consultantvnzrienterorungheni": "2027-01-02T06:32:08.718Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15695,16 +15696,17 @@
     "https://lt.linkedin.com/jobs/view/senior-data-engineer-at-fairplay-sports-media-4494227058": "2027-01-01T23:02:33.888Z",
     "https://jobsinmalta.com/job/estate-agent/real-estate-consultant-no-experience-needed-103713": "2027-01-02T00:02:29.709Z",
     "https://www.rabota.md/ru/locuri-de-munca/vanzator-consultant-buiucani-str-alba-iulia-103/147338": "2027-01-02T04:02:09.077Z",
-    "https://www.rabota.md/ru/locuri-de-munca/vanzator-consultant-botanica-cuza-voda-20/147341": "2027-01-02T04:02:09.077Z"
+    "https://www.rabota.md/ru/locuri-de-munca/vanzator-consultant-botanica-cuza-voda-20/147341": "2027-01-02T04:02:09.077Z",
+    "https://www.rabota.md/ru/locuri-de-munca/consultanta-vanzari-enter-or-ungheni/147391": "2027-01-02T06:32:08.718Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2027-01-02T06:02:21.883Z",
+  "lastRunAt": "2027-01-02T06:32:08.719Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 30,
+      "fetched": 14,
       "matched": 0
     },
     "skillshot": {
