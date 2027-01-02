@@ -7885,7 +7885,9 @@
     "moldovaemployer::consultantvnzrinmagazineledarwindinteleneti": "2027-01-02T13:02:27.261Z",
     "djinnicompany::influencermarketingmanagerigaming": "2027-01-02T13:32:02.833Z",
     "archesolutions::sapprojectmanagermf": "2027-01-02T13:32:02.833Z",
-    "darizespzoo::devsecopsengineer": "2027-01-02T13:32:02.834Z"
+    "darizespzoo::devsecopsengineer": "2027-01-02T13:32:02.834Z",
+    "ingamejobemployer::uiartistunrealmobilefps": "2027-01-02T14:32:14.993Z",
+    "moldovaemployer::managerachiziiigrup": "2027-01-02T14:32:14.995Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15773,16 +15775,18 @@
     "https://www.rabota.md/ru/locuri-de-munca/consultant-vanzari-in-magazinele-darwin-din-telenesti/45093": "2027-01-02T13:02:27.261Z",
     "https://djinni.co/jobs/864072-influencer-marketing-manager-igaming/": "2027-01-02T13:32:02.833Z",
     "https://nofluffjobs.com/job/sap-project-manager-m-f-arche-solutions-warszawa": "2027-01-02T13:32:02.833Z",
-    "https://nofluffjobs.com/job/devsecops-engineer-darize-warszawa": "2027-01-02T13:32:02.834Z"
+    "https://nofluffjobs.com/job/devsecops-engineer-darize-warszawa": "2027-01-02T13:32:02.834Z",
+    "https://ingamejob.com/en/job/ui-artist-unreal-mobile-fps": "2027-01-02T14:32:14.993Z",
+    "https://www.rabota.md/ru/locuri-de-munca/manager-achizitii-grup/144639": "2027-01-02T14:32:14.995Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2027-01-02T14:02:28.822Z",
+  "lastRunAt": "2027-01-02T14:32:14.996Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 17,
+      "fetched": 10,
       "matched": 0
     },
     "skillshot": {
@@ -15806,7 +15810,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 120,
+      "fetched": 188,
       "matched": 0
     },
     "cv_ee": {
@@ -15834,7 +15838,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 111,
+      "fetched": 115,
       "matched": 0
     },
     "bulldogjob_pl": {
