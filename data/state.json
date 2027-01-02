@@ -7843,7 +7843,8 @@
     "astek::starszyprogramistafrontendwarszawamazowieckiepolskakm": "2027-01-01T20:02:17.242Z",
     "tribe::productanalystserbia": "2027-01-01T21:02:28.250Z",
     "oag::dataengineer": "2027-01-01T23:02:33.888Z",
-    "fairplaysportsmedia::seniordataengineer": "2027-01-01T23:02:33.888Z"
+    "fairplaysportsmedia::seniordataengineer": "2027-01-01T23:02:33.888Z",
+    "maltaemployer::realestateconsultantnoexperienceneeded": "2027-01-02T00:02:29.709Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15689,16 +15690,17 @@
     "https://pl.linkedin.com/jobs/view/starszy-programista-frontend-warszawa-mazowieckie-polska-k-m-at-astek-4495178682": "2027-01-01T20:02:17.242Z",
     "https://rs.linkedin.com/jobs/view/product-analyst-serbia-at-tribe-4483434585": "2027-01-01T21:02:28.250Z",
     "https://lt.linkedin.com/jobs/view/data-engineer-at-oag-4501355813": "2027-01-01T23:02:33.888Z",
-    "https://lt.linkedin.com/jobs/view/senior-data-engineer-at-fairplay-sports-media-4494227058": "2027-01-01T23:02:33.888Z"
+    "https://lt.linkedin.com/jobs/view/senior-data-engineer-at-fairplay-sports-media-4494227058": "2027-01-01T23:02:33.888Z",
+    "https://jobsinmalta.com/job/estate-agent/real-estate-consultant-no-experience-needed-103713": "2027-01-02T00:02:29.709Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2027-01-01T23:31:28.493Z",
+  "lastRunAt": "2027-01-02T00:02:29.709Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 48,
+      "fetched": 20,
       "matched": 0
     },
     "skillshot": {
@@ -15730,7 +15732,7 @@
       "matched": 0
     },
     "cv_lv": {
-      "fetched": 15,
+      "fetched": 12,
       "matched": 0
     },
     "cv_lt": {
