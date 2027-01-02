@@ -7855,7 +7855,14 @@
     "moldovaemployer::specialistresurseumanehr22300leibruthrспециалист": "2027-01-02T08:32:08.633Z",
     "estoniaemployer::franchisepurchasingmanager": "2027-01-02T08:32:08.634Z",
     "moldovaemployer::directorresurseumane": "2027-01-02T09:02:17.593Z",
-    "moldovaemployer::managerexportbackoffice": "2027-01-02T09:02:17.594Z"
+    "moldovaemployer::managerexportbackoffice": "2027-01-02T09:02:17.594Z",
+    "swisscomdevopscenterriga::seniorfrontenddeveloperreacttypescript": "2027-01-02T10:01:43.268Z",
+    "moldovaemployer::expertimobiliar": "2027-01-02T10:01:43.269Z",
+    "moldovaemployer::agentimobiliarcusaufrexperien": "2027-01-02T10:01:43.269Z",
+    "moldovaemployer::agentimobiliarteateptmnechipanoastr": "2027-01-02T10:01:43.269Z",
+    "moldovaemployer::agentimobiliarncepeocarieralturidenoi": "2027-01-02T10:01:43.269Z",
+    "moldovaemployer::agentimobiliarncepeocariercupotenial": "2027-01-02T10:01:43.269Z",
+    "moldovaemployer::agentimobiliarsectorulciocana": "2027-01-02T10:01:43.270Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15713,16 +15720,23 @@
     "https://www.rabota.md/ru/locuri-de-munca/specialist-resurse-umane-hr-22-300-lei-brut-hr-specialist/103300": "2027-01-02T08:32:08.633Z",
     "https://www.cvkeskus.ee/franchise-purchasing-manager-tallinnas-anvol-ou-1072729": "2027-01-02T08:32:08.634Z",
     "https://www.rabota.md/ru/locuri-de-munca/director-resurse-umane/147542": "2027-01-02T09:02:17.593Z",
-    "https://www.rabota.md/ru/locuri-de-munca/manager-export-back-office/147544": "2027-01-02T09:02:17.594Z"
+    "https://www.rabota.md/ru/locuri-de-munca/manager-export-back-office/147544": "2027-01-02T09:02:17.594Z",
+    "https://lv.linkedin.com/jobs/view/senior-frontend-developer-react-typescript-at-swisscom-devops-center-riga-4502865347": "2027-01-02T10:01:43.268Z",
+    "https://www.rabota.md/ru/locuri-de-munca/expert-imobiliar/127499": "2027-01-02T10:01:43.269Z",
+    "https://www.rabota.md/ru/locuri-de-munca/agent-imobiliar-cu-sau-fara-experienta/135438": "2027-01-02T10:01:43.269Z",
+    "https://www.rabota.md/ru/locuri-de-munca/agent-imobiliar-te-asteptam-in-echipa-noastra/125150": "2027-01-02T10:01:43.269Z",
+    "https://www.rabota.md/ru/locuri-de-munca/agent-imobiliar-incepe-o-cariera-alaturi-de-noi/125116": "2027-01-02T10:01:43.269Z",
+    "https://www.rabota.md/ru/locuri-de-munca/agent-imobiliar-incepe-o-cariera-cu-potential/125117": "2027-01-02T10:01:43.269Z",
+    "https://www.rabota.md/ru/locuri-de-munca/agent-imobiliar-sectorul-ciocana/131865": "2027-01-02T10:01:43.270Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2027-01-02T09:32:09.454Z",
+  "lastRunAt": "2027-01-02T10:01:43.270Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 10,
+      "fetched": 55,
       "matched": 0
     },
     "skillshot": {
@@ -15746,7 +15760,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 203,
+      "fetched": 115,
       "matched": 0
     },
     "cv_ee": {
