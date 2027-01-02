@@ -7847,7 +7847,11 @@
     "maltaemployer::realestateconsultantnoexperienceneeded": "2027-01-02T00:02:29.709Z",
     "moldovaemployer::vanzatorconsultantbuiucanistralbaiulia103": "2027-01-02T04:02:09.077Z",
     "moldovaemployer::vnztorconsultantbotanicacuzavoda20": "2027-01-02T04:02:09.077Z",
-    "moldovaemployer::consultantvnzrienterorungheni": "2027-01-02T06:32:08.718Z"
+    "moldovaemployer::consultantvnzrienterorungheni": "2027-01-02T06:32:08.718Z",
+    "xsolla::seniorfrontendsoftwareengineer": "2027-01-02T07:31:56.633Z",
+    "xsolla::seniorsoftwareengineergo": "2027-01-02T07:31:56.633Z",
+    "moldovaemployer::consultantvnzriorangeorungheni": "2027-01-02T07:31:56.634Z",
+    "moldovaemployer::consultantvnzriorangeornisporeni": "2027-01-02T07:31:56.634Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15697,16 +15701,20 @@
     "https://jobsinmalta.com/job/estate-agent/real-estate-consultant-no-experience-needed-103713": "2027-01-02T00:02:29.709Z",
     "https://www.rabota.md/ru/locuri-de-munca/vanzator-consultant-buiucani-str-alba-iulia-103/147338": "2027-01-02T04:02:09.077Z",
     "https://www.rabota.md/ru/locuri-de-munca/vanzator-consultant-botanica-cuza-voda-20/147341": "2027-01-02T04:02:09.077Z",
-    "https://www.rabota.md/ru/locuri-de-munca/consultanta-vanzari-enter-or-ungheni/147391": "2027-01-02T06:32:08.718Z"
+    "https://www.rabota.md/ru/locuri-de-munca/consultanta-vanzari-enter-or-ungheni/147391": "2027-01-02T06:32:08.718Z",
+    "https://rs.linkedin.com/jobs/view/senior-frontend-software-engineer-at-xsolla-4385000300": "2027-01-02T07:31:56.633Z",
+    "https://rs.linkedin.com/jobs/view/senior-software-engineer-go-at-xsolla-4385749841": "2027-01-02T07:31:56.633Z",
+    "https://www.rabota.md/ru/locuri-de-munca/consultant-a-vanzari-orange-or-ungheni/147443": "2027-01-02T07:31:56.634Z",
+    "https://www.rabota.md/ru/locuri-de-munca/consultant-a-vanzari-orange-or-nisporeni/147476": "2027-01-02T07:31:56.634Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2027-01-02T07:02:05.238Z",
+  "lastRunAt": "2027-01-02T07:31:56.635Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 27,
+      "fetched": 17,
       "matched": 0
     },
     "skillshot": {
@@ -15758,7 +15766,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 115,
+      "fetched": 112,
       "matched": 0
     },
     "bulldogjob_pl": {
