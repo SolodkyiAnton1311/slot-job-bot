@@ -7870,7 +7870,12 @@
     "mindboxspzoo::seniorazuredataengineer": "2027-01-02T10:32:09.557Z",
     "fujitsutechnologysolutionsspzoo::juniorendpointprotectionandcloudenginner": "2027-01-02T10:32:09.557Z",
     "moldovaemployer::agentdevnzrinordpepsisucuriulei": "2027-01-02T10:32:09.557Z",
-    "moldovaemployer::oferexpeditorbsaucводительэкспедиторкатbилиcbotanica": "2027-01-02T10:32:09.557Z"
+    "moldovaemployer::oferexpeditorbsaucводительэкспедиторкатbилиcbotanica": "2027-01-02T10:32:09.557Z",
+    "everymatrix::junioroperationsmanager": "2027-01-02T11:02:20.471Z",
+    "patrianna::appdeliverycoordinator": "2027-01-02T11:02:20.471Z",
+    "veritahr::seniorbusinessdataanalyst": "2027-01-02T11:02:20.472Z",
+    "moldovaemployer::driverrecruitingteamleadustrucking": "2027-01-02T11:02:20.472Z",
+    "moldovaemployer::maintenancecoordinator": "2027-01-02T11:02:20.472Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15743,16 +15748,21 @@
     "https://nofluffjobs.com/job/senior-azure-data-engineer-mindbox-warszawa": "2027-01-02T10:32:09.557Z",
     "https://nofluffjobs.com/job/junior-endpoint-protection-and-cloud-enginner-fujitsu-technology-solutions-remote": "2027-01-02T10:32:09.557Z",
     "https://www.rabota.md/ru/locuri-de-munca/agent-de-vanzari-nord-pepsi-sucuri-ulei/122682": "2027-01-02T10:32:09.557Z",
-    "https://www.rabota.md/ru/locuri-de-munca/sofer-expeditor-b-sau-c-voditel-ekspeditor-kat-b-ili-c-botanica/128693": "2027-01-02T10:32:09.557Z"
+    "https://www.rabota.md/ru/locuri-de-munca/sofer-expeditor-b-sau-c-voditel-ekspeditor-kat-b-ili-c-botanica/128693": "2027-01-02T10:32:09.557Z",
+    "https://ua.linkedin.com/jobs/view/junior-operations-manager-at-everymatrix-4505822272": "2027-01-02T11:02:20.471Z",
+    "https://ua.linkedin.com/jobs/view/app-delivery-coordinator-at-patrianna-4491408166": "2027-01-02T11:02:20.471Z",
+    "https://nofluffjobs.com/job/senior-business-data-analyst-verita-hr-krakow": "2027-01-02T11:02:20.472Z",
+    "https://www.rabota.md/ru/locuri-de-munca/driver-recruiting-team-lead-us-trucking/141063": "2027-01-02T11:02:20.472Z",
+    "https://www.rabota.md/ru/locuri-de-munca/maintenance-coordinator/139506": "2027-01-02T11:02:20.472Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2027-01-02T10:32:09.558Z",
+  "lastRunAt": "2027-01-02T11:02:20.473Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 31,
+      "fetched": 10,
       "matched": 0
     },
     "skillshot": {
@@ -15804,7 +15814,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 115,
+      "fetched": 113,
       "matched": 0
     },
     "bulldogjob_pl": {
