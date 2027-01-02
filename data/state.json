@@ -7853,7 +7853,9 @@
     "moldovaemployer::consultantvnzriorangeorungheni": "2027-01-02T07:31:56.634Z",
     "moldovaemployer::consultantvnzriorangeornisporeni": "2027-01-02T07:31:56.634Z",
     "moldovaemployer::specialistresurseumanehr22300leibruthrспециалист": "2027-01-02T08:32:08.633Z",
-    "estoniaemployer::franchisepurchasingmanager": "2027-01-02T08:32:08.634Z"
+    "estoniaemployer::franchisepurchasingmanager": "2027-01-02T08:32:08.634Z",
+    "moldovaemployer::directorresurseumane": "2027-01-02T09:02:17.593Z",
+    "moldovaemployer::managerexportbackoffice": "2027-01-02T09:02:17.594Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15709,16 +15711,18 @@
     "https://www.rabota.md/ru/locuri-de-munca/consultant-a-vanzari-orange-or-ungheni/147443": "2027-01-02T07:31:56.634Z",
     "https://www.rabota.md/ru/locuri-de-munca/consultant-a-vanzari-orange-or-nisporeni/147476": "2027-01-02T07:31:56.634Z",
     "https://www.rabota.md/ru/locuri-de-munca/specialist-resurse-umane-hr-22-300-lei-brut-hr-specialist/103300": "2027-01-02T08:32:08.633Z",
-    "https://www.cvkeskus.ee/franchise-purchasing-manager-tallinnas-anvol-ou-1072729": "2027-01-02T08:32:08.634Z"
+    "https://www.cvkeskus.ee/franchise-purchasing-manager-tallinnas-anvol-ou-1072729": "2027-01-02T08:32:08.634Z",
+    "https://www.rabota.md/ru/locuri-de-munca/director-resurse-umane/147542": "2027-01-02T09:02:17.593Z",
+    "https://www.rabota.md/ru/locuri-de-munca/manager-export-back-office/147544": "2027-01-02T09:02:17.594Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2027-01-02T08:32:08.634Z",
+  "lastRunAt": "2027-01-02T09:02:17.594Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 10,
+      "fetched": 14,
       "matched": 0
     },
     "skillshot": {
@@ -15742,7 +15746,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 111,
+      "fetched": 327,
       "matched": 0
     },
     "cv_ee": {
@@ -15770,7 +15774,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 115,
+      "fetched": 116,
       "matched": 0
     },
     "bulldogjob_pl": {
@@ -15786,7 +15790,7 @@
       "matched": 0
     },
     "cvbankas_lt": {
-      "fetched": 0,
+      "fetched": 15,
       "matched": 0
     },
     "cvkeskus_ee": {
