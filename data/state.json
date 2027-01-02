@@ -7844,7 +7844,9 @@
     "tribe::productanalystserbia": "2027-01-01T21:02:28.250Z",
     "oag::dataengineer": "2027-01-01T23:02:33.888Z",
     "fairplaysportsmedia::seniordataengineer": "2027-01-01T23:02:33.888Z",
-    "maltaemployer::realestateconsultantnoexperienceneeded": "2027-01-02T00:02:29.709Z"
+    "maltaemployer::realestateconsultantnoexperienceneeded": "2027-01-02T00:02:29.709Z",
+    "moldovaemployer::vanzatorconsultantbuiucanistralbaiulia103": "2027-01-02T04:02:09.077Z",
+    "moldovaemployer::vnztorconsultantbotanicacuzavoda20": "2027-01-02T04:02:09.077Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15691,16 +15693,18 @@
     "https://rs.linkedin.com/jobs/view/product-analyst-serbia-at-tribe-4483434585": "2027-01-01T21:02:28.250Z",
     "https://lt.linkedin.com/jobs/view/data-engineer-at-oag-4501355813": "2027-01-01T23:02:33.888Z",
     "https://lt.linkedin.com/jobs/view/senior-data-engineer-at-fairplay-sports-media-4494227058": "2027-01-01T23:02:33.888Z",
-    "https://jobsinmalta.com/job/estate-agent/real-estate-consultant-no-experience-needed-103713": "2027-01-02T00:02:29.709Z"
+    "https://jobsinmalta.com/job/estate-agent/real-estate-consultant-no-experience-needed-103713": "2027-01-02T00:02:29.709Z",
+    "https://www.rabota.md/ru/locuri-de-munca/vanzator-consultant-buiucani-str-alba-iulia-103/147338": "2027-01-02T04:02:09.077Z",
+    "https://www.rabota.md/ru/locuri-de-munca/vanzator-consultant-botanica-cuza-voda-20/147341": "2027-01-02T04:02:09.077Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2027-01-02T03:32:04.362Z",
+  "lastRunAt": "2027-01-02T04:02:09.078Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 22,
+      "fetched": 41,
       "matched": 0
     },
     "skillshot": {
@@ -15752,7 +15756,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 105,
+      "fetched": 108,
       "matched": 0
     },
     "bulldogjob_pl": {
