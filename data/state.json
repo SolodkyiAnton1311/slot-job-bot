@@ -7887,7 +7887,11 @@
     "archesolutions::sapprojectmanagermf": "2027-01-02T13:32:02.833Z",
     "darizespzoo::devsecopsengineer": "2027-01-02T13:32:02.834Z",
     "ingamejobemployer::uiartistunrealmobilefps": "2027-01-02T14:32:14.993Z",
-    "moldovaemployer::managerachiziiigrup": "2027-01-02T14:32:14.995Z"
+    "moldovaemployer::managerachiziiigrup": "2027-01-02T14:32:14.995Z",
+    "ideamotive::senioranalityksystemowyaiiintegracje": "2027-01-02T15:23:29.550Z",
+    "moldovaemployer::managervnzriretail": "2027-01-02T15:23:29.551Z",
+    "moldovaemployer::inginerproiectanttehnologhoreca": "2027-01-02T15:23:29.551Z",
+    "moldovaemployer::managervnzrilogistic": "2027-01-02T15:23:29.551Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15777,16 +15781,20 @@
     "https://nofluffjobs.com/job/sap-project-manager-m-f-arche-solutions-warszawa": "2027-01-02T13:32:02.833Z",
     "https://nofluffjobs.com/job/devsecops-engineer-darize-warszawa": "2027-01-02T13:32:02.834Z",
     "https://ingamejob.com/en/job/ui-artist-unreal-mobile-fps": "2027-01-02T14:32:14.993Z",
-    "https://www.rabota.md/ru/locuri-de-munca/manager-achizitii-grup/144639": "2027-01-02T14:32:14.995Z"
+    "https://www.rabota.md/ru/locuri-de-munca/manager-achizitii-grup/144639": "2027-01-02T14:32:14.995Z",
+    "https://nofluffjobs.com/job/senior-analityk-systemowy-ai-i-integracje-ideamotive-wroclaw": "2027-01-02T15:23:29.550Z",
+    "https://www.rabota.md/ru/locuri-de-munca/manager-vanzari-retail/147209": "2027-01-02T15:23:29.551Z",
+    "https://www.rabota.md/ru/locuri-de-munca/inginer-proiectant-tehnolog-horeca/147258": "2027-01-02T15:23:29.551Z",
+    "https://www.rabota.md/ru/locuri-de-munca/manager-vanzari-logistica/147210": "2027-01-02T15:23:29.551Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2027-01-02T15:02:22.353Z",
+  "lastRunAt": "2027-01-02T15:23:29.551Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 20,
+      "fetched": 56,
       "matched": 0
     },
     "skillshot": {
@@ -15810,7 +15818,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 118,
+      "fetched": 139,
       "matched": 0
     },
     "cv_ee": {
@@ -15838,7 +15846,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 114,
+      "fetched": 107,
       "matched": 0
     },
     "bulldogjob_pl": {
