@@ -7851,7 +7851,9 @@
     "xsolla::seniorfrontendsoftwareengineer": "2027-01-02T07:31:56.633Z",
     "xsolla::seniorsoftwareengineergo": "2027-01-02T07:31:56.633Z",
     "moldovaemployer::consultantvnzriorangeorungheni": "2027-01-02T07:31:56.634Z",
-    "moldovaemployer::consultantvnzriorangeornisporeni": "2027-01-02T07:31:56.634Z"
+    "moldovaemployer::consultantvnzriorangeornisporeni": "2027-01-02T07:31:56.634Z",
+    "moldovaemployer::specialistresurseumanehr22300leibruthrспециалист": "2027-01-02T08:32:08.633Z",
+    "estoniaemployer::franchisepurchasingmanager": "2027-01-02T08:32:08.634Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15705,16 +15707,18 @@
     "https://rs.linkedin.com/jobs/view/senior-frontend-software-engineer-at-xsolla-4385000300": "2027-01-02T07:31:56.633Z",
     "https://rs.linkedin.com/jobs/view/senior-software-engineer-go-at-xsolla-4385749841": "2027-01-02T07:31:56.633Z",
     "https://www.rabota.md/ru/locuri-de-munca/consultant-a-vanzari-orange-or-ungheni/147443": "2027-01-02T07:31:56.634Z",
-    "https://www.rabota.md/ru/locuri-de-munca/consultant-a-vanzari-orange-or-nisporeni/147476": "2027-01-02T07:31:56.634Z"
+    "https://www.rabota.md/ru/locuri-de-munca/consultant-a-vanzari-orange-or-nisporeni/147476": "2027-01-02T07:31:56.634Z",
+    "https://www.rabota.md/ru/locuri-de-munca/specialist-resurse-umane-hr-22-300-lei-brut-hr-specialist/103300": "2027-01-02T08:32:08.633Z",
+    "https://www.cvkeskus.ee/franchise-purchasing-manager-tallinnas-anvol-ou-1072729": "2027-01-02T08:32:08.634Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2027-01-02T08:02:23.479Z",
+  "lastRunAt": "2027-01-02T08:32:08.634Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 20,
+      "fetched": 10,
       "matched": 0
     },
     "skillshot": {
@@ -15726,7 +15730,7 @@
       "matched": 0
     },
     "djinni": {
-      "fetched": 135,
+      "fetched": 136,
       "matched": 0
     },
     "dou_ua": {
@@ -15738,7 +15742,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 138,
+      "fetched": 111,
       "matched": 0
     },
     "cv_ee": {
@@ -15766,7 +15770,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 112,
+      "fetched": 115,
       "matched": 0
     },
     "bulldogjob_pl": {
@@ -15782,11 +15786,11 @@
       "matched": 0
     },
     "cvbankas_lt": {
-      "fetched": 15,
+      "fetched": 0,
       "matched": 0
     },
     "cvkeskus_ee": {
-      "fetched": 7,
+      "fetched": 8,
       "matched": 0
     }
   }
