@@ -7875,7 +7875,10 @@
     "patrianna::appdeliverycoordinator": "2027-01-02T11:02:20.471Z",
     "veritahr::seniorbusinessdataanalyst": "2027-01-02T11:02:20.472Z",
     "moldovaemployer::driverrecruitingteamleadustrucking": "2027-01-02T11:02:20.472Z",
-    "moldovaemployer::maintenancecoordinator": "2027-01-02T11:02:20.472Z"
+    "moldovaemployer::maintenancecoordinator": "2027-01-02T11:02:20.472Z",
+    "moldovaemployer::buctarповар": "2027-01-02T11:32:14.875Z",
+    "moldovaemployer::поварпицца": "2027-01-02T11:32:14.875Z",
+    "moldovaemployer::aimlengineer": "2027-01-02T11:32:14.875Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15753,16 +15756,19 @@
     "https://ua.linkedin.com/jobs/view/app-delivery-coordinator-at-patrianna-4491408166": "2027-01-02T11:02:20.471Z",
     "https://nofluffjobs.com/job/senior-business-data-analyst-verita-hr-krakow": "2027-01-02T11:02:20.472Z",
     "https://www.rabota.md/ru/locuri-de-munca/driver-recruiting-team-lead-us-trucking/141063": "2027-01-02T11:02:20.472Z",
-    "https://www.rabota.md/ru/locuri-de-munca/maintenance-coordinator/139506": "2027-01-02T11:02:20.472Z"
+    "https://www.rabota.md/ru/locuri-de-munca/maintenance-coordinator/139506": "2027-01-02T11:02:20.472Z",
+    "https://www.rabota.md/ru/locuri-de-munca/bucatar-povar/54830": "2027-01-02T11:32:14.875Z",
+    "https://www.rabota.md/ru/locuri-de-munca/povar-picca/101987": "2027-01-02T11:32:14.875Z",
+    "https://www.rabota.md/ru/locuri-de-munca/ai-ml-engineer/72279": "2027-01-02T11:32:14.875Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2027-01-02T11:02:20.473Z",
+  "lastRunAt": "2027-01-02T11:32:14.875Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 10,
+      "fetched": 8,
       "matched": 0
     },
     "skillshot": {
@@ -15814,7 +15820,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 113,
+      "fetched": 105,
       "matched": 0
     },
     "bulldogjob_pl": {
