@@ -7892,7 +7892,8 @@
     "moldovaemployer::managervnzriretail": "2027-01-02T15:23:29.551Z",
     "moldovaemployer::inginerproiectanttehnologhoreca": "2027-01-02T15:23:29.551Z",
     "moldovaemployer::managervnzrilogistic": "2027-01-02T15:23:29.551Z",
-    "moldovaemployer::economistcontabil": "2027-01-02T17:04:06.417Z"
+    "moldovaemployer::economistcontabil": "2027-01-02T17:04:06.417Z",
+    "sta2denvironmentartistaaaopenworldrpgforotherwordstudioinzdalnie::sta2denvironmentartistaaaopenworldrpg": "2027-01-02T19:03:46.474Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15787,16 +15788,17 @@
     "https://www.rabota.md/ru/locuri-de-munca/manager-vanzari-retail/147209": "2027-01-02T15:23:29.551Z",
     "https://www.rabota.md/ru/locuri-de-munca/inginer-proiectant-tehnolog-horeca/147258": "2027-01-02T15:23:29.551Z",
     "https://www.rabota.md/ru/locuri-de-munca/manager-vanzari-logistica/147210": "2027-01-02T15:23:29.551Z",
-    "https://www.rabota.md/ru/locuri-de-munca/economist-contabil/141864": "2027-01-02T17:04:06.417Z"
+    "https://www.rabota.md/ru/locuri-de-munca/economist-contabil/141864": "2027-01-02T17:04:06.417Z",
+    "https://www.skillshot.pl/jobs/40222-staz-2d-environment-artist-aaa-open-world-rpg-at-o": "2027-01-02T19:03:46.474Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2027-01-02T18:33:50.033Z",
+  "lastRunAt": "2027-01-02T19:03:46.476Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 42,
+      "fetched": 64,
       "matched": 0
     },
     "skillshot": {
@@ -15848,7 +15850,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 109,
+      "fetched": 92,
       "matched": 0
     },
     "bulldogjob_pl": {
