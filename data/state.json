@@ -7862,7 +7862,15 @@
     "moldovaemployer::agentimobiliarteateptmnechipanoastr": "2027-01-02T10:01:43.269Z",
     "moldovaemployer::agentimobiliarncepeocarieralturidenoi": "2027-01-02T10:01:43.269Z",
     "moldovaemployer::agentimobiliarncepeocariercupotenial": "2027-01-02T10:01:43.269Z",
-    "moldovaemployer::agentimobiliarsectorulciocana": "2027-01-02T10:01:43.270Z"
+    "moldovaemployer::agentimobiliarsectorulciocana": "2027-01-02T10:01:43.270Z",
+    "mindboxspzoo::javafullstackdeveloperzangularem": "2027-01-02T10:32:09.556Z",
+    "mindboxspzoo::javafullstackdeveloperzreactem": "2027-01-02T10:32:09.556Z",
+    "mindboxspzoo::seniorjavadeveloper": "2027-01-02T10:32:09.556Z",
+    "mindboxspzoo::databricksengineer": "2027-01-02T10:32:09.556Z",
+    "mindboxspzoo::seniorazuredataengineer": "2027-01-02T10:32:09.557Z",
+    "fujitsutechnologysolutionsspzoo::juniorendpointprotectionandcloudenginner": "2027-01-02T10:32:09.557Z",
+    "moldovaemployer::agentdevnzrinordpepsisucuriulei": "2027-01-02T10:32:09.557Z",
+    "moldovaemployer::oferexpeditorbsaucводительэкспедиторкатbилиcbotanica": "2027-01-02T10:32:09.557Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15727,16 +15735,24 @@
     "https://www.rabota.md/ru/locuri-de-munca/agent-imobiliar-te-asteptam-in-echipa-noastra/125150": "2027-01-02T10:01:43.269Z",
     "https://www.rabota.md/ru/locuri-de-munca/agent-imobiliar-incepe-o-cariera-alaturi-de-noi/125116": "2027-01-02T10:01:43.269Z",
     "https://www.rabota.md/ru/locuri-de-munca/agent-imobiliar-incepe-o-cariera-cu-potential/125117": "2027-01-02T10:01:43.269Z",
-    "https://www.rabota.md/ru/locuri-de-munca/agent-imobiliar-sectorul-ciocana/131865": "2027-01-02T10:01:43.270Z"
+    "https://www.rabota.md/ru/locuri-de-munca/agent-imobiliar-sectorul-ciocana/131865": "2027-01-02T10:01:43.270Z",
+    "https://nofluffjobs.com/job/java-fullstack-developer-z-angularem-mindbox-warszawa": "2027-01-02T10:32:09.556Z",
+    "https://nofluffjobs.com/job/java-fullstack-developer-z-reactem-mindbox-warszawa": "2027-01-02T10:32:09.556Z",
+    "https://nofluffjobs.com/job/senior-java-developer-mindbox-warszawa-3": "2027-01-02T10:32:09.556Z",
+    "https://nofluffjobs.com/job/databricks-engineer-mindbox-warszawa": "2027-01-02T10:32:09.556Z",
+    "https://nofluffjobs.com/job/senior-azure-data-engineer-mindbox-warszawa": "2027-01-02T10:32:09.557Z",
+    "https://nofluffjobs.com/job/junior-endpoint-protection-and-cloud-enginner-fujitsu-technology-solutions-remote": "2027-01-02T10:32:09.557Z",
+    "https://www.rabota.md/ru/locuri-de-munca/agent-de-vanzari-nord-pepsi-sucuri-ulei/122682": "2027-01-02T10:32:09.557Z",
+    "https://www.rabota.md/ru/locuri-de-munca/sofer-expeditor-b-sau-c-voditel-ekspeditor-kat-b-ili-c-botanica/128693": "2027-01-02T10:32:09.557Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2027-01-02T10:01:43.270Z",
+  "lastRunAt": "2027-01-02T10:32:09.558Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 55,
+      "fetched": 31,
       "matched": 0
     },
     "skillshot": {
@@ -15760,7 +15776,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 115,
+      "fetched": 97,
       "matched": 0
     },
     "cv_ee": {
@@ -15788,7 +15804,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 116,
+      "fetched": 115,
       "matched": 0
     },
     "bulldogjob_pl": {
