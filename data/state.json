@@ -7882,7 +7882,10 @@
     "itconnect::seniorprojectmanager": "2027-01-02T13:02:27.261Z",
     "moldovaemployer::casiernoraulorhei": "2027-01-02T13:02:27.261Z",
     "moldovaemployer::buctarnoraulorhei": "2027-01-02T13:02:27.261Z",
-    "moldovaemployer::consultantvnzrinmagazineledarwindinteleneti": "2027-01-02T13:02:27.261Z"
+    "moldovaemployer::consultantvnzrinmagazineledarwindinteleneti": "2027-01-02T13:02:27.261Z",
+    "djinnicompany::influencermarketingmanagerigaming": "2027-01-02T13:32:02.833Z",
+    "archesolutions::sapprojectmanagermf": "2027-01-02T13:32:02.833Z",
+    "darizespzoo::devsecopsengineer": "2027-01-02T13:32:02.834Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15767,16 +15770,19 @@
     "https://nofluffjobs.com/job/senior-project-manager-itconnect-remote": "2027-01-02T13:02:27.261Z",
     "https://www.rabota.md/ru/locuri-de-munca/casier-in-orasul-orhei/145805": "2027-01-02T13:02:27.261Z",
     "https://www.rabota.md/ru/locuri-de-munca/bucatar-in-orasul-orhei/145802": "2027-01-02T13:02:27.261Z",
-    "https://www.rabota.md/ru/locuri-de-munca/consultant-vanzari-in-magazinele-darwin-din-telenesti/45093": "2027-01-02T13:02:27.261Z"
+    "https://www.rabota.md/ru/locuri-de-munca/consultant-vanzari-in-magazinele-darwin-din-telenesti/45093": "2027-01-02T13:02:27.261Z",
+    "https://djinni.co/jobs/864072-influencer-marketing-manager-igaming/": "2027-01-02T13:32:02.833Z",
+    "https://nofluffjobs.com/job/sap-project-manager-m-f-arche-solutions-warszawa": "2027-01-02T13:32:02.833Z",
+    "https://nofluffjobs.com/job/devsecops-engineer-darize-warszawa": "2027-01-02T13:32:02.834Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2027-01-02T13:02:27.262Z",
+  "lastRunAt": "2027-01-02T13:32:02.835Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 39,
+      "fetched": 16,
       "matched": 0
     },
     "skillshot": {
@@ -15800,7 +15806,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 92,
+      "fetched": 110,
       "matched": 0
     },
     "cv_ee": {
@@ -15828,7 +15834,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 114,
+      "fetched": 115,
       "matched": 0
     },
     "bulldogjob_pl": {
