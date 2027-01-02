@@ -147,6 +147,20 @@ test("accepts Front-End Developer at Gaming / iGaming studios on Malta even with
     baseConfig
   );
   assert.equal(html5GameDev.accepted, true);
+
+  const unityGeneralist = evaluateJob(
+    makeJob({
+      company: "Gdemy Sp. z o.o.",
+      title: "Unity Developer / Generalist",
+      location: "Zdalnie lub Warszawa",
+      description: "Unity C# game development.",
+      isRemote: true,
+      salaryRaw: "",
+      tags: ["gamedev", "poland"],
+    }),
+    baseConfig
+  );
+  assert.equal(unityGeneralist.accepted, true);
 });
 
 test("rejects non-game corporate/infra engineering roles even inside top iGaming studios", () => {
