@@ -15711,10 +15711,10 @@
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2027-01-02T07:31:56.635Z",
+  "lastRunAt": "2027-01-02T08:02:23.479Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 17,
+      "fetched": 20,
       "matched": 0
     },
     "skillshot": {
@@ -15722,7 +15722,7 @@
       "matched": 0
     },
     "ingamejob": {
-      "fetched": 37,
+      "fetched": 35,
       "matched": 0
     },
     "djinni": {
@@ -15738,7 +15738,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 132,
+      "fetched": 138,
       "matched": 0
     },
     "cv_ee": {
