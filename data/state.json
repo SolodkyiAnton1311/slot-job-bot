@@ -7896,7 +7896,8 @@
     "sta2denvironmentartistaaaopenworldrpgforotherwordstudioinzdalnie::sta2denvironmentartistaaaopenworldrpg": "2027-01-02T19:03:46.474Z",
     "moldovaemployer::specialistreparaiagsmспециалистпоремонтутелефонов": "2027-01-02T19:33:08.664Z",
     "moldovaemployer::vnztorconsultantmagazinonlinealodela15000lei": "2027-01-02T19:33:08.664Z",
-    "moldovaemployer::vnztorconsultantalodela12000leibli": "2027-01-02T19:33:08.664Z"
+    "moldovaemployer::vnztorconsultantalodela12000leibli": "2027-01-02T19:33:08.664Z",
+    "djinnicompany::senior2dartistslots": "2027-01-02T20:03:33.337Z"
   },
   "seenUrls": {
     "https://lt.linkedin.com/jobs/view/senior-software-engineer-embedded-android-at-unity-4494325225": "2026-12-03T07:31:58.951Z",
@@ -15795,16 +15796,17 @@
     "https://www.skillshot.pl/jobs/40222-staz-2d-environment-artist-aaa-open-world-rpg-at-o": "2027-01-02T19:03:46.474Z",
     "https://www.rabota.md/ru/locuri-de-munca/specialist-reparatia-gsm-specialist-po-remontu-telefonov/63306": "2027-01-02T19:33:08.664Z",
     "https://www.rabota.md/ru/locuri-de-munca/vanzator-consultant-magazin-online-alo-de-la-15000lei/145774": "2027-01-02T19:33:08.664Z",
-    "https://www.rabota.md/ru/locuri-de-munca/vanzator-consultant-alo-de-la-12000lei-balti/103365": "2027-01-02T19:33:08.664Z"
+    "https://www.rabota.md/ru/locuri-de-munca/vanzator-consultant-alo-de-la-12000lei-balti/103365": "2027-01-02T19:33:08.664Z",
+    "https://djinni.co/jobs/795488-senior-2d-artist-slots/": "2027-01-02T20:03:33.337Z"
   },
   "mutedCompanies": [],
   "savedJobs": [],
   "paused": false,
   "totalAlertsSent": 45,
-  "lastRunAt": "2027-01-02T19:33:08.665Z",
+  "lastRunAt": "2027-01-02T20:03:33.338Z",
   "lastRunStats": {
     "linkedin": {
-      "fetched": 57,
+      "fetched": 64,
       "matched": 0
     },
     "skillshot": {
@@ -15816,7 +15818,7 @@
       "matched": 0
     },
     "djinni": {
-      "fetched": 136,
+      "fetched": 137,
       "matched": 0
     },
     "dou_ua": {
@@ -15828,7 +15830,7 @@
       "matched": 0
     },
     "nofluffjobs": {
-      "fetched": 219,
+      "fetched": 201,
       "matched": 0
     },
     "cv_ee": {
@@ -15856,7 +15858,7 @@
       "matched": 0
     },
     "rabota_md": {
-      "fetched": 107,
+      "fetched": 116,
       "matched": 0
     },
     "bulldogjob_pl": {
